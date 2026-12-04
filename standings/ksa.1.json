@@ -1,0 +1,228 @@
+{
+ "code": "ksa.1",
+ "groups": [
+  {
+   "name": "Saudi Pro League",
+   "table": [
+    {
+     "draws": 0.0,
+     "ga": 10.0,
+     "gd": 28.0,
+     "gf": 38.0,
+     "losses": 1.0,
+     "played": 13.0,
+     "points": 36.0,
+     "rank": 1.0,
+     "team": "Al Hilal",
+     "wins": 12.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 12.0,
+     "gd": 22.0,
+     "gf": 34.0,
+     "losses": 2.0,
+     "played": 13.0,
+     "points": 31.0,
+     "rank": 2.0,
+     "team": "Al Qadsiah",
+     "wins": 10.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 14.0,
+     "gd": 16.0,
+     "gf": 30.0,
+     "losses": 2.0,
+     "played": 13.0,
+     "points": 31.0,
+     "rank": 3.0,
+     "team": "Al Nassr",
+     "wins": 10.0
+    },
+    {
+     "draws": 0.0,
+     "ga": 21.0,
+     "gd": 13.0,
+     "gf": 34.0,
+     "losses": 4.0,
+     "played": 13.0,
+     "points": 27.0,
+     "rank": 4.0,
+     "team": "Al Ahli",
+     "wins": 9.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 11.0,
+     "gd": 11.0,
+     "gf": 22.0,
+     "losses": 1.0,
+     "played": 12.0,
+     "points": 27.0,
+     "rank": 5.0,
+     "team": "Al Ittihad",
+     "wins": 8.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 11.0,
+     "gd": 7.0,
+     "gf": 18.0,
+     "losses": 5.0,
+     "played": 13.0,
+     "points": 22.0,
+     "rank": 6.0,
+     "team": "Neom SC",
+     "wins": 7.0
+    },
+    {
+     "draws": 5.0,
+     "ga": 15.0,
+     "gd": 7.0,
+     "gf": 22.0,
+     "losses": 3.0,
+     "played": 13.0,
+     "points": 20.0,
+     "rank": 7.0,
+     "team": "Al Shabab",
+     "wins": 5.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 21.0,
+     "gd": -2.0,
+     "gf": 19.0,
+     "losses": 5.0,
+     "played": 14.0,
+     "points": 19.0,
+     "rank": 8.0,
+     "team": "Al Ettifaq",
+     "wins": 5.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 18.0,
+     "gd": -6.0,
+     "gf": 12.0,
+     "losses": 6.0,
+     "played": 14.0,
+     "points": 16.0,
+     "rank": 9.0,
+     "team": "Al Diriyah",
+     "wins": 4.0
+    },
+    {
+     "draws": 6.0,
+     "ga": 21.0,
+     "gd": -6.0,
+     "gf": 15.0,
+     "losses": 4.0,
+     "played": 13.0,
+     "points": 15.0,
+     "rank": 10.0,
+     "team": "Al Khaleej",
+     "wins": 3.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 27.0,
+     "gd": -8.0,
+     "gf": 19.0,
+     "losses": 5.0,
+     "played": 12.0,
+     "points": 15.0,
+     "rank": 11.0,
+     "team": "Al Kholood",
+     "wins": 4.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 26.0,
+     "gd": -15.0,
+     "gf": 11.0,
+     "losses": 6.0,
+     "played": 12.0,
+     "points": 12.0,
+     "rank": 12.0,
+     "team": "Al Riyadh",
+     "wins": 3.0
+    },
+    {
+     "draws": 5.0,
+     "ga": 22.0,
+     "gd": -6.0,
+     "gf": 16.0,
+     "losses": 6.0,
+     "played": 13.0,
+     "points": 11.0,
+     "rank": 13.0,
+     "team": "Al Fayha",
+     "wins": 2.0
+    },
+    {
+     "draws": 5.0,
+     "ga": 26.0,
+     "gd": -11.0,
+     "gf": 15.0,
+     "losses": 6.0,
+     "played": 13.0,
+     "points": 11.0,
+     "rank": 14.0,
+     "team": "Al Faisaly",
+     "wins": 2.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 21.0,
+     "gd": -7.0,
+     "gf": 14.0,
+     "losses": 7.0,
+     "played": 13.0,
+     "points": 10.0,
+     "rank": 15.0,
+     "team": "Al Hazem",
+     "wins": 2.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 25.0,
+     "gd": -14.0,
+     "gf": 11.0,
+     "losses": 8.0,
+     "played": 13.0,
+     "points": 9.0,
+     "rank": 16.0,
+     "team": "Al Fateh",
+     "wins": 2.0
+    },
+    {
+     "draws": 5.0,
+     "ga": 24.0,
+     "gd": -15.0,
+     "gf": 9.0,
+     "losses": 8.0,
+     "played": 14.0,
+     "points": 8.0,
+     "rank": 17.0,
+     "team": "Al Taawoun",
+     "wins": 1.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 22.0,
+     "gd": -14.0,
+     "gf": 8.0,
+     "losses": 10.0,
+     "played": 13.0,
+     "points": 3.0,
+     "rank": 18.0,
+     "team": "Abha",
+     "wins": 0.0
+    }
+   ]
+  }
+ ],
+ "league": "Saudi Pro League",
+ "updated": "2026-12-04T06:24:48.236300+00:00"
+}

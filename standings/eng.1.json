@@ -1,0 +1,252 @@
+{
+ "code": "eng.1",
+ "groups": [
+  {
+   "name": "2026-27 English Premier League",
+   "table": [
+    {
+     "draws": 3.0,
+     "ga": 10.0,
+     "gd": 10.0,
+     "gf": 20.0,
+     "losses": 1.0,
+     "played": 13.0,
+     "points": 30.0,
+     "rank": 1.0,
+     "team": "Arsenal",
+     "wins": 9.0
+    },
+    {
+     "draws": 2.0,
+     "ga": 16.0,
+     "gd": 10.0,
+     "gf": 26.0,
+     "losses": 3.0,
+     "played": 13.0,
+     "points": 26.0,
+     "rank": 2.0,
+     "team": "Manchester City",
+     "wins": 8.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 12.0,
+     "gd": 9.0,
+     "gf": 21.0,
+     "losses": 2.0,
+     "played": 13.0,
+     "points": 25.0,
+     "rank": 3.0,
+     "team": "Liverpool",
+     "wins": 7.0
+    },
+    {
+     "draws": 2.0,
+     "ga": 10.0,
+     "gd": 16.0,
+     "gf": 26.0,
+     "losses": 4.0,
+     "played": 13.0,
+     "points": 23.0,
+     "rank": 4.0,
+     "team": "Brighton & Hove Albion",
+     "wins": 7.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 15.0,
+     "gd": 5.0,
+     "gf": 20.0,
+     "losses": 3.0,
+     "played": 13.0,
+     "points": 22.0,
+     "rank": 5.0,
+     "team": "AFC Bournemouth",
+     "wins": 6.0
+    },
+    {
+     "draws": 6.0,
+     "ga": 12.0,
+     "gd": 13.0,
+     "gf": 25.0,
+     "losses": 2.0,
+     "played": 13.0,
+     "points": 21.0,
+     "rank": 6.0,
+     "team": "Brentford",
+     "wins": 5.0
+    },
+    {
+     "draws": 5.0,
+     "ga": 11.0,
+     "gd": 6.0,
+     "gf": 17.0,
+     "losses": 3.0,
+     "played": 13.0,
+     "points": 20.0,
+     "rank": 7.0,
+     "team": "Leeds United",
+     "wins": 5.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 12.0,
+     "gd": 3.0,
+     "gf": 15.0,
+     "losses": 4.0,
+     "played": 13.0,
+     "points": 19.0,
+     "rank": 8.0,
+     "team": "Tottenham Hotspur",
+     "wins": 5.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 24.0,
+     "gd": 0.0,
+     "gf": 24.0,
+     "losses": 6.0,
+     "played": 13.0,
+     "points": 19.0,
+     "rank": 9.0,
+     "team": "Chelsea",
+     "wins": 6.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 19.0,
+     "gd": -1.0,
+     "gf": 18.0,
+     "losses": 4.0,
+     "played": 13.0,
+     "points": 19.0,
+     "rank": 10.0,
+     "team": "Newcastle United",
+     "wins": 5.0
+    },
+    {
+     "draws": 6.0,
+     "ga": 14.0,
+     "gd": 3.0,
+     "gf": 17.0,
+     "losses": 3.0,
+     "played": 13.0,
+     "points": 18.0,
+     "rank": 11.0,
+     "team": "Hull City",
+     "wins": 4.0
+    },
+    {
+     "draws": 6.0,
+     "ga": 20.0,
+     "gd": -2.0,
+     "gf": 18.0,
+     "losses": 3.0,
+     "played": 13.0,
+     "points": 18.0,
+     "rank": 12.0,
+     "team": "Aston Villa",
+     "wins": 4.0
+    },
+    {
+     "draws": 5.0,
+     "ga": 17.0,
+     "gd": -3.0,
+     "gf": 14.0,
+     "losses": 4.0,
+     "played": 13.0,
+     "points": 17.0,
+     "rank": 13.0,
+     "team": "Everton",
+     "wins": 4.0
+    },
+    {
+     "draws": 0.0,
+     "ga": 24.0,
+     "gd": -9.0,
+     "gf": 15.0,
+     "losses": 8.0,
+     "played": 13.0,
+     "points": 15.0,
+     "rank": 14.0,
+     "team": "Coventry City",
+     "wins": 5.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 18.0,
+     "gd": -5.0,
+     "gf": 13.0,
+     "losses": 6.0,
+     "played": 13.0,
+     "points": 13.0,
+     "rank": 15.0,
+     "team": "Nottingham Forest",
+     "wins": 3.0
+    },
+    {
+     "draws": 6.0,
+     "ga": 16.0,
+     "gd": -3.0,
+     "gf": 13.0,
+     "losses": 5.0,
+     "played": 13.0,
+     "points": 12.0,
+     "rank": 16.0,
+     "team": "Fulham",
+     "wins": 2.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 26.0,
+     "gd": -9.0,
+     "gf": 17.0,
+     "losses": 7.0,
+     "played": 13.0,
+     "points": 12.0,
+     "rank": 17.0,
+     "team": "Ipswich Town",
+     "wins": 3.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 21.0,
+     "gd": -12.0,
+     "gf": 9.0,
+     "losses": 8.0,
+     "played": 13.0,
+     "points": 9.0,
+     "rank": 18.0,
+     "team": "Sunderland",
+     "wins": 2.0
+    },
+    {
+     "draws": 5.0,
+     "ga": 29.0,
+     "gd": -14.0,
+     "gf": 15.0,
+     "losses": 7.0,
+     "played": 13.0,
+     "points": 8.0,
+     "rank": 19.0,
+     "team": "Manchester United",
+     "wins": 1.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 32.0,
+     "gd": -17.0,
+     "gf": 15.0,
+     "losses": 10.0,
+     "played": 13.0,
+     "points": 7.0,
+     "rank": 20.0,
+     "team": "Crystal Palace",
+     "wins": 2.0
+    }
+   ]
+  }
+ ],
+ "league": "Premier League",
+ "updated": "2026-12-04T06:24:48.236300+00:00"
+}

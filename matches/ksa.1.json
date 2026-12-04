@@ -1,0 +1,159 @@
+{
+ "code": "ksa.1",
+ "league": "Saudi Pro League",
+ "matches": [
+  {
+   "away": "Al Ettifaq",
+   "away_score": "0",
+   "date": "2026-12-03T14:40Z",
+   "home": "Al Shabab",
+   "home_score": "1",
+   "status": "Full Time"
+  },
+  {
+   "away": "Abha",
+   "away_score": "1",
+   "date": "2026-12-03T14:45Z",
+   "home": "Al Taawoun",
+   "home_score": "2",
+   "status": "Full Time"
+  },
+  {
+   "away": "Al Diriyah",
+   "away_score": "0",
+   "date": "2026-12-03T17:30Z",
+   "home": "Al Hilal",
+   "home_score": "3",
+   "status": "Full Time"
+  },
+  {
+   "away": "Al Kholood",
+   "away_score": "0",
+   "date": "2026-12-04T12:40Z",
+   "home": "Neom SC",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Ittihad",
+   "away_score": "0",
+   "date": "2026-12-04T12:55Z",
+   "home": "Al Khaleej",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Faisaly",
+   "away_score": "0",
+   "date": "2026-12-04T15:15Z",
+   "home": "Al Ahli",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Qadsiah",
+   "away_score": "0",
+   "date": "2026-12-04T17:30Z",
+   "home": "Al Nassr",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Fateh",
+   "away_score": "0",
+   "date": "2026-12-05T12:15Z",
+   "home": "Al Fayha",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Hazem",
+   "away_score": "0",
+   "date": "2026-12-05T14:40Z",
+   "home": "Al Riyadh",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Kholood",
+   "away_score": "0",
+   "date": "2026-12-07T13:40Z",
+   "home": "Abha",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Riyadh",
+   "away_score": "0",
+   "date": "2026-12-10T12:30Z",
+   "home": "Abha",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Khaleej",
+   "away_score": "0",
+   "date": "2026-12-10T14:45Z",
+   "home": "Al Faisaly",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Fayha",
+   "away_score": "0",
+   "date": "2026-12-10T17:30Z",
+   "home": "Al Diriyah",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Fateh",
+   "away_score": "0",
+   "date": "2026-12-11T11:40Z",
+   "home": "Al Qadsiah",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Hilal",
+   "away_score": "0",
+   "date": "2026-12-11T14:50Z",
+   "home": "Al Kholood",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Ahli",
+   "away_score": "0",
+   "date": "2026-12-11T17:30Z",
+   "home": "Al Ittihad",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Taawoun",
+   "away_score": "0",
+   "date": "2026-12-12T12:40Z",
+   "home": "Neom SC",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Hazem",
+   "away_score": "0",
+   "date": "2026-12-12T14:25Z",
+   "home": "Al Ettifaq",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Shabab",
+   "away_score": "0",
+   "date": "2026-12-12T17:30Z",
+   "home": "Al Nassr",
+   "home_score": "0",
+   "status": "Scheduled"
+  }
+ ],
+ "updated": "2026-12-04T06:24:48.236300+00:00"
+}

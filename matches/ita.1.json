@@ -1,0 +1,183 @@
+{
+ "code": "ita.1",
+ "league": "Serie A",
+ "matches": [
+  {
+   "away": "Atalanta",
+   "away_score": "2",
+   "date": "2026-11-30T17:30Z",
+   "home": "Lecce",
+   "home_score": "1",
+   "status": "Full Time"
+  },
+  {
+   "away": "AC Milan",
+   "away_score": "1",
+   "date": "2026-11-30T19:45Z",
+   "home": "Cagliari",
+   "home_score": "0",
+   "status": "Full Time"
+  },
+  {
+   "away": "AS Roma",
+   "away_score": "0",
+   "date": "2026-12-04T19:45Z",
+   "home": "Bologna",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Como",
+   "away_score": "0",
+   "date": "2026-12-05T14:00Z",
+   "home": "Monza",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Internazionale",
+   "away_score": "0",
+   "date": "2026-12-05T17:00Z",
+   "home": "Frosinone",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Lecce",
+   "away_score": "0",
+   "date": "2026-12-05T19:45Z",
+   "home": "Napoli",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Torino",
+   "away_score": "0",
+   "date": "2026-12-06T11:30Z",
+   "home": "Genoa",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Atalanta",
+   "away_score": "0",
+   "date": "2026-12-06T14:00Z",
+   "home": "Lazio",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Udinese",
+   "away_score": "0",
+   "date": "2026-12-06T17:00Z",
+   "home": "Juventus",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Parma",
+   "away_score": "0",
+   "date": "2026-12-06T19:45Z",
+   "home": "AC Milan",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Sassuolo",
+   "away_score": "0",
+   "date": "2026-12-07T17:30Z",
+   "home": "Venezia",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Cagliari",
+   "away_score": "0",
+   "date": "2026-12-07T19:45Z",
+   "home": "Fiorentina",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Frosinone",
+   "away_score": "0",
+   "date": "2026-12-11T19:45Z",
+   "home": "Udinese",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Venezia",
+   "away_score": "0",
+   "date": "2026-12-12T14:00Z",
+   "home": "Cagliari",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Sassuolo",
+   "away_score": "0",
+   "date": "2026-12-12T17:00Z",
+   "home": "Lecce",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Bologna",
+   "away_score": "0",
+   "date": "2026-12-12T19:45Z",
+   "home": "Como",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "AS Roma",
+   "away_score": "0",
+   "date": "2026-12-13T11:30Z",
+   "home": "Lazio",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Torino",
+   "away_score": "0",
+   "date": "2026-12-13T14:00Z",
+   "home": "Internazionale",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Fiorentina",
+   "away_score": "0",
+   "date": "2026-12-13T17:00Z",
+   "home": "Parma",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "AC Milan",
+   "away_score": "0",
+   "date": "2026-12-13T19:45Z",
+   "home": "Napoli",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Genoa",
+   "away_score": "0",
+   "date": "2026-12-14T17:30Z",
+   "home": "Atalanta",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Monza",
+   "away_score": "0",
+   "date": "2026-12-14T19:45Z",
+   "home": "Juventus",
+   "home_score": "0",
+   "status": "Scheduled"
+  }
+ ],
+ "updated": "2026-12-04T06:24:48.236300+00:00"
+}

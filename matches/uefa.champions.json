@@ -1,0 +1,151 @@
+{
+ "code": "uefa.champions",
+ "league": "Champions League",
+ "matches": [
+  {
+   "away": "Feyenoord Rotterdam",
+   "away_score": "0",
+   "date": "2026-12-08T17:45Z",
+   "home": "Viking FK",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Sabah FK",
+   "away_score": "0",
+   "date": "2026-12-08T17:45Z",
+   "home": "Villarreal",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Galatasaray",
+   "away_score": "0",
+   "date": "2026-12-08T20:00Z",
+   "home": "AEK Athens",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Sporting CP",
+   "away_score": "0",
+   "date": "2026-12-08T20:00Z",
+   "home": "AS Roma",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Paris Saint-Germain",
+   "away_score": "0",
+   "date": "2026-12-08T20:00Z",
+   "home": "Aston Villa",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Manchester City",
+   "away_score": "0",
+   "date": "2026-12-08T20:00Z",
+   "home": "Barcelona",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Slavia Prague",
+   "away_score": "0",
+   "date": "2026-12-08T20:00Z",
+   "home": "Bayern Munich",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "RB Leipzig",
+   "away_score": "0",
+   "date": "2026-12-08T20:00Z",
+   "home": "Manchester United",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Club Brugge",
+   "away_score": "0",
+   "date": "2026-12-08T20:00Z",
+   "home": "Napoli",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Como",
+   "away_score": "0",
+   "date": "2026-12-09T17:45Z",
+   "home": "Real Betis",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Shakhtar Donetsk",
+   "away_score": "0",
+   "date": "2026-12-09T17:45Z",
+   "home": "Slovan Bratislava",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Real Madrid",
+   "away_score": "0",
+   "date": "2026-12-09T20:00Z",
+   "home": "Arsenal",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Internazionale",
+   "away_score": "0",
+   "date": "2026-12-09T20:00Z",
+   "home": "Borussia Dortmund",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Fenerbahce",
+   "away_score": "0",
+   "date": "2026-12-09T20:00Z",
+   "home": "LASK Linz",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Bodo/Glimt",
+   "away_score": "0",
+   "date": "2026-12-09T20:00Z",
+   "home": "Lens",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "FC Porto",
+   "away_score": "0",
+   "date": "2026-12-09T20:00Z",
+   "home": "Liverpool",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Atlético Madrid",
+   "away_score": "0",
+   "date": "2026-12-09T20:00Z",
+   "home": "PSV Eindhoven",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Lille",
+   "away_score": "0",
+   "date": "2026-12-09T20:00Z",
+   "home": "VfB Stuttgart",
+   "home_score": "0",
+   "status": "Scheduled"
+  }
+ ],
+ "updated": "2026-12-04T06:24:48.236300+00:00"
+}

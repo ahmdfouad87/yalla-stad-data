@@ -1,0 +1,129 @@
+{
+ "assists": [
+  {
+   "detail": "Matches: 5, Assists: 5",
+   "player": "Nico Paz",
+   "team": "Como",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 4, Assists: 4",
+   "player": "Lamine Yamal",
+   "team": "Barcelona",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 4, Assists: 4",
+   "player": "Brahim Díaz",
+   "team": "Real Madrid",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 3, Assists: 4",
+   "player": "Arda Güler",
+   "team": "Real Madrid",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 5, Assists: 3",
+   "player": "Zlatko Tripic",
+   "team": "Viking FK",
+   "value": 3.0
+  },
+  {
+   "detail": "Matches: 5, Assists: 3",
+   "player": "Matìas Soulè",
+   "team": "AS Roma",
+   "value": 3.0
+  },
+  {
+   "detail": "Matches: 5, Assists: 3",
+   "player": "Maghnes Akliouche",
+   "team": "Paris Saint-Germain",
+   "value": 3.0
+  },
+  {
+   "detail": "Matches: 5, Assists: 3",
+   "player": "Rio Ngumoha",
+   "team": "Liverpool",
+   "value": 3.0
+  },
+  {
+   "detail": "Matches: 5, Assists: 3",
+   "player": "Christopher Nkunku",
+   "team": "RB Leipzig",
+   "value": 3.0
+  },
+  {
+   "detail": "Matches: 4, Assists: 3",
+   "player": "Yvan Dibango",
+   "team": "LASK Linz",
+   "value": 3.0
+  }
+ ],
+ "code": "uefa.champions",
+ "goals": [
+  {
+   "detail": "Matches: 5, Goals: 6",
+   "player": "Kylian Mbappé",
+   "team": "Real Madrid",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 5, Goals: 6",
+   "player": "Luis Suárez",
+   "team": "Sporting CP",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 5, Goals: 6",
+   "player": "Tasos Douvikas",
+   "team": "Como",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 5, Goals: 5",
+   "player": "Nicolo Tresoldi",
+   "team": "Club Brugge",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 5, Goals: 5",
+   "player": "Donyell Malen",
+   "team": "AS Roma",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 4, Goals: 5",
+   "player": "Erling Haaland",
+   "team": "Manchester City",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 5, Goals: 4",
+   "player": "Fabián Ruiz",
+   "team": "Paris Saint-Germain",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 5, Goals: 4",
+   "player": "Bruno Fernandes",
+   "team": "Manchester United",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 5, Goals: 4",
+   "player": "Alexey Batrakov",
+   "team": "Galatasaray",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 5, Goals: 4",
+   "player": "Serhou Guirassy",
+   "team": "Borussia Dortmund",
+   "value": 4.0
+  }
+ ],
+ "league": "Champions League",
+ "updated": "2026-12-04T06:24:48.236300+00:00"
+}

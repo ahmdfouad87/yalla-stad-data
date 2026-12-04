@@ -1,0 +1,129 @@
+{
+ "assists": [
+  {
+   "detail": "Matches: 10, Assists: 8",
+   "player": "Harry Kane",
+   "team": "Bayern Munich",
+   "value": 8.0
+  },
+  {
+   "detail": "Matches: 11, Assists: 7",
+   "player": "Antonio Nusa",
+   "team": "RB Leipzig",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 11, Assists: 6",
+   "player": "Fabian Rieder",
+   "team": "FC Augsburg",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 9, Assists: 6",
+   "player": "Marco Grüll",
+   "team": "Werder Bremen",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 9, Assists: 5",
+   "player": "Brajan Gruda",
+   "team": "RB Leipzig",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 11, Assists: 4",
+   "player": "Miguel Gutiérrez",
+   "team": "Bayer Leverkusen",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 11, Assists: 4",
+   "player": "Derry Scherhant",
+   "team": "SC Freiburg",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 11, Assists: 4",
+   "player": "Sheraldo Becker",
+   "team": "Mainz",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 11, Assists: 4",
+   "player": "Tidiam Gomis",
+   "team": "RB Leipzig",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 10, Assists: 4",
+   "player": "Albert Grønbaek",
+   "team": "Hamburg SV",
+   "value": 4.0
+  }
+ ],
+ "code": "ger.1",
+ "goals": [
+  {
+   "detail": "Matches: 11, Goals: 11",
+   "player": "Niclas Füllkrug",
+   "team": "Werder Bremen",
+   "value": 11.0
+  },
+  {
+   "detail": "Matches: 11, Goals: 10",
+   "player": "Patrik Schick",
+   "team": "Bayer Leverkusen",
+   "value": 10.0
+  },
+  {
+   "detail": "Matches: 11, Goals: 7",
+   "player": "Phillip Tietz",
+   "team": "Mainz",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 11, Goals: 7",
+   "player": "Younes Ebnoutalib",
+   "team": "Eintracht Frankfurt",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 10, Goals: 7",
+   "player": "Michael Gregoritsch",
+   "team": "FC Augsburg",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 11, Goals: 6",
+   "player": "Jonathan Burkardt",
+   "team": "Eintracht Frankfurt",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 11, Goals: 6",
+   "player": "Felix Nmecha",
+   "team": "Borussia Dortmund",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 11, Goals: 6",
+   "player": "Igor Matanovic",
+   "team": "SC Freiburg",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 10, Goals: 6",
+   "player": "Michael Olise",
+   "team": "Bayern Munich",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 9, Goals: 6",
+   "player": "Rômulo",
+   "team": "RB Leipzig",
+   "value": 6.0
+  }
+ ],
+ "league": "Bundesliga",
+ "updated": "2026-12-04T06:24:48.236300+00:00"
+}

@@ -1,0 +1,228 @@
+{
+ "code": "ger.1",
+ "groups": [
+  {
+   "name": "2026-27 German Bundesliga",
+   "table": [
+    {
+     "draws": 3.0,
+     "ga": 9.0,
+     "gd": 9.0,
+     "gf": 18.0,
+     "losses": 1.0,
+     "played": 11.0,
+     "points": 24.0,
+     "rank": 1.0,
+     "team": "Borussia Dortmund",
+     "wins": 7.0
+    },
+    {
+     "draws": 5.0,
+     "ga": 10.0,
+     "gd": 20.0,
+     "gf": 30.0,
+     "losses": 0.0,
+     "played": 11.0,
+     "points": 23.0,
+     "rank": 2.0,
+     "team": "Bayern Munich",
+     "wins": 6.0
+    },
+    {
+     "draws": 2.0,
+     "ga": 12.0,
+     "gd": 11.0,
+     "gf": 23.0,
+     "losses": 2.0,
+     "played": 11.0,
+     "points": 23.0,
+     "rank": 3.0,
+     "team": "SC Freiburg",
+     "wins": 7.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 16.0,
+     "gd": 18.0,
+     "gf": 34.0,
+     "losses": 3.0,
+     "played": 11.0,
+     "points": 22.0,
+     "rank": 4.0,
+     "team": "RB Leipzig",
+     "wins": 7.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 18.0,
+     "gd": 8.0,
+     "gf": 26.0,
+     "losses": 3.0,
+     "played": 11.0,
+     "points": 22.0,
+     "rank": 5.0,
+     "team": "Bayer Leverkusen",
+     "wins": 7.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 18.0,
+     "gd": 6.0,
+     "gf": 24.0,
+     "losses": 2.0,
+     "played": 11.0,
+     "points": 19.0,
+     "rank": 6.0,
+     "team": "Werder Bremen",
+     "wins": 5.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 22.0,
+     "gd": -4.0,
+     "gf": 18.0,
+     "losses": 3.0,
+     "played": 11.0,
+     "points": 16.0,
+     "rank": 7.0,
+     "team": "Eintracht Frankfurt",
+     "wins": 4.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 21.0,
+     "gd": 6.0,
+     "gf": 27.0,
+     "losses": 4.0,
+     "played": 11.0,
+     "points": 15.0,
+     "rank": 8.0,
+     "team": "FC Augsburg",
+     "wins": 4.0
+    },
+    {
+     "draws": 2.0,
+     "ga": 17.0,
+     "gd": 0.0,
+     "gf": 17.0,
+     "losses": 5.0,
+     "played": 11.0,
+     "points": 14.0,
+     "rank": 9.0,
+     "team": "VfB Stuttgart",
+     "wins": 4.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 15.0,
+     "gd": 1.0,
+     "gf": 16.0,
+     "losses": 4.0,
+     "played": 11.0,
+     "points": 13.0,
+     "rank": 10.0,
+     "team": "FC Cologne",
+     "wins": 3.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 16.0,
+     "gd": 0.0,
+     "gf": 16.0,
+     "losses": 4.0,
+     "played": 11.0,
+     "points": 13.0,
+     "rank": 11.0,
+     "team": "SC Paderborn 07",
+     "wins": 3.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 23.0,
+     "gd": -2.0,
+     "gf": 21.0,
+     "losses": 6.0,
+     "played": 11.0,
+     "points": 13.0,
+     "rank": 12.0,
+     "team": "Mainz",
+     "wins": 4.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 24.0,
+     "gd": -7.0,
+     "gf": 17.0,
+     "losses": 6.0,
+     "played": 11.0,
+     "points": 13.0,
+     "rank": 13.0,
+     "team": "SV Elversberg",
+     "wins": 4.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 24.0,
+     "gd": -14.0,
+     "gf": 10.0,
+     "losses": 6.0,
+     "played": 11.0,
+     "points": 13.0,
+     "rank": 14.0,
+     "team": "Hamburg SV",
+     "wins": 4.0
+    },
+    {
+     "draws": 0.0,
+     "ga": 22.0,
+     "gd": -6.0,
+     "gf": 16.0,
+     "losses": 7.0,
+     "played": 11.0,
+     "points": 12.0,
+     "rank": 15.0,
+     "team": "TSG Hoffenheim",
+     "wins": 4.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 19.0,
+     "gd": -13.0,
+     "gf": 6.0,
+     "losses": 6.0,
+     "played": 11.0,
+     "points": 7.0,
+     "rank": 16.0,
+     "team": "Schalke 04",
+     "wins": 1.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 28.0,
+     "gd": -19.0,
+     "gf": 9.0,
+     "losses": 6.0,
+     "played": 11.0,
+     "points": 7.0,
+     "rank": 17.0,
+     "team": "1. FC Union Berlin",
+     "wins": 1.0
+    },
+    {
+     "draws": 2.0,
+     "ga": 29.0,
+     "gd": -14.0,
+     "gf": 15.0,
+     "losses": 8.0,
+     "played": 11.0,
+     "points": 5.0,
+     "rank": 18.0,
+     "team": "Borussia Mönchengladbach",
+     "wins": 1.0
+    }
+   ]
+  }
+ ],
+ "league": "Bundesliga",
+ "updated": "2026-12-04T06:24:48.236300+00:00"
+}

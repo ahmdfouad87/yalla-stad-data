@@ -1,0 +1,129 @@
+{
+ "assists": [
+  {
+   "detail": "Matches: 13, Assists: 6",
+   "player": "Musab Al-Juwayr",
+   "team": "Al Qadsiah",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 12, Assists: 6",
+   "player": "João Félix",
+   "team": "Al Nassr",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 12, Assists: 5",
+   "player": "Julián Quiñones",
+   "team": "Al Qadsiah",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 12, Assists: 5",
+   "player": "Eduard Spertsyan",
+   "team": "Al Ahli",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 9, Assists: 5",
+   "player": "Ollie Watkins",
+   "team": "Al Hilal",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 12, Assists: 4",
+   "player": "Sadio Mané",
+   "team": "Al Nassr",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 11, Assists: 4",
+   "player": "Ivan Toney",
+   "team": "Al Ahli",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 10, Assists: 4",
+   "player": "Jason",
+   "team": "Al Fayha",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 6, Assists: 4",
+   "player": "Angelo Fulgini",
+   "team": "Al Khaleej",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 13, Assists: 3",
+   "player": "Francisco Trincão",
+   "team": "Al Ahli",
+   "value": 3.0
+  }
+ ],
+ "code": "ksa.1",
+ "goals": [
+  {
+   "detail": "Matches: 11, Goals: 16",
+   "player": "Ivan Toney",
+   "team": "Al Ahli",
+   "value": 16.0
+  },
+  {
+   "detail": "Matches: 12, Goals: 8",
+   "player": "Cristiano Ronaldo",
+   "team": "Al Nassr",
+   "value": 8.0
+  },
+  {
+   "detail": "Matches: 11, Goals: 8",
+   "player": "Tijjani Reijnders",
+   "team": "Al Qadsiah",
+   "value": 8.0
+  },
+  {
+   "detail": "Matches: 11, Goals: 8",
+   "player": "Youssef En-Nesyri",
+   "team": "Al Ittihad",
+   "value": 8.0
+  },
+  {
+   "detail": "Matches: 12, Goals: 7",
+   "player": "Julien Domingues",
+   "team": "Al Kholood",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 12, Goals: 7",
+   "player": "Alexandre Lacazette",
+   "team": "Neom SC",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 11, Goals: 7",
+   "player": "Mateo Retegui",
+   "team": "Al Qadsiah",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 9, Goals: 7",
+   "player": "Ollie Watkins",
+   "team": "Al Hilal",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 13, Goals: 6",
+   "player": "Alexandre Mendy",
+   "team": "Al Faisaly",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 13, Goals: 6",
+   "player": "Francisco Trincão",
+   "team": "Al Ahli",
+   "value": 6.0
+  }
+ ],
+ "league": "Saudi Pro League",
+ "updated": "2026-12-04T06:24:48.236300+00:00"
+}

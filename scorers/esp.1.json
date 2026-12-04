@@ -1,0 +1,129 @@
+{
+ "assists": [
+  {
+   "detail": "Matches: 15, Assists: 11",
+   "player": "Lamine Yamal",
+   "team": "Barcelona",
+   "value": 11.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 6",
+   "player": "Arda Güler",
+   "team": "Real Madrid",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 14, Assists: 6",
+   "player": "Javi Hernandez",
+   "team": "Espanyol",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 14, Assists: 5",
+   "player": "Anthony Gordon",
+   "team": "Barcelona",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 14, Assists: 5",
+   "player": "Alberto Moleiro",
+   "team": "Villarreal",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 14, Assists: 5",
+   "player": "Mariano Díaz",
+   "team": "Alavés",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 12, Assists: 5",
+   "player": "Fermín López",
+   "team": "Barcelona",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 11, Assists: 5",
+   "player": "Julián Álvarez",
+   "team": "Atlético Madrid",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 4",
+   "player": "Pedri",
+   "team": "Barcelona",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 4",
+   "player": "Álex Baena",
+   "team": "Atlético Madrid",
+   "value": 4.0
+  }
+ ],
+ "code": "esp.1",
+ "goals": [
+  {
+   "detail": "Matches: 14, Goals: 19",
+   "player": "Raphinha",
+   "team": "Barcelona",
+   "value": 19.0
+  },
+  {
+   "detail": "Matches: 15, Goals: 14",
+   "player": "Kylian Mbappé",
+   "team": "Real Madrid",
+   "value": 14.0
+  },
+  {
+   "detail": "Matches: 15, Goals: 12",
+   "player": "Lamine Yamal",
+   "team": "Barcelona",
+   "value": 12.0
+  },
+  {
+   "detail": "Matches: 14, Goals: 12",
+   "player": "Yassir Zabiri",
+   "team": "Racing Santander",
+   "value": 12.0
+  },
+  {
+   "detail": "Matches: 14, Goals: 9",
+   "player": "Ante Budimir",
+   "team": "Osasuna",
+   "value": 9.0
+  },
+  {
+   "detail": "Matches: 12, Goals: 8",
+   "player": "Fermín López",
+   "team": "Barcelona",
+   "value": 8.0
+  },
+  {
+   "detail": "Matches: 14, Goals: 7",
+   "player": "Roberto Fernández",
+   "team": "Espanyol",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 14, Goals: 7",
+   "player": "Sergio Camello",
+   "team": "Rayo Vallecano",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 10, Goals: 7",
+   "player": "Adrián Niño",
+   "team": "Málaga",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 15, Goals: 6",
+   "player": "Álex Baena",
+   "team": "Atlético Madrid",
+   "value": 6.0
+  }
+ ],
+ "league": "LaLiga",
+ "updated": "2026-12-04T06:24:48.236300+00:00"
+}

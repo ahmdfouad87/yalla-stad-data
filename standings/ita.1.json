@@ -1,0 +1,252 @@
+{
+ "code": "ita.1",
+ "groups": [
+  {
+   "name": "2026-2027 Italian Serie A",
+   "table": [
+    {
+     "draws": 2.0,
+     "ga": 10.0,
+     "gd": 20.0,
+     "gf": 30.0,
+     "losses": 0.0,
+     "played": 13.0,
+     "points": 35.0,
+     "rank": 1.0,
+     "team": "Lazio",
+     "wins": 11.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 11.0,
+     "gd": 29.0,
+     "gf": 40.0,
+     "losses": 0.0,
+     "played": 13.0,
+     "points": 33.0,
+     "rank": 2.0,
+     "team": "AS Roma",
+     "wins": 10.0
+    },
+    {
+     "draws": 2.0,
+     "ga": 17.0,
+     "gd": 19.0,
+     "gf": 36.0,
+     "losses": 1.0,
+     "played": 13.0,
+     "points": 32.0,
+     "rank": 3.0,
+     "team": "Internazionale",
+     "wins": 10.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 14.0,
+     "gd": 15.0,
+     "gf": 29.0,
+     "losses": 1.0,
+     "played": 13.0,
+     "points": 30.0,
+     "rank": 4.0,
+     "team": "AC Milan",
+     "wins": 9.0
+    },
+    {
+     "draws": 2.0,
+     "ga": 10.0,
+     "gd": 13.0,
+     "gf": 23.0,
+     "losses": 2.0,
+     "played": 13.0,
+     "points": 29.0,
+     "rank": 5.0,
+     "team": "Como",
+     "wins": 9.0
+    },
+    {
+     "draws": 2.0,
+     "ga": 20.0,
+     "gd": 8.0,
+     "gf": 28.0,
+     "losses": 4.0,
+     "played": 13.0,
+     "points": 23.0,
+     "rank": 6.0,
+     "team": "Frosinone",
+     "wins": 7.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 15.0,
+     "gd": 4.0,
+     "gf": 19.0,
+     "losses": 4.0,
+     "played": 13.0,
+     "points": 21.0,
+     "rank": 7.0,
+     "team": "Juventus",
+     "wins": 6.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 14.0,
+     "gd": 5.0,
+     "gf": 19.0,
+     "losses": 4.0,
+     "played": 13.0,
+     "points": 19.0,
+     "rank": 8.0,
+     "team": "Napoli",
+     "wins": 5.0
+    },
+    {
+     "draws": 4.0,
+     "ga": 15.0,
+     "gd": 2.0,
+     "gf": 17.0,
+     "losses": 4.0,
+     "played": 13.0,
+     "points": 19.0,
+     "rank": 9.0,
+     "team": "Bologna",
+     "wins": 5.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 25.0,
+     "gd": -2.0,
+     "gf": 23.0,
+     "losses": 5.0,
+     "played": 13.0,
+     "points": 18.0,
+     "rank": 10.0,
+     "team": "Atalanta",
+     "wins": 5.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 20.0,
+     "gd": -7.0,
+     "gf": 13.0,
+     "losses": 7.0,
+     "played": 13.0,
+     "points": 16.0,
+     "rank": 11.0,
+     "team": "Genoa",
+     "wins": 5.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 18.0,
+     "gd": -8.0,
+     "gf": 10.0,
+     "losses": 7.0,
+     "played": 13.0,
+     "points": 16.0,
+     "rank": 12.0,
+     "team": "Cagliari",
+     "wins": 5.0
+    },
+    {
+     "draws": 2.0,
+     "ga": 20.0,
+     "gd": -4.0,
+     "gf": 16.0,
+     "losses": 7.0,
+     "played": 13.0,
+     "points": 14.0,
+     "rank": 13.0,
+     "team": "Torino",
+     "wins": 4.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 29.0,
+     "gd": -9.0,
+     "gf": 20.0,
+     "losses": 9.0,
+     "played": 13.0,
+     "points": 10.0,
+     "rank": 14.0,
+     "team": "Monza",
+     "wins": 3.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 27.0,
+     "gd": -14.0,
+     "gf": 13.0,
+     "losses": 9.0,
+     "played": 13.0,
+     "points": 10.0,
+     "rank": 15.0,
+     "team": "Lecce",
+     "wins": 3.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 29.0,
+     "gd": -12.0,
+     "gf": 17.0,
+     "losses": 8.0,
+     "played": 13.0,
+     "points": 9.0,
+     "rank": 16.0,
+     "team": "Fiorentina",
+     "wins": 2.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 26.0,
+     "gd": -12.0,
+     "gf": 14.0,
+     "losses": 8.0,
+     "played": 13.0,
+     "points": 9.0,
+     "rank": 17.0,
+     "team": "Udinese",
+     "wins": 2.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 31.0,
+     "gd": -15.0,
+     "gf": 16.0,
+     "losses": 8.0,
+     "played": 13.0,
+     "points": 9.0,
+     "rank": 18.0,
+     "team": "Sassuolo",
+     "wins": 2.0
+    },
+    {
+     "draws": 2.0,
+     "ga": 25.0,
+     "gd": -15.0,
+     "gf": 10.0,
+     "losses": 9.0,
+     "played": 13.0,
+     "points": 8.0,
+     "rank": 19.0,
+     "team": "Parma",
+     "wins": 2.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 25.0,
+     "gd": -17.0,
+     "gf": 8.0,
+     "losses": 10.0,
+     "played": 13.0,
+     "points": 7.0,
+     "rank": 20.0,
+     "team": "Venezia",
+     "wins": 2.0
+    }
+   ]
+  }
+ ],
+ "league": "Serie A",
+ "updated": "2026-12-04T06:24:48.236300+00:00"
+}
