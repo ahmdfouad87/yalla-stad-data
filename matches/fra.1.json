@@ -4,11 +4,11 @@
  "matches": [
   {
    "away": "Paris Saint-Germain",
-   "away_score": "0",
+   "away_score": "2",
    "date": "2026-12-04T19:45Z",
    "home": "Toulouse",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "AJ Auxerre",
@@ -147,5 +147,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-04T06:24:48.236300+00:00"
+ "updated": "2026-12-05T12:48:33.344950+00:00"
 }

@@ -18,11 +18,11 @@
     },
     {
      "draws": 3.0,
-     "ga": 11.0,
-     "gd": 29.0,
+     "ga": 12.0,
+     "gd": 28.0,
      "gf": 40.0,
-     "losses": 0.0,
-     "played": 13.0,
+     "losses": 1.0,
+     "played": 14.0,
      "points": 33.0,
      "rank": 2.0,
      "team": "AS Roma",
@@ -77,6 +77,18 @@
      "wins": 7.0
     },
     {
+     "draws": 4.0,
+     "ga": 15.0,
+     "gd": 3.0,
+     "gf": 18.0,
+     "losses": 4.0,
+     "played": 14.0,
+     "points": 22.0,
+     "rank": 7.0,
+     "team": "Bologna",
+     "wins": 6.0
+    },
+    {
      "draws": 3.0,
      "ga": 15.0,
      "gd": 4.0,
@@ -84,7 +96,7 @@
      "losses": 4.0,
      "played": 13.0,
      "points": 21.0,
-     "rank": 7.0,
+     "rank": 8.0,
      "team": "Juventus",
      "wins": 6.0
     },
@@ -96,20 +108,8 @@
      "losses": 4.0,
      "played": 13.0,
      "points": 19.0,
-     "rank": 8.0,
-     "team": "Napoli",
-     "wins": 5.0
-    },
-    {
-     "draws": 4.0,
-     "ga": 15.0,
-     "gd": 2.0,
-     "gf": 17.0,
-     "losses": 4.0,
-     "played": 13.0,
-     "points": 19.0,
      "rank": 9.0,
-     "team": "Bologna",
+     "team": "Napoli",
      "wins": 5.0
     },
     {
@@ -248,5 +248,5 @@
   }
  ],
  "league": "Serie A",
- "updated": "2026-12-04T06:24:48.236300+00:00"
+ "updated": "2026-12-05T12:48:33.344950+00:00"
 }

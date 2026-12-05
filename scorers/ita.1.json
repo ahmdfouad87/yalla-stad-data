@@ -19,13 +19,13 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 12, Assists: 5",
+   "detail": "Matches: 13, Assists: 5",
    "player": "Wesley",
    "team": "AS Roma",
    "value": 5.0
   },
   {
-   "detail": "Matches: 10, Assists: 5",
+   "detail": "Matches: 11, Assists: 5",
    "player": "Juan Miranda",
    "team": "Bologna",
    "value": 5.0
@@ -64,7 +64,7 @@
  "code": "ita.1",
  "goals": [
   {
-   "detail": "Matches: 12, Goals: 13",
+   "detail": "Matches: 13, Goals: 13",
    "player": "Donyell Malen",
    "team": "AS Roma",
    "value": 13.0
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Serie A",
- "updated": "2026-12-04T06:24:48.236300+00:00"
+ "updated": "2026-12-05T12:48:33.344950+00:00"
 }

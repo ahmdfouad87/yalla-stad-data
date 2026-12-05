@@ -87,8 +87,8 @@
    "away_score": "0",
    "date": "2026-12-05T12:30Z",
    "home": "Chelsea",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "First Half"
   },
   {
    "away": "Hull City",
@@ -243,5 +243,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-04T06:24:48.236300+00:00"
+ "updated": "2026-12-05T12:48:33.344950+00:00"
 }

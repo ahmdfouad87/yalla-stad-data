@@ -77,6 +77,18 @@
      "wins": 7.0
     },
     {
+     "draws": 5.0,
+     "ga": 21.0,
+     "gd": 1.0,
+     "gf": 22.0,
+     "losses": 5.0,
+     "played": 15.0,
+     "points": 20.0,
+     "rank": 7.0,
+     "team": "Alavés",
+     "wins": 5.0
+    },
+    {
      "draws": 2.0,
      "ga": 33.0,
      "gd": -10.0,
@@ -84,7 +96,7 @@
      "losses": 6.0,
      "played": 14.0,
      "points": 20.0,
-     "rank": 7.0,
+     "rank": 8.0,
      "team": "Racing Santander",
      "wins": 6.0
     },
@@ -96,20 +108,8 @@
      "losses": 4.0,
      "played": 13.0,
      "points": 19.0,
-     "rank": 8.0,
-     "team": "Athletic Club",
-     "wins": 5.0
-    },
-    {
-     "draws": 4.0,
-     "ga": 19.0,
-     "gd": 1.0,
-     "gf": 20.0,
-     "losses": 5.0,
-     "played": 14.0,
-     "points": 19.0,
      "rank": 9.0,
-     "team": "Alavés",
+     "team": "Athletic Club",
      "wins": 5.0
     },
     {
@@ -125,13 +125,13 @@
      "wins": 5.0
     },
     {
-     "draws": 4.0,
-     "ga": 14.0,
+     "draws": 5.0,
+     "ga": 16.0,
      "gd": 0.0,
-     "gf": 14.0,
+     "gf": 16.0,
      "losses": 6.0,
-     "played": 14.0,
-     "points": 16.0,
+     "played": 15.0,
+     "points": 17.0,
      "rank": 11.0,
      "team": "Espanyol",
      "wins": 4.0
@@ -248,5 +248,5 @@
   }
  ],
  "league": "LaLiga",
- "updated": "2026-12-04T06:24:48.236300+00:00"
+ "updated": "2026-12-05T12:48:33.344950+00:00"
 }

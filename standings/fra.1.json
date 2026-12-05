@@ -7,14 +7,14 @@
     {
      "draws": 2.0,
      "ga": 12.0,
-     "gd": 15.0,
-     "gf": 27.0,
+     "gd": 17.0,
+     "gf": 29.0,
      "losses": 1.0,
-     "played": 12.0,
-     "points": 29.0,
+     "played": 13.0,
+     "points": 32.0,
      "rank": 1.0,
      "team": "Paris Saint-Germain",
-     "wins": 9.0
+     "wins": 10.0
     },
     {
      "draws": 2.0,
@@ -114,11 +114,11 @@
     },
     {
      "draws": 5.0,
-     "ga": 17.0,
-     "gd": 2.0,
+     "ga": 19.0,
+     "gd": 0.0,
      "gf": 19.0,
-     "losses": 3.0,
-     "played": 12.0,
+     "losses": 4.0,
+     "played": 13.0,
      "points": 17.0,
      "rank": 10.0,
      "team": "Toulouse",
@@ -224,5 +224,5 @@
   }
  ],
  "league": "Ligue 1",
- "updated": "2026-12-04T06:24:48.236300+00:00"
+ "updated": "2026-12-05T12:48:33.344950+00:00"
 }

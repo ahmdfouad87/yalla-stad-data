@@ -77,6 +77,12 @@
   },
   {
    "detail": "Matches: 11, Goals: 7",
+   "player": "Michael Olise",
+   "team": "Bayern Munich",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 11, Goals: 7",
    "player": "Phillip Tietz",
    "team": "Mainz",
    "value": 7.0
@@ -112,12 +118,6 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 10, Goals: 6",
-   "player": "Michael Olise",
-   "team": "Bayern Munich",
-   "value": 6.0
-  },
-  {
    "detail": "Matches: 9, Goals: 6",
    "player": "Rômulo",
    "team": "RB Leipzig",
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Bundesliga",
- "updated": "2026-12-04T06:24:48.236300+00:00"
+ "updated": "2026-12-05T12:48:33.344950+00:00"
 }

@@ -5,6 +5,18 @@
    "name": "2026-27 German Bundesliga",
    "table": [
     {
+     "draws": 5.0,
+     "ga": 10.0,
+     "gd": 21.0,
+     "gf": 31.0,
+     "losses": 0.0,
+     "played": 12.0,
+     "points": 26.0,
+     "rank": 1.0,
+     "team": "Bayern Munich",
+     "wins": 7.0
+    },
+    {
      "draws": 3.0,
      "ga": 9.0,
      "gd": 9.0,
@@ -12,21 +24,9 @@
      "losses": 1.0,
      "played": 11.0,
      "points": 24.0,
-     "rank": 1.0,
+     "rank": 2.0,
      "team": "Borussia Dortmund",
      "wins": 7.0
-    },
-    {
-     "draws": 5.0,
-     "ga": 10.0,
-     "gd": 20.0,
-     "gf": 30.0,
-     "losses": 0.0,
-     "played": 11.0,
-     "points": 23.0,
-     "rank": 2.0,
-     "team": "Bayern Munich",
-     "wins": 6.0
     },
     {
      "draws": 2.0,
@@ -126,11 +126,11 @@
     },
     {
      "draws": 4.0,
-     "ga": 16.0,
-     "gd": 0.0,
+     "ga": 17.0,
+     "gd": -1.0,
      "gf": 16.0,
-     "losses": 4.0,
-     "played": 11.0,
+     "losses": 5.0,
+     "played": 12.0,
      "points": 13.0,
      "rank": 11.0,
      "team": "SC Paderborn 07",
@@ -224,5 +224,5 @@
   }
  ],
  "league": "Bundesliga",
- "updated": "2026-12-04T06:24:48.236300+00:00"
+ "updated": "2026-12-05T12:48:33.344950+00:00"
 }
