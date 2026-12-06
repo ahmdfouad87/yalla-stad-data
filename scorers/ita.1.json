@@ -25,10 +25,28 @@
    "value": 5.0
   },
   {
+   "detail": "Matches: 12, Assists: 5",
+   "player": "Andy Diouf",
+   "team": "Internazionale",
+   "value": 5.0
+  },
+  {
    "detail": "Matches: 11, Assists: 5",
    "player": "Juan Miranda",
    "team": "Bologna",
    "value": 5.0
+  },
+  {
+   "detail": "Matches: 14, Assists: 4",
+   "player": "Romano Schmid",
+   "team": "Frosinone",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 13, Assists: 4",
+   "player": "Yan Couto",
+   "team": "Como",
+   "value": 4.0
   },
   {
    "detail": "Matches: 13, Assists: 4",
@@ -38,26 +56,8 @@
   },
   {
    "detail": "Matches: 13, Assists: 4",
-   "player": "Romano Schmid",
-   "team": "Frosinone",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 12, Assists: 4",
-   "player": "Yan Couto",
-   "team": "Como",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 12, Assists: 4",
    "player": "Nico Paz",
    "team": "Como",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 12, Assists: 4",
-   "player": "Tijjani Noslin",
-   "team": "Lazio",
    "value": 4.0
   }
  ],
@@ -70,10 +70,22 @@
    "value": 13.0
   },
   {
-   "detail": "Matches: 12, Goals: 11",
+   "detail": "Matches: 13, Goals: 12",
    "player": "Gustavo Varela",
    "team": "Monza",
-   "value": 11.0
+   "value": 12.0
+  },
+  {
+   "detail": "Matches: 13, Goals: 9",
+   "player": "Marcus Thuram",
+   "team": "Internazionale",
+   "value": 9.0
+  },
+  {
+   "detail": "Matches: 14, Goals: 8",
+   "player": "Pio Esposito",
+   "team": "Internazionale",
+   "value": 8.0
   },
   {
    "detail": "Matches: 13, Goals: 8",
@@ -82,28 +94,16 @@
    "value": 8.0
   },
   {
-   "detail": "Matches: 12, Goals: 8",
-   "player": "Marcus Thuram",
-   "team": "Internazionale",
-   "value": 8.0
-  },
-  {
-   "detail": "Matches: 10, Goals: 8",
+   "detail": "Matches: 11, Goals: 8",
    "player": "Antonio Raimondo",
    "team": "Frosinone",
    "value": 8.0
   },
   {
-   "detail": "Matches: 13, Goals: 7",
+   "detail": "Matches: 14, Goals: 7",
    "player": "Tasos Douvikas",
    "team": "Como",
    "value": 7.0
-  },
-  {
-   "detail": "Matches: 13, Goals: 6",
-   "player": "Pio Esposito",
-   "team": "Internazionale",
-   "value": 6.0
   },
   {
    "detail": "Matches: 12, Goals: 6",
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Serie A",
- "updated": "2026-12-05T12:48:33.344950+00:00"
+ "updated": "2026-12-06T12:47:07.763666+00:00"
 }

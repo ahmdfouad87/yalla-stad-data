@@ -15,32 +15,32 @@
    "away_score": "0",
    "date": "2026-12-05T14:00Z",
    "home": "Monza",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Internazionale",
-   "away_score": "0",
+   "away_score": "4",
    "date": "2026-12-05T17:00Z",
    "home": "Frosinone",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "4",
+   "status": "Full Time"
   },
   {
    "away": "Lecce",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-05T19:45Z",
    "home": "Napoli",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "Torino",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-06T11:30Z",
    "home": "Genoa",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Second Half"
   },
   {
    "away": "Atalanta",
@@ -163,5 +163,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-05T12:48:33.344950+00:00"
+ "updated": "2026-12-06T12:47:07.763666+00:00"
 }

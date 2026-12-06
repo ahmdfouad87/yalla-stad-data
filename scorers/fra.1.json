@@ -1,7 +1,7 @@
 {
  "assists": [
   {
-   "detail": "Matches: 12, Assists: 8",
+   "detail": "Matches: 13, Assists: 8",
    "player": "Florian Thauvin",
    "team": "Lens",
    "value": 8.0
@@ -13,10 +13,16 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 11, Assists: 5",
+   "detail": "Matches: 12, Assists: 5",
    "player": "Lassine Sinayoko",
    "team": "Paris FC",
    "value": 5.0
+  },
+  {
+   "detail": "Matches: 13, Assists: 4",
+   "player": "Gessime Yassine",
+   "team": "Strasbourg",
+   "value": 4.0
   },
   {
    "detail": "Matches: 12, Assists: 4",
@@ -31,33 +37,27 @@
    "value": 4.0
   },
   {
-   "detail": "Matches: 12, Assists: 4",
-   "player": "Gessime Yassine",
-   "team": "Strasbourg",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 12, Assists: 3",
-   "player": "Zachary Athekame",
-   "team": "Lyon",
+   "detail": "Matches: 13, Assists: 3",
+   "player": "Branco van den Boomen",
+   "team": "Angers",
    "value": 3.0
   },
   {
-   "detail": "Matches: 12, Assists: 3",
+   "detail": "Matches: 13, Assists: 3",
+   "player": "Vanderson",
+   "team": "AS Monaco",
+   "value": 3.0
+  },
+  {
+   "detail": "Matches: 13, Assists: 3",
    "player": "Pablo Pagis",
    "team": "Paris FC",
    "value": 3.0
   },
   {
    "detail": "Matches: 12, Assists: 3",
-   "player": "Corentin Tolisso",
+   "player": "Zachary Athekame",
    "team": "Lyon",
-   "value": 3.0
-  },
-  {
-   "detail": "Matches: 12, Assists: 3",
-   "player": "Romain Faivre",
-   "team": "AJ Auxerre",
    "value": 3.0
   }
  ],
@@ -65,14 +65,14 @@
  "goals": [
   {
    "detail": "Matches: 12, Goals: 9",
-   "player": "Amine Gouiri",
-   "team": "Marseille",
+   "player": "Lassine Sinayoko",
+   "team": "Paris FC",
    "value": 9.0
   },
   {
-   "detail": "Matches: 11, Goals: 9",
-   "player": "Lassine Sinayoko",
-   "team": "Paris FC",
+   "detail": "Matches: 12, Goals: 9",
+   "player": "Amine Gouiri",
+   "team": "Marseille",
    "value": 9.0
   },
   {
@@ -88,15 +88,21 @@
    "value": 9.0
   },
   {
+   "detail": "Matches: 11, Goals: 7",
+   "player": "Cameron Archer",
+   "team": "AJ Auxerre",
+   "value": 7.0
+  },
+  {
    "detail": "Matches: 13, Goals: 6",
-   "player": "Ferran Torres",
-   "team": "Paris Saint-Germain",
+   "player": "Louis Mafouta",
+   "team": "Le Mans",
    "value": 6.0
   },
   {
-   "detail": "Matches: 12, Goals: 6",
-   "player": "Louis Mafouta",
-   "team": "Le Mans",
+   "detail": "Matches: 13, Goals: 6",
+   "player": "Ferran Torres",
+   "team": "Paris Saint-Germain",
    "value": 6.0
   },
   {
@@ -107,23 +113,17 @@
   },
   {
    "detail": "Matches: 10, Goals: 6",
-   "player": "Cameron Archer",
-   "team": "AJ Auxerre",
-   "value": 6.0
-  },
-  {
-   "detail": "Matches: 10, Goals: 6",
    "player": "Boulaye Dia",
    "team": "Stade Rennais",
    "value": 6.0
   },
   {
-   "detail": "Matches: 7, Goals: 6",
+   "detail": "Matches: 8, Goals: 6",
    "player": "Abdallah Sima",
    "team": "Lens",
    "value": 6.0
   }
  ],
  "league": "Ligue 1",
- "updated": "2026-12-05T12:48:33.344950+00:00"
+ "updated": "2026-12-06T12:47:07.763666+00:00"
 }

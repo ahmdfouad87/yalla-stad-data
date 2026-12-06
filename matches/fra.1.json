@@ -12,27 +12,27 @@
   },
   {
    "away": "AJ Auxerre",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-05T16:15Z",
    "home": "Lille",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Full Time"
   },
   {
    "away": "Angers",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-05T19:45Z",
    "home": "AS Monaco",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Le Havre AC",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-05T19:45Z",
    "home": "Lens",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "Le Mans",
@@ -40,15 +40,15 @@
    "date": "2026-12-05T19:45Z",
    "home": "Paris FC",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "Lorient",
-   "away_score": "0",
+   "away_score": "2",
    "date": "2026-12-05T19:45Z",
    "home": "Strasbourg",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "Lyon",
@@ -147,5 +147,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-05T12:48:33.344950+00:00"
+ "updated": "2026-12-06T12:47:07.763666+00:00"
 }

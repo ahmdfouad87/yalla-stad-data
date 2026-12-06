@@ -32,6 +32,12 @@
   },
   {
    "detail": "Matches: 13, Assists: 4",
+   "player": "Mourad Batna",
+   "team": "Al Fateh",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 13, Assists: 4",
    "player": "Sadio Mané",
    "team": "Al Nassr",
    "value": 4.0
@@ -44,20 +50,14 @@
   },
   {
    "detail": "Matches: 11, Assists: 4",
-   "player": "George Ilenikhena",
-   "team": "Al Ittihad",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 10, Assists: 4",
    "player": "Jason",
    "team": "Al Fayha",
    "value": 4.0
   },
   {
-   "detail": "Matches: 7, Assists: 4",
-   "player": "Angelo Fulgini",
-   "team": "Al Khaleej",
+   "detail": "Matches: 11, Assists: 4",
+   "player": "George Ilenikhena",
+   "team": "Al Ittihad",
    "value": 4.0
   }
  ],
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Saudi Pro League",
- "updated": "2026-12-05T12:48:33.344950+00:00"
+ "updated": "2026-12-06T12:47:07.763666+00:00"
 }

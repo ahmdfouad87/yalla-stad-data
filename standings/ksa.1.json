@@ -137,28 +137,40 @@
      "wins": 4.0
     },
     {
-     "draws": 3.0,
-     "ga": 26.0,
-     "gd": -15.0,
-     "gf": 11.0,
+     "draws": 5.0,
+     "ga": 23.0,
+     "gd": -4.0,
+     "gf": 19.0,
      "losses": 6.0,
-     "played": 12.0,
-     "points": 12.0,
+     "played": 14.0,
+     "points": 14.0,
      "rank": 12.0,
-     "team": "Al Riyadh",
+     "team": "Al Fayha",
      "wins": 3.0
     },
     {
-     "draws": 5.0,
-     "ga": 22.0,
-     "gd": -6.0,
-     "gf": 16.0,
-     "losses": 6.0,
-     "played": 13.0,
-     "points": 11.0,
+     "draws": 4.0,
+     "ga": 23.0,
+     "gd": -3.0,
+     "gf": 20.0,
+     "losses": 7.0,
+     "played": 14.0,
+     "points": 13.0,
      "rank": 13.0,
-     "team": "Al Fayha",
-     "wins": 2.0
+     "team": "Al Hazem",
+     "wins": 3.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 32.0,
+     "gd": -19.0,
+     "gf": 13.0,
+     "losses": 7.0,
+     "played": 13.0,
+     "points": 12.0,
+     "rank": 14.0,
+     "team": "Al Riyadh",
+     "wins": 3.0
     },
     {
      "draws": 5.0,
@@ -168,29 +180,17 @@
      "losses": 7.0,
      "played": 14.0,
      "points": 11.0,
-     "rank": 14.0,
+     "rank": 15.0,
      "team": "Al Faisaly",
      "wins": 2.0
     },
     {
-     "draws": 4.0,
-     "ga": 21.0,
-     "gd": -7.0,
-     "gf": 14.0,
-     "losses": 7.0,
-     "played": 13.0,
-     "points": 10.0,
-     "rank": 15.0,
-     "team": "Al Hazem",
-     "wins": 2.0
-    },
-    {
      "draws": 3.0,
-     "ga": 25.0,
-     "gd": -14.0,
-     "gf": 11.0,
-     "losses": 8.0,
-     "played": 13.0,
+     "ga": 28.0,
+     "gd": -16.0,
+     "gf": 12.0,
+     "losses": 9.0,
+     "played": 14.0,
      "points": 9.0,
      "rank": 16.0,
      "team": "Al Fateh",
@@ -224,5 +224,5 @@
   }
  ],
  "league": "Saudi Pro League",
- "updated": "2026-12-05T12:48:33.344950+00:00"
+ "updated": "2026-12-06T12:47:07.763666+00:00"
 }

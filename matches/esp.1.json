@@ -28,35 +28,35 @@
   },
   {
    "away": "Deportivo",
-   "away_score": "0",
+   "away_score": "2",
    "date": "2026-12-05T13:00Z",
    "home": "Racing Santander",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Full Time"
   },
   {
    "away": "Levante",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-05T15:15Z",
    "home": "Rayo Vallecano",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Real Sociedad",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-05T17:30Z",
    "home": "Villarreal",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "3",
+   "status": "Full Time"
   },
   {
    "away": "Celta Vigo",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-05T20:00Z",
    "home": "Barcelona",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "4",
+   "status": "Full Time"
   },
   {
    "away": "Elche",
@@ -187,5 +187,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-05T12:48:33.344950+00:00"
+ "updated": "2026-12-06T12:47:07.763666+00:00"
 }

@@ -29,13 +29,13 @@
      "wins": 10.0
     },
     {
-     "draws": 2.0,
-     "ga": 17.0,
+     "draws": 3.0,
+     "ga": 21.0,
      "gd": 19.0,
-     "gf": 36.0,
+     "gf": 40.0,
      "losses": 1.0,
-     "played": 13.0,
-     "points": 32.0,
+     "played": 14.0,
+     "points": 33.0,
      "rank": 3.0,
      "team": "Internazionale",
      "wins": 10.0
@@ -54,24 +54,24 @@
     },
     {
      "draws": 2.0,
-     "ga": 10.0,
-     "gd": 13.0,
+     "ga": 12.0,
+     "gd": 11.0,
      "gf": 23.0,
-     "losses": 2.0,
-     "played": 13.0,
+     "losses": 3.0,
+     "played": 14.0,
      "points": 29.0,
      "rank": 5.0,
      "team": "Como",
      "wins": 9.0
     },
     {
-     "draws": 2.0,
-     "ga": 20.0,
+     "draws": 3.0,
+     "ga": 24.0,
      "gd": 8.0,
-     "gf": 28.0,
+     "gf": 32.0,
      "losses": 4.0,
-     "played": 13.0,
-     "points": 23.0,
+     "played": 14.0,
+     "points": 24.0,
      "rank": 6.0,
      "team": "Frosinone",
      "wins": 7.0
@@ -102,11 +102,11 @@
     },
     {
      "draws": 4.0,
-     "ga": 14.0,
-     "gd": 5.0,
+     "ga": 15.0,
+     "gd": 4.0,
      "gf": 19.0,
-     "losses": 4.0,
-     "played": 13.0,
+     "losses": 5.0,
+     "played": 14.0,
      "points": 19.0,
      "rank": 9.0,
      "team": "Napoli",
@@ -163,26 +163,26 @@
     {
      "draws": 1.0,
      "ga": 29.0,
-     "gd": -9.0,
-     "gf": 20.0,
+     "gd": -7.0,
+     "gf": 22.0,
      "losses": 9.0,
-     "played": 13.0,
-     "points": 10.0,
+     "played": 14.0,
+     "points": 13.0,
      "rank": 14.0,
      "team": "Monza",
-     "wins": 3.0
+     "wins": 4.0
     },
     {
      "draws": 1.0,
      "ga": 27.0,
-     "gd": -14.0,
-     "gf": 13.0,
+     "gd": -13.0,
+     "gf": 14.0,
      "losses": 9.0,
-     "played": 13.0,
-     "points": 10.0,
+     "played": 14.0,
+     "points": 13.0,
      "rank": 15.0,
      "team": "Lecce",
-     "wins": 3.0
+     "wins": 4.0
     },
     {
      "draws": 3.0,
@@ -248,5 +248,5 @@
   }
  ],
  "league": "Serie A",
- "updated": "2026-12-05T12:48:33.344950+00:00"
+ "updated": "2026-12-06T12:47:07.763666+00:00"
 }

@@ -63,16 +63,16 @@
    "away_score": "1",
    "date": "2026-12-05T12:15Z",
    "home": "Al Fayha",
-   "home_score": "0",
-   "status": "First Half"
+   "home_score": "3",
+   "status": "Full Time"
   },
   {
    "away": "Al Hazem",
-   "away_score": "0",
+   "away_score": "6",
    "date": "2026-12-05T14:40Z",
    "home": "Al Riyadh",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Al Kholood",
@@ -169,7 +169,31 @@
    "home": "Al Ahli",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Al Kholood",
+   "away_score": "0",
+   "date": "2026-12-16T14:30Z",
+   "home": "Al Fateh",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Neom SC",
+   "away_score": "0",
+   "date": "2026-12-16T14:45Z",
+   "home": "Al Shabab",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Nassr",
+   "away_score": "0",
+   "date": "2026-12-16T17:30Z",
+   "home": "Al Fayha",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-05T12:48:33.344950+00:00"
+ "updated": "2026-12-06T12:47:07.763666+00:00"
 }
