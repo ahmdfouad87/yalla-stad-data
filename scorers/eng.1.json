@@ -1,6 +1,12 @@
 {
  "assists": [
   {
+   "detail": "Matches: 13, Assists: 6",
+   "player": "Declan Rice",
+   "team": "Arsenal",
+   "value": 6.0
+  },
+  {
    "detail": "Matches: 14, Assists: 5",
    "player": "Evanilson",
    "team": "AFC Bournemouth",
@@ -10,12 +16,6 @@
    "detail": "Matches: 14, Assists: 5",
    "player": "Florian Wirtz",
    "team": "Liverpool",
-   "value": 5.0
-  },
-  {
-   "detail": "Matches: 12, Assists: 5",
-   "player": "Declan Rice",
-   "team": "Arsenal",
    "value": 5.0
   },
   {
@@ -50,14 +50,14 @@
   },
   {
    "detail": "Matches: 13, Assists: 4",
-   "player": "Jaidon Anthony",
-   "team": "Brentford",
+   "player": "Andy Robertson",
+   "team": "Tottenham Hotspur",
    "value": 4.0
   },
   {
-   "detail": "Matches: 12, Assists: 4",
-   "player": "Bradley Barcola",
-   "team": "Liverpool",
+   "detail": "Matches: 13, Assists: 4",
+   "player": "Jaidon Anthony",
+   "team": "Brentford",
    "value": 4.0
   }
  ],
@@ -76,10 +76,22 @@
    "value": 7.0
   },
   {
+   "detail": "Matches: 14, Goals: 7",
+   "player": "Thierno Barry",
+   "team": "Everton",
+   "value": 7.0
+  },
+  {
    "detail": "Matches: 13, Goals: 7",
    "player": "Alexander Isak",
    "team": "Liverpool",
    "value": 7.0
+  },
+  {
+   "detail": "Matches: 14, Goals: 6",
+   "player": "Harvey Barnes",
+   "team": "Newcastle United",
+   "value": 6.0
   },
   {
    "detail": "Matches: 14, Goals: 6",
@@ -95,20 +107,8 @@
   },
   {
    "detail": "Matches: 13, Goals: 6",
-   "player": "Harvey Barnes",
-   "team": "Newcastle United",
-   "value": 6.0
-  },
-  {
-   "detail": "Matches: 13, Goals: 6",
    "player": "Oliver McBurnie",
    "team": "Hull City",
-   "value": 6.0
-  },
-  {
-   "detail": "Matches: 13, Goals: 6",
-   "player": "Thierno Barry",
-   "team": "Everton",
    "value": 6.0
   },
   {
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Premier League",
- "updated": "2026-12-06T12:47:07.763666+00:00"
+ "updated": "2026-12-07T14:29:52.936123+00:00"
 }

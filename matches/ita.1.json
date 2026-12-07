@@ -36,35 +36,35 @@
   },
   {
    "away": "Torino",
-   "away_score": "1",
+   "away_score": "2",
    "date": "2026-12-06T11:30Z",
    "home": "Genoa",
-   "home_score": "1",
-   "status": "Second Half"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Atalanta",
-   "away_score": "0",
+   "away_score": "2",
    "date": "2026-12-06T14:00Z",
    "home": "Lazio",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Udinese",
    "away_score": "0",
    "date": "2026-12-06T17:00Z",
    "home": "Juventus",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "4",
+   "status": "Full Time"
   },
   {
    "away": "Parma",
    "away_score": "0",
    "date": "2026-12-06T19:45Z",
    "home": "AC Milan",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Full Time"
   },
   {
    "away": "Sassuolo",
@@ -163,5 +163,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-06T12:47:07.763666+00:00"
+ "updated": "2026-12-07T14:29:52.936123+00:00"
 }

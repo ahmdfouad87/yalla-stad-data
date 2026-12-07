@@ -107,14 +107,14 @@
   },
   {
    "detail": "Matches: 12, Goals: 6",
-   "player": "Igor Matanovic",
-   "team": "SC Freiburg",
+   "player": "Felix Nmecha",
+   "team": "Borussia Dortmund",
    "value": 6.0
   },
   {
-   "detail": "Matches: 11, Goals: 6",
-   "player": "Felix Nmecha",
-   "team": "Borussia Dortmund",
+   "detail": "Matches: 12, Goals: 6",
+   "player": "Igor Matanovic",
+   "team": "SC Freiburg",
    "value": 6.0
   },
   {
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Bundesliga",
- "updated": "2026-12-06T12:47:07.763666+00:00"
+ "updated": "2026-12-07T14:29:52.936123+00:00"
 }

@@ -13,7 +13,7 @@
    "value": 7.0
   },
   {
-   "detail": "Matches: 15, Assists: 6",
+   "detail": "Matches: 16, Assists: 6",
    "player": "Arda Güler",
    "team": "Real Madrid",
    "value": 6.0
@@ -31,6 +31,18 @@
    "value": 6.0
   },
   {
+   "detail": "Matches: 12, Assists: 6",
+   "player": "Julián Álvarez",
+   "team": "Atlético Madrid",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 5",
+   "player": "Javier Guerra",
+   "team": "Valencia",
+   "value": 5.0
+  },
+  {
    "detail": "Matches: 15, Assists: 5",
    "player": "Mikel Oyarzabal",
    "team": "Real Sociedad",
@@ -38,27 +50,15 @@
   },
   {
    "detail": "Matches: 15, Assists: 5",
-   "player": "Anthony Gordon",
-   "team": "Barcelona",
+   "player": "Álex Berenguer",
+   "team": "Athletic Club",
    "value": 5.0
   },
   {
    "detail": "Matches: 15, Assists: 5",
-   "player": "Mariano Díaz",
-   "team": "Alavés",
-   "value": 5.0
-  },
-  {
-   "detail": "Matches: 11, Assists: 5",
-   "player": "Julián Álvarez",
-   "team": "Atlético Madrid",
-   "value": 5.0
-  },
-  {
-   "detail": "Matches: 16, Assists: 4",
-   "player": "Pedri",
+   "player": "Anthony Gordon",
    "team": "Barcelona",
-   "value": 4.0
+   "value": 5.0
   }
  ],
  "code": "esp.1",
@@ -70,7 +70,7 @@
    "value": 21.0
   },
   {
-   "detail": "Matches: 15, Goals: 14",
+   "detail": "Matches: 16, Goals: 14",
    "player": "Kylian Mbappé",
    "team": "Real Madrid",
    "value": 14.0
@@ -88,10 +88,10 @@
    "value": 12.0
   },
   {
-   "detail": "Matches: 14, Goals: 9",
+   "detail": "Matches: 15, Goals: 10",
    "player": "Ante Budimir",
    "team": "Osasuna",
-   "value": 9.0
+   "value": 10.0
   },
   {
    "detail": "Matches: 15, Goals: 8",
@@ -106,24 +106,24 @@
    "value": 8.0
   },
   {
+   "detail": "Matches: 16, Goals: 7",
+   "player": "Álex Baena",
+   "team": "Atlético Madrid",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 15, Goals: 7",
+   "player": "Alejandro Grimaldo",
+   "team": "Atlético Madrid",
+   "value": 7.0
+  },
+  {
    "detail": "Matches: 14, Goals: 7",
    "player": "Sergio Camello",
    "team": "Rayo Vallecano",
    "value": 7.0
-  },
-  {
-   "detail": "Matches: 13, Goals: 7",
-   "player": "Lucas Boyé",
-   "team": "Alavés",
-   "value": 7.0
-  },
-  {
-   "detail": "Matches: 12, Goals: 7",
-   "player": "Pierre-Emerick Aubameyang",
-   "team": "Deportivo",
-   "value": 7.0
   }
  ],
  "league": "LaLiga",
- "updated": "2026-12-06T12:47:07.763666+00:00"
+ "updated": "2026-12-07T14:29:52.936123+00:00"
 }

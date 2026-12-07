@@ -17,6 +17,18 @@
      "wins": 10.0
     },
     {
+     "draws": 0.0,
+     "ga": 17.0,
+     "gd": 10.0,
+     "gf": 27.0,
+     "losses": 5.0,
+     "played": 13.0,
+     "points": 24.0,
+     "rank": 2.0,
+     "team": "Marseille",
+     "wins": 8.0
+    },
+    {
      "draws": 3.0,
      "ga": 11.0,
      "gd": 10.0,
@@ -24,8 +36,20 @@
      "losses": 3.0,
      "played": 13.0,
      "points": 24.0,
-     "rank": 2.0,
+     "rank": 3.0,
      "team": "Paris FC",
+     "wins": 7.0
+    },
+    {
+     "draws": 2.0,
+     "ga": 13.0,
+     "gd": 6.0,
+     "gf": 19.0,
+     "losses": 4.0,
+     "played": 13.0,
+     "points": 23.0,
+     "rank": 4.0,
+     "team": "Lyon",
      "wins": 7.0
     },
     {
@@ -36,7 +60,7 @@
      "losses": 2.0,
      "played": 13.0,
      "points": 23.0,
-     "rank": 3.0,
+     "rank": 5.0,
      "team": "AS Monaco",
      "wins": 6.0
     },
@@ -48,56 +72,44 @@
      "losses": 3.0,
      "played": 13.0,
      "points": 22.0,
-     "rank": 4.0,
+     "rank": 6.0,
      "team": "Lille",
      "wins": 6.0
     },
     {
-     "draws": 0.0,
-     "ga": 17.0,
-     "gd": 9.0,
-     "gf": 26.0,
-     "losses": 5.0,
-     "played": 12.0,
-     "points": 21.0,
-     "rank": 5.0,
-     "team": "Marseille",
-     "wins": 7.0
-    },
-    {
      "draws": 3.0,
-     "ga": 12.0,
-     "gd": 8.0,
-     "gf": 20.0,
-     "losses": 3.0,
-     "played": 12.0,
+     "ga": 16.0,
+     "gd": 7.0,
+     "gf": 23.0,
+     "losses": 4.0,
+     "played": 13.0,
      "points": 21.0,
-     "rank": 6.0,
+     "rank": 7.0,
      "team": "Brest",
      "wins": 6.0
     },
     {
      "draws": 2.0,
-     "ga": 16.0,
-     "gd": 5.0,
+     "ga": 17.0,
+     "gd": 4.0,
      "gf": 21.0,
-     "losses": 4.0,
-     "played": 12.0,
+     "losses": 5.0,
+     "played": 13.0,
      "points": 20.0,
-     "rank": 7.0,
+     "rank": 8.0,
      "team": "Nice",
      "wins": 6.0
     },
     {
      "draws": 2.0,
-     "ga": 12.0,
-     "gd": 5.0,
-     "gf": 17.0,
-     "losses": 4.0,
-     "played": 12.0,
+     "ga": 28.0,
+     "gd": 0.0,
+     "gf": 28.0,
+     "losses": 5.0,
+     "played": 13.0,
      "points": 20.0,
-     "rank": 8.0,
-     "team": "Lyon",
+     "rank": 9.0,
+     "team": "Stade Rennais",
      "wins": 6.0
     },
     {
@@ -108,7 +120,7 @@
      "losses": 4.0,
      "played": 13.0,
      "points": 19.0,
-     "rank": 9.0,
+     "rank": 10.0,
      "team": "Lorient",
      "wins": 5.0
     },
@@ -120,7 +132,7 @@
      "losses": 6.0,
      "played": 13.0,
      "points": 17.0,
-     "rank": 10.0,
+     "rank": 11.0,
      "team": "Lens",
      "wins": 5.0
     },
@@ -132,21 +144,9 @@
      "losses": 4.0,
      "played": 13.0,
      "points": 17.0,
-     "rank": 11.0,
+     "rank": 12.0,
      "team": "Toulouse",
      "wins": 4.0
-    },
-    {
-     "draws": 2.0,
-     "ga": 25.0,
-     "gd": -1.0,
-     "gf": 24.0,
-     "losses": 5.0,
-     "played": 12.0,
-     "points": 17.0,
-     "rank": 12.0,
-     "team": "Stade Rennais",
-     "wins": 5.0
     },
     {
      "draws": 6.0,
@@ -186,11 +186,11 @@
     },
     {
      "draws": 2.0,
-     "ga": 22.0,
-     "gd": -11.0,
-     "gf": 11.0,
-     "losses": 7.0,
-     "played": 12.0,
+     "ga": 24.0,
+     "gd": -12.0,
+     "gf": 12.0,
+     "losses": 8.0,
+     "played": 13.0,
      "points": 11.0,
      "rank": 16.0,
      "team": "Troyes",
@@ -224,5 +224,5 @@
   }
  ],
  "league": "Ligue 1",
- "updated": "2026-12-06T12:47:07.763666+00:00"
+ "updated": "2026-12-07T14:29:52.936123+00:00"
 }

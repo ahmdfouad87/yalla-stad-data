@@ -1,22 +1,28 @@
 {
  "assists": [
   {
-   "detail": "Matches: 11, Assists: 7",
+   "detail": "Matches: 12, Assists: 7",
    "player": "Mattia Zaccagni",
    "team": "Lazio",
    "value": 7.0
   },
   {
-   "detail": "Matches: 11, Assists: 7",
+   "detail": "Matches: 12, Assists: 7",
    "player": "Nicola Zalewski",
    "team": "Atalanta",
    "value": 7.0
   },
   {
-   "detail": "Matches: 11, Assists: 6",
+   "detail": "Matches: 12, Assists: 6",
    "player": "Adrien Rabiot",
    "team": "AC Milan",
    "value": 6.0
+  },
+  {
+   "detail": "Matches: 13, Assists: 5",
+   "player": "Tijjani Noslin",
+   "team": "Lazio",
+   "value": 5.0
   },
   {
    "detail": "Matches: 13, Assists: 5",
@@ -53,12 +59,6 @@
    "player": "Giorgi Kvernadze",
    "team": "Frosinone",
    "value": 4.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 4",
-   "player": "Nico Paz",
-   "team": "Como",
-   "value": 4.0
   }
  ],
  "code": "ita.1",
@@ -76,6 +76,12 @@
    "value": 12.0
   },
   {
+   "detail": "Matches: 14, Goals: 9",
+   "player": "Nikola Krstovic",
+   "team": "Atalanta",
+   "value": 9.0
+  },
+  {
    "detail": "Matches: 13, Goals: 9",
    "player": "Marcus Thuram",
    "team": "Internazionale",
@@ -85,12 +91,6 @@
    "detail": "Matches: 14, Goals: 8",
    "player": "Pio Esposito",
    "team": "Internazionale",
-   "value": 8.0
-  },
-  {
-   "detail": "Matches: 13, Goals: 8",
-   "player": "Nikola Krstovic",
-   "team": "Atalanta",
    "value": 8.0
   },
   {
@@ -106,24 +106,24 @@
    "value": 7.0
   },
   {
-   "detail": "Matches: 12, Goals: 6",
+   "detail": "Matches: 13, Goals: 6",
    "player": "Milutin Osmajic",
    "team": "Genoa",
    "value": 6.0
   },
   {
-   "detail": "Matches: 12, Goals: 6",
+   "detail": "Matches: 13, Goals: 6",
    "player": "Tijjani Noslin",
    "team": "Lazio",
    "value": 6.0
   },
   {
-   "detail": "Matches: 11, Goals: 6",
+   "detail": "Matches: 12, Goals: 6",
    "player": "Adrien Rabiot",
    "team": "AC Milan",
    "value": 6.0
   }
  ],
  "league": "Serie A",
- "updated": "2026-12-06T12:47:07.763666+00:00"
+ "updated": "2026-12-07T14:29:52.936123+00:00"
 }

@@ -20,21 +20,33 @@
   },
   {
    "detail": "Matches: 13, Assists: 4",
-   "player": "Gessime Yassine",
-   "team": "Strasbourg",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 12, Assists: 4",
    "player": "Amine Gouiri",
    "team": "Marseille",
    "value": 4.0
   },
   {
-   "detail": "Matches: 12, Assists: 4",
+   "detail": "Matches: 13, Assists: 4",
    "player": "Jonathan Clauss",
    "team": "Nice",
    "value": 4.0
+  },
+  {
+   "detail": "Matches: 13, Assists: 4",
+   "player": "Gessime Yassine",
+   "team": "Strasbourg",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 13, Assists: 4",
+   "player": "Corentin Tolisso",
+   "team": "Lyon",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 13, Assists: 3",
+   "player": "Zachary Athekame",
+   "team": "Lyon",
+   "value": 3.0
   },
   {
    "detail": "Matches: 13, Assists: 3",
@@ -47,22 +59,22 @@
    "player": "Vanderson",
    "team": "AS Monaco",
    "value": 3.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 3",
-   "player": "Pablo Pagis",
-   "team": "Paris FC",
-   "value": 3.0
-  },
-  {
-   "detail": "Matches: 12, Assists: 3",
-   "player": "Zachary Athekame",
-   "team": "Lyon",
-   "value": 3.0
   }
  ],
  "code": "fra.1",
  "goals": [
+  {
+   "detail": "Matches: 10, Goals: 11",
+   "player": "Esteban Lepaul",
+   "team": "Stade Rennais",
+   "value": 11.0
+  },
+  {
+   "detail": "Matches: 13, Goals: 9",
+   "player": "Amine Gouiri",
+   "team": "Marseille",
+   "value": 9.0
+  },
   {
    "detail": "Matches: 12, Goals: 9",
    "player": "Lassine Sinayoko",
@@ -71,20 +83,8 @@
   },
   {
    "detail": "Matches: 12, Goals: 9",
-   "player": "Amine Gouiri",
-   "team": "Marseille",
-   "value": 9.0
-  },
-  {
-   "detail": "Matches: 11, Goals: 9",
    "player": "Elye Wahi",
    "team": "Nice",
-   "value": 9.0
-  },
-  {
-   "detail": "Matches: 9, Goals: 9",
-   "player": "Esteban Lepaul",
-   "team": "Stade Rennais",
    "value": 9.0
   },
   {
@@ -92,6 +92,12 @@
    "player": "Cameron Archer",
    "team": "AJ Auxerre",
    "value": 7.0
+  },
+  {
+   "detail": "Matches: 13, Goals: 6",
+   "player": "Ludovic Ajorque",
+   "team": "Brest",
+   "value": 6.0
   },
   {
    "detail": "Matches: 13, Goals: 6",
@@ -112,18 +118,12 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 10, Goals: 6",
+   "detail": "Matches: 11, Goals: 6",
    "player": "Boulaye Dia",
    "team": "Stade Rennais",
-   "value": 6.0
-  },
-  {
-   "detail": "Matches: 8, Goals: 6",
-   "player": "Abdallah Sima",
-   "team": "Lens",
    "value": 6.0
   }
  ],
  "league": "Ligue 1",
- "updated": "2026-12-06T12:47:07.763666+00:00"
+ "updated": "2026-12-07T14:29:52.936123+00:00"
 }

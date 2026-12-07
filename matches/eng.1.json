@@ -3,70 +3,6 @@
  "league": "Premier League",
  "matches": [
   {
-   "away": "Crystal Palace",
-   "away_score": "1",
-   "date": "2026-12-02T19:30Z",
-   "home": "Chelsea",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
-   "away": "Nottingham Forest",
-   "away_score": "1",
-   "date": "2026-12-02T19:30Z",
-   "home": "Hull City",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
-   "away": "Sunderland",
-   "away_score": "1",
-   "date": "2026-12-02T19:30Z",
-   "home": "Liverpool",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
-   "away": "Leeds United",
-   "away_score": "0",
-   "date": "2026-12-02T19:30Z",
-   "home": "Manchester City",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
-   "away": "Brighton & Hove Albion",
-   "away_score": "0",
-   "date": "2026-12-02T20:15Z",
-   "home": "AFC Bournemouth",
-   "home_score": "0",
-   "status": "Full Time"
-  },
-  {
-   "away": "Everton",
-   "away_score": "1",
-   "date": "2026-12-02T20:15Z",
-   "home": "Aston Villa",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
-   "away": "Arsenal",
-   "away_score": "1",
-   "date": "2026-12-02T20:15Z",
-   "home": "Brentford",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
-   "away": "Manchester United",
-   "away_score": "1",
-   "date": "2026-12-02T20:15Z",
-   "home": "Newcastle United",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
    "away": "Fulham",
    "away_score": "1",
    "date": "2026-12-03T20:00Z",
@@ -132,27 +68,27 @@
   },
   {
    "away": "Fulham",
-   "away_score": "0",
+   "away_score": "2",
    "date": "2026-12-06T14:00Z",
    "home": "Everton",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Sunderland",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-06T14:00Z",
    "home": "Newcastle United",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "Arsenal",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-06T16:30Z",
    "home": "Tottenham Hotspur",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Full Time"
   },
   {
    "away": "Brentford",
@@ -235,5 +171,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-06T12:47:07.763666+00:00"
+ "updated": "2026-12-07T14:29:52.936123+00:00"
 }

@@ -3,22 +3,6 @@
  "league": "LaLiga",
  "matches": [
   {
-   "away": "Real Madrid",
-   "away_score": "4",
-   "date": "2026-12-02T18:00Z",
-   "home": "Real Sociedad",
-   "home_score": "0",
-   "status": "Full Time"
-  },
-  {
-   "away": "Atlético Madrid",
-   "away_score": "1",
-   "date": "2026-12-02T20:30Z",
-   "home": "Barcelona",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
    "away": "Espanyol",
    "away_score": "2",
    "date": "2026-12-04T20:00Z",
@@ -63,32 +47,32 @@
    "away_score": "0",
    "date": "2026-12-06T13:00Z",
    "home": "Osasuna",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Real Madrid",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-06T15:15Z",
    "home": "Athletic Club",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Full Time"
   },
   {
    "away": "Valencia",
-   "away_score": "0",
+   "away_score": "3",
    "date": "2026-12-06T17:30Z",
    "home": "Getafe",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "Real Betis",
-   "away_score": "0",
+   "away_score": "6",
    "date": "2026-12-06T20:00Z",
    "home": "Atlético Madrid",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "5",
+   "status": "Full Time"
   },
   {
    "away": "Málaga",
@@ -187,5 +171,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-06T12:47:07.763666+00:00"
+ "updated": "2026-12-07T14:29:52.936123+00:00"
 }
