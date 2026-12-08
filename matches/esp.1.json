@@ -76,11 +76,11 @@
   },
   {
    "away": "Málaga",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-07T20:00Z",
    "home": "Sevilla",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "6",
+   "status": "Full Time"
   },
   {
    "away": "Athletic Club",
@@ -171,5 +171,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-07T14:29:52.936123+00:00"
+ "updated": "2026-12-08T15:02:58.121235+00:00"
 }

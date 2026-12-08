@@ -70,16 +70,16 @@
    "value": 18.0
   },
   {
+   "detail": "Matches: 14, Goals: 10",
+   "player": "Julien Domingues",
+   "team": "Al Kholood",
+   "value": 10.0
+  },
+  {
    "detail": "Matches: 12, Goals: 10",
    "player": "Youssef En-Nesyri",
    "team": "Al Ittihad",
    "value": 10.0
-  },
-  {
-   "detail": "Matches: 13, Goals: 9",
-   "player": "Julien Domingues",
-   "team": "Al Kholood",
-   "value": 9.0
   },
   {
    "detail": "Matches: 13, Goals: 9",
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Saudi Pro League",
- "updated": "2026-12-07T14:29:52.936123+00:00"
+ "updated": "2026-12-08T15:02:58.121235+00:00"
 }

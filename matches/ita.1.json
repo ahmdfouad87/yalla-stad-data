@@ -68,19 +68,19 @@
   },
   {
    "away": "Sassuolo",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-07T17:30Z",
    "home": "Venezia",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Cagliari",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-07T19:45Z",
    "home": "Fiorentina",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "3",
+   "status": "Full Time"
   },
   {
    "away": "Frosinone",
@@ -161,7 +161,23 @@
    "home": "Juventus",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Lazio",
+   "away_score": "0",
+   "date": "2026-12-18T17:30Z",
+   "home": "Frosinone",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Internazionale",
+   "away_score": "0",
+   "date": "2026-12-18T19:45Z",
+   "home": "Lecce",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-07T14:29:52.936123+00:00"
+ "updated": "2026-12-08T15:02:58.121235+00:00"
 }

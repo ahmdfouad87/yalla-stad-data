@@ -138,11 +138,11 @@
     },
     {
      "draws": 1.0,
-     "ga": 18.0,
-     "gd": -8.0,
-     "gf": 10.0,
-     "losses": 7.0,
-     "played": 13.0,
+     "ga": 21.0,
+     "gd": -10.0,
+     "gf": 11.0,
+     "losses": 8.0,
+     "played": 14.0,
      "points": 16.0,
      "rank": 12.0,
      "team": "Cagliari",
@@ -186,25 +186,37 @@
     },
     {
      "draws": 3.0,
-     "ga": 29.0,
-     "gd": -12.0,
-     "gf": 17.0,
+     "ga": 30.0,
+     "gd": -10.0,
+     "gf": 20.0,
      "losses": 8.0,
-     "played": 13.0,
-     "points": 9.0,
+     "played": 14.0,
+     "points": 12.0,
      "rank": 16.0,
      "team": "Fiorentina",
-     "wins": 2.0
+     "wins": 3.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 26.0,
+     "gd": -16.0,
+     "gf": 10.0,
+     "losses": 10.0,
+     "played": 14.0,
+     "points": 10.0,
+     "rank": 17.0,
+     "team": "Venezia",
+     "wins": 3.0
     },
     {
      "draws": 3.0,
-     "ga": 31.0,
-     "gd": -15.0,
-     "gf": 16.0,
-     "losses": 8.0,
-     "played": 13.0,
+     "ga": 33.0,
+     "gd": -16.0,
+     "gf": 17.0,
+     "losses": 9.0,
+     "played": 14.0,
      "points": 9.0,
-     "rank": 17.0,
+     "rank": 18.0,
      "team": "Sassuolo",
      "wins": 2.0
     },
@@ -216,7 +228,7 @@
      "losses": 9.0,
      "played": 14.0,
      "points": 9.0,
-     "rank": 18.0,
+     "rank": 19.0,
      "team": "Udinese",
      "wins": 2.0
     },
@@ -228,25 +240,13 @@
      "losses": 10.0,
      "played": 14.0,
      "points": 8.0,
-     "rank": 19.0,
-     "team": "Parma",
-     "wins": 2.0
-    },
-    {
-     "draws": 1.0,
-     "ga": 25.0,
-     "gd": -17.0,
-     "gf": 8.0,
-     "losses": 10.0,
-     "played": 13.0,
-     "points": 7.0,
      "rank": 20.0,
-     "team": "Venezia",
+     "team": "Parma",
      "wins": 2.0
     }
    ]
   }
  ],
  "league": "Serie A",
- "updated": "2026-12-07T14:29:52.936123+00:00"
+ "updated": "2026-12-08T15:02:58.121235+00:00"
 }

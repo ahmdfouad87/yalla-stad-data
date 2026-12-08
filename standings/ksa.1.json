@@ -101,13 +101,13 @@
      "wins": 5.0
     },
     {
-     "draws": 3.0,
-     "ga": 28.0,
+     "draws": 4.0,
+     "ga": 29.0,
      "gd": -6.0,
-     "gf": 22.0,
+     "gf": 23.0,
      "losses": 5.0,
-     "played": 13.0,
-     "points": 18.0,
+     "played": 14.0,
+     "points": 19.0,
      "rank": 9.0,
      "team": "Al Kholood",
      "wins": 5.0
@@ -209,13 +209,13 @@
      "wins": 1.0
     },
     {
-     "draws": 3.0,
-     "ga": 22.0,
+     "draws": 4.0,
+     "ga": 23.0,
      "gd": -14.0,
-     "gf": 8.0,
+     "gf": 9.0,
      "losses": 10.0,
-     "played": 13.0,
-     "points": 3.0,
+     "played": 14.0,
+     "points": 4.0,
      "rank": 18.0,
      "team": "Abha",
      "wins": 0.0
@@ -224,5 +224,5 @@
   }
  ],
  "league": "Saudi Pro League",
- "updated": "2026-12-07T14:29:52.936123+00:00"
+ "updated": "2026-12-08T15:02:58.121235+00:00"
 }
