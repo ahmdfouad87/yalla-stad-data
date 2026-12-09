@@ -3,14 +3,6 @@
  "league": "Serie A",
  "matches": [
   {
-   "away": "AS Roma",
-   "away_score": "0",
-   "date": "2026-12-04T19:45Z",
-   "home": "Bologna",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
    "away": "Como",
    "away_score": "0",
    "date": "2026-12-05T14:00Z",
@@ -177,7 +169,31 @@
    "home": "Lecce",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Parma",
+   "away_score": "0",
+   "date": "2026-12-19T14:00Z",
+   "home": "Sassuolo",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Como",
+   "away_score": "0",
+   "date": "2026-12-19T17:00Z",
+   "home": "AC Milan",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Juventus",
+   "away_score": "0",
+   "date": "2026-12-19T19:45Z",
+   "home": "AS Roma",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-08T15:02:58.121235+00:00"
+ "updated": "2026-12-09T17:32:22.851723+00:00"
 }

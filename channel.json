@@ -24,12 +24,17 @@
    "date": "2026-12-08",
    "subscribers": "75",
    "videos": "16"
+  },
+  {
+   "date": "2026-12-09",
+   "subscribers": "76",
+   "videos": "16"
   }
  ],
  "latest": {
-  "date": "2026-12-08",
-  "subscribers": "75",
+  "date": "2026-12-09",
+  "subscribers": "76",
   "videos": "16"
  },
- "updated": "2026-12-08T15:02:58.121235+00:00"
+ "updated": "2026-12-09T17:32:22.851723+00:00"
 }
