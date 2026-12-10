@@ -3,22 +3,6 @@
  "league": "Saudi Pro League",
  "matches": [
   {
-   "away": "Al Fateh",
-   "away_score": "1",
-   "date": "2026-12-05T12:15Z",
-   "home": "Al Fayha",
-   "home_score": "3",
-   "status": "Full Time"
-  },
-  {
-   "away": "Al Hazem",
-   "away_score": "6",
-   "date": "2026-12-05T14:40Z",
-   "home": "Al Riyadh",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
    "away": "Al Kholood",
    "away_score": "1",
    "date": "2026-12-07T13:40Z",
@@ -32,23 +16,23 @@
    "date": "2026-12-10T12:30Z",
    "home": "Abha",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "Al Khaleej",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-10T14:45Z",
    "home": "Al Faisaly",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "3",
+   "status": "Full Time"
   },
   {
    "away": "Al Fayha",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-10T17:30Z",
    "home": "Al Diriyah",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Second Half"
   },
   {
    "away": "Al Fateh",
@@ -171,5 +155,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-09T17:32:22.851723+00:00"
+ "updated": "2026-12-10T19:06:04.869812+00:00"
 }

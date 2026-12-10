@@ -65,6 +65,18 @@
      "wins": 7.0
     },
     {
+     "draws": 5.0,
+     "ga": 16.0,
+     "gd": 9.0,
+     "gf": 25.0,
+     "losses": 4.0,
+     "played": 15.0,
+     "points": 23.0,
+     "rank": 6.0,
+     "team": "Athletic Club",
+     "wins": 6.0
+    },
+    {
      "draws": 1.0,
      "ga": 34.0,
      "gd": -8.0,
@@ -72,7 +84,7 @@
      "losses": 8.0,
      "played": 16.0,
      "points": 22.0,
-     "rank": 6.0,
+     "rank": 7.0,
      "team": "Real Sociedad",
      "wins": 7.0
     },
@@ -84,21 +96,9 @@
      "losses": 6.0,
      "played": 15.0,
      "points": 21.0,
-     "rank": 7.0,
+     "rank": 8.0,
      "team": "Villarreal",
      "wins": 6.0
-    },
-    {
-     "draws": 5.0,
-     "ga": 16.0,
-     "gd": 4.0,
-     "gf": 20.0,
-     "losses": 4.0,
-     "played": 14.0,
-     "points": 20.0,
-     "rank": 8.0,
-     "team": "Athletic Club",
-     "wins": 5.0
     },
     {
      "draws": 5.0,
@@ -150,11 +150,11 @@
     },
     {
      "draws": 3.0,
-     "ga": 23.0,
-     "gd": -5.0,
+     "ga": 28.0,
+     "gd": -10.0,
      "gf": 18.0,
-     "losses": 6.0,
-     "played": 14.0,
+     "losses": 7.0,
+     "played": 15.0,
      "points": 18.0,
      "rank": 13.0,
      "team": "Rayo Vallecano",
@@ -248,5 +248,5 @@
   }
  ],
  "league": "LaLiga",
- "updated": "2026-12-09T17:32:22.851723+00:00"
+ "updated": "2026-12-10T19:06:04.869812+00:00"
 }

@@ -20,6 +20,12 @@
   },
   {
    "detail": "Matches: 15, Assists: 6",
+   "player": "Álex Berenguer",
+   "team": "Athletic Club",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 6",
    "player": "Alberto Moleiro",
    "team": "Villarreal",
    "value": 6.0
@@ -46,12 +52,6 @@
    "detail": "Matches: 15, Assists: 5",
    "player": "Mikel Oyarzabal",
    "team": "Real Sociedad",
-   "value": 5.0
-  },
-  {
-   "detail": "Matches: 15, Assists: 5",
-   "player": "Álex Berenguer",
-   "team": "Athletic Club",
    "value": 5.0
   },
   {
@@ -125,5 +125,5 @@
   }
  ],
  "league": "LaLiga",
- "updated": "2026-12-09T17:32:22.851723+00:00"
+ "updated": "2026-12-10T19:06:04.869812+00:00"
 }

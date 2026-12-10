@@ -3,54 +3,6 @@
  "league": "Bundesliga",
  "matches": [
   {
-   "away": "Hamburg SV",
-   "away_score": "2",
-   "date": "2026-12-05T14:30Z",
-   "home": "1. FC Union Berlin",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
-   "away": "Borussia Mönchengladbach",
-   "away_score": "1",
-   "date": "2026-12-05T14:30Z",
-   "home": "Bayer Leverkusen",
-   "home_score": "3",
-   "status": "Full Time"
-  },
-  {
-   "away": "FC Cologne",
-   "away_score": "0",
-   "date": "2026-12-05T14:30Z",
-   "home": "FC Augsburg",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
-   "away": "Mainz",
-   "away_score": "3",
-   "date": "2026-12-05T14:30Z",
-   "home": "RB Leipzig",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
-   "away": "TSG Hoffenheim",
-   "away_score": "1",
-   "date": "2026-12-05T14:30Z",
-   "home": "SC Freiburg",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
-   "away": "Werder Bremen",
-   "away_score": "1",
-   "date": "2026-12-05T17:30Z",
-   "home": "Eintracht Frankfurt",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
    "away": "Borussia Dortmund",
    "away_score": "1",
    "date": "2026-12-06T14:30Z",
@@ -185,7 +137,31 @@
    "home": "RB Leipzig",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "VfB Stuttgart",
+   "away_score": "0",
+   "date": "2026-12-20T14:30Z",
+   "home": "SC Freiburg",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "TSG Hoffenheim",
+   "away_score": "0",
+   "date": "2026-12-20T16:30Z",
+   "home": "1. FC Union Berlin",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Borussia Mönchengladbach",
+   "away_score": "0",
+   "date": "2026-12-20T18:30Z",
+   "home": "Schalke 04",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-09T17:32:22.851723+00:00"
+ "updated": "2026-12-10T19:06:04.869812+00:00"
 }

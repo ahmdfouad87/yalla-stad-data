@@ -113,18 +113,6 @@
      "wins": 5.0
     },
     {
-     "draws": 7.0,
-     "ga": 23.0,
-     "gd": -6.0,
-     "gf": 17.0,
-     "losses": 4.0,
-     "played": 14.0,
-     "points": 16.0,
-     "rank": 10.0,
-     "team": "Al Khaleej",
-     "wins": 3.0
-    },
-    {
      "draws": 4.0,
      "ga": 18.0,
      "gd": -6.0,
@@ -132,9 +120,21 @@
      "losses": 6.0,
      "played": 14.0,
      "points": 16.0,
-     "rank": 11.0,
+     "rank": 10.0,
      "team": "Al Diriyah",
      "wins": 4.0
+    },
+    {
+     "draws": 7.0,
+     "ga": 26.0,
+     "gd": -8.0,
+     "gf": 18.0,
+     "losses": 5.0,
+     "played": 15.0,
+     "points": 16.0,
+     "rank": 11.0,
+     "team": "Al Khaleej",
+     "wins": 3.0
     },
     {
      "draws": 5.0,
@@ -149,6 +149,18 @@
      "wins": 3.0
     },
     {
+     "draws": 5.0,
+     "ga": 29.0,
+     "gd": -10.0,
+     "gf": 19.0,
+     "losses": 7.0,
+     "played": 15.0,
+     "points": 14.0,
+     "rank": 13.0,
+     "team": "Al Faisaly",
+     "wins": 3.0
+    },
+    {
      "draws": 4.0,
      "ga": 23.0,
      "gd": -3.0,
@@ -156,33 +168,21 @@
      "losses": 7.0,
      "played": 14.0,
      "points": 13.0,
-     "rank": 13.0,
+     "rank": 14.0,
      "team": "Al Hazem",
      "wins": 3.0
     },
     {
-     "draws": 3.0,
+     "draws": 4.0,
      "ga": 32.0,
      "gd": -19.0,
      "gf": 13.0,
      "losses": 7.0,
-     "played": 13.0,
-     "points": 12.0,
-     "rank": 14.0,
+     "played": 14.0,
+     "points": 13.0,
+     "rank": 15.0,
      "team": "Al Riyadh",
      "wins": 3.0
-    },
-    {
-     "draws": 5.0,
-     "ga": 28.0,
-     "gd": -12.0,
-     "gf": 16.0,
-     "losses": 7.0,
-     "played": 14.0,
-     "points": 11.0,
-     "rank": 15.0,
-     "team": "Al Faisaly",
-     "wins": 2.0
     },
     {
      "draws": 3.0,
@@ -209,13 +209,13 @@
      "wins": 1.0
     },
     {
-     "draws": 4.0,
+     "draws": 5.0,
      "ga": 23.0,
      "gd": -14.0,
      "gf": 9.0,
      "losses": 10.0,
-     "played": 14.0,
-     "points": 4.0,
+     "played": 15.0,
+     "points": 5.0,
      "rank": 18.0,
      "team": "Abha",
      "wins": 0.0
@@ -224,5 +224,5 @@
   }
  ],
  "league": "Saudi Pro League",
- "updated": "2026-12-09T17:32:22.851723+00:00"
+ "updated": "2026-12-10T19:06:04.869812+00:00"
 }

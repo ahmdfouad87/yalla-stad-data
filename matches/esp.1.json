@@ -3,38 +3,6 @@
  "league": "LaLiga",
  "matches": [
   {
-   "away": "Deportivo",
-   "away_score": "2",
-   "date": "2026-12-05T13:00Z",
-   "home": "Racing Santander",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
-   "away": "Levante",
-   "away_score": "1",
-   "date": "2026-12-05T15:15Z",
-   "home": "Rayo Vallecano",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
-   "away": "Real Sociedad",
-   "away_score": "1",
-   "date": "2026-12-05T17:30Z",
-   "home": "Villarreal",
-   "home_score": "3",
-   "status": "Full Time"
-  },
-  {
-   "away": "Celta Vigo",
-   "away_score": "1",
-   "date": "2026-12-05T20:00Z",
-   "home": "Barcelona",
-   "home_score": "4",
-   "status": "Full Time"
-  },
-  {
    "away": "Elche",
    "away_score": "0",
    "date": "2026-12-06T13:00Z",
@@ -76,11 +44,11 @@
   },
   {
    "away": "Athletic Club",
-   "away_score": "0",
+   "away_score": "5",
    "date": "2026-12-09T19:00Z",
    "home": "Rayo Vallecano",
    "home_score": "0",
-   "status": "Suspended"
+   "status": "Full Time"
   },
   {
    "away": "Sevilla",
@@ -193,7 +161,47 @@
    "home": "Barcelona",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Málaga",
+   "away_score": "0",
+   "date": "2026-12-20T13:00Z",
+   "home": "Rayo Vallecano",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Atlético Madrid",
+   "away_score": "0",
+   "date": "2026-12-20T15:15Z",
+   "home": "Celta Vigo",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Elche",
+   "away_score": "0",
+   "date": "2026-12-20T17:30Z",
+   "home": "Alavés",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Levante",
+   "away_score": "0",
+   "date": "2026-12-20T17:30Z",
+   "home": "Getafe",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Real Madrid",
+   "away_score": "0",
+   "date": "2026-12-20T20:00Z",
+   "home": "Deportivo",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-09T17:32:22.851723+00:00"
+ "updated": "2026-12-10T19:06:04.869812+00:00"
 }
