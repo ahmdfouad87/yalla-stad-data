@@ -5,16 +5,28 @@
    "name": "Saudi Pro League",
    "table": [
     {
-     "draws": 0.0,
-     "ga": 10.0,
+     "draws": 1.0,
+     "ga": 12.0,
      "gd": 28.0,
-     "gf": 38.0,
+     "gf": 40.0,
      "losses": 1.0,
-     "played": 13.0,
-     "points": 36.0,
+     "played": 14.0,
+     "points": 37.0,
      "rank": 1.0,
      "team": "Al Hilal",
      "wins": 12.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 14.0,
+     "gd": 22.0,
+     "gf": 36.0,
+     "losses": 3.0,
+     "played": 15.0,
+     "points": 34.0,
+     "rank": 2.0,
+     "team": "Al Qadsiah",
+     "wins": 11.0
     },
     {
      "draws": 1.0,
@@ -24,42 +36,30 @@
      "losses": 2.0,
      "played": 14.0,
      "points": 34.0,
-     "rank": 2.0,
+     "rank": 3.0,
      "team": "Al Nassr",
      "wins": 11.0
     },
     {
      "draws": 1.0,
-     "ga": 13.0,
-     "gd": 21.0,
-     "gf": 34.0,
-     "losses": 3.0,
-     "played": 14.0,
-     "points": 31.0,
-     "rank": 3.0,
-     "team": "Al Qadsiah",
-     "wins": 10.0
-    },
-    {
-     "draws": 0.0,
-     "ga": 22.0,
+     "ga": 23.0,
      "gd": 14.0,
-     "gf": 36.0,
+     "gf": 37.0,
      "losses": 4.0,
-     "played": 14.0,
-     "points": 30.0,
+     "played": 15.0,
+     "points": 31.0,
      "rank": 4.0,
      "team": "Al Ahli",
      "wins": 10.0
     },
     {
-     "draws": 4.0,
-     "ga": 13.0,
+     "draws": 5.0,
+     "ga": 14.0,
      "gd": 11.0,
-     "gf": 24.0,
+     "gf": 25.0,
      "losses": 1.0,
-     "played": 13.0,
-     "points": 28.0,
+     "played": 14.0,
+     "points": 29.0,
      "rank": 5.0,
      "team": "Al Ittihad",
      "wins": 8.0
@@ -89,6 +89,18 @@
      "wins": 5.0
     },
     {
+     "draws": 5.0,
+     "ga": 31.0,
+     "gd": -6.0,
+     "gf": 25.0,
+     "losses": 5.0,
+     "played": 15.0,
+     "points": 20.0,
+     "rank": 8.0,
+     "team": "Al Kholood",
+     "wins": 5.0
+    },
+    {
      "draws": 4.0,
      "ga": 21.0,
      "gd": -2.0,
@@ -96,30 +108,18 @@
      "losses": 5.0,
      "played": 14.0,
      "points": 19.0,
-     "rank": 8.0,
+     "rank": 9.0,
      "team": "Al Ettifaq",
      "wins": 5.0
     },
     {
-     "draws": 4.0,
-     "ga": 29.0,
+     "draws": 5.0,
+     "ga": 19.0,
      "gd": -6.0,
-     "gf": 23.0,
-     "losses": 5.0,
-     "played": 14.0,
-     "points": 19.0,
-     "rank": 9.0,
-     "team": "Al Kholood",
-     "wins": 5.0
-    },
-    {
-     "draws": 4.0,
-     "ga": 18.0,
-     "gd": -6.0,
-     "gf": 12.0,
+     "gf": 13.0,
      "losses": 6.0,
-     "played": 14.0,
-     "points": 16.0,
+     "played": 15.0,
+     "points": 17.0,
      "rank": 10.0,
      "team": "Al Diriyah",
      "wins": 4.0
@@ -137,13 +137,13 @@
      "wins": 3.0
     },
     {
-     "draws": 5.0,
-     "ga": 23.0,
+     "draws": 6.0,
+     "ga": 24.0,
      "gd": -4.0,
-     "gf": 19.0,
+     "gf": 20.0,
      "losses": 6.0,
-     "played": 14.0,
-     "points": 14.0,
+     "played": 15.0,
+     "points": 15.0,
      "rank": 12.0,
      "team": "Al Fayha",
      "wins": 3.0
@@ -186,11 +186,11 @@
     },
     {
      "draws": 3.0,
-     "ga": 28.0,
-     "gd": -16.0,
-     "gf": 12.0,
-     "losses": 9.0,
-     "played": 14.0,
+     "ga": 30.0,
+     "gd": -17.0,
+     "gf": 13.0,
+     "losses": 10.0,
+     "played": 15.0,
      "points": 9.0,
      "rank": 16.0,
      "team": "Al Fateh",
@@ -224,5 +224,5 @@
   }
  ],
  "league": "Saudi Pro League",
- "updated": "2026-12-10T19:06:04.869812+00:00"
+ "updated": "2026-12-11T20:20:18.731911+00:00"
 }

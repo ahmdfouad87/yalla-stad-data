@@ -32,31 +32,31 @@
    "date": "2026-12-10T17:30Z",
    "home": "Al Diriyah",
    "home_score": "1",
-   "status": "Second Half"
+   "status": "Full Time"
   },
   {
    "away": "Al Fateh",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-11T11:40Z",
    "home": "Al Qadsiah",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Al Hilal",
-   "away_score": "0",
+   "away_score": "2",
    "date": "2026-12-11T14:50Z",
    "home": "Al Kholood",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Al Ahli",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-11T17:30Z",
    "home": "Al Ittihad",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Full Time"
   },
   {
    "away": "Al Taawoun",
@@ -77,7 +77,7 @@
   {
    "away": "Al Shabab",
    "away_score": "0",
-   "date": "2026-12-12T17:30Z",
+   "date": "2026-12-12T16:00Z",
    "home": "Al Nassr",
    "home_score": "0",
    "status": "Scheduled"
@@ -153,7 +153,23 @@
    "home": "Al Taawoun",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Al Hilal",
+   "away_score": "0",
+   "date": "2026-12-21T14:45Z",
+   "home": "Al Riyadh",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Shabab",
+   "away_score": "0",
+   "date": "2026-12-21T17:30Z",
+   "home": "Al Ittihad",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-10T19:06:04.869812+00:00"
+ "updated": "2026-12-11T20:20:18.731911+00:00"
 }

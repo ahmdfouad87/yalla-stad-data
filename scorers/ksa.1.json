@@ -82,6 +82,12 @@
    "value": 10.0
   },
   {
+   "detail": "Matches: 15, Goals: 9",
+   "player": "Alexandre Mendy",
+   "team": "Al Faisaly",
+   "value": 9.0
+  },
+  {
    "detail": "Matches: 13, Goals: 9",
    "player": "Cristiano Ronaldo",
    "team": "Al Nassr",
@@ -106,12 +112,6 @@
    "value": 8.0
   },
   {
-   "detail": "Matches: 14, Goals: 7",
-   "player": "Alexandre Mendy",
-   "team": "Al Faisaly",
-   "value": 7.0
-  },
-  {
    "detail": "Matches: 13, Goals: 7",
    "player": "Alexandre Lacazette",
    "team": "Neom SC",
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Saudi Pro League",
- "updated": "2026-12-10T19:06:04.869812+00:00"
+ "updated": "2026-12-11T20:20:18.731911+00:00"
 }

@@ -3,38 +3,6 @@
  "league": "Serie A",
  "matches": [
   {
-   "away": "Torino",
-   "away_score": "2",
-   "date": "2026-12-06T11:30Z",
-   "home": "Genoa",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
-   "away": "Atalanta",
-   "away_score": "2",
-   "date": "2026-12-06T14:00Z",
-   "home": "Lazio",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
-   "away": "Udinese",
-   "away_score": "0",
-   "date": "2026-12-06T17:00Z",
-   "home": "Juventus",
-   "home_score": "4",
-   "status": "Full Time"
-  },
-  {
-   "away": "Parma",
-   "away_score": "0",
-   "date": "2026-12-06T19:45Z",
-   "home": "AC Milan",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
    "away": "Sassuolo",
    "away_score": "1",
    "date": "2026-12-07T17:30Z",
@@ -52,11 +20,11 @@
   },
   {
    "away": "Frosinone",
-   "away_score": "0",
+   "away_score": "2",
    "date": "2026-12-11T19:45Z",
    "home": "Udinese",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "First Half"
   },
   {
    "away": "Venezia",
@@ -211,5 +179,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-10T19:06:04.869812+00:00"
+ "updated": "2026-12-11T20:20:18.731911+00:00"
 }
