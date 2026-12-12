@@ -7,14 +7,14 @@
     {
      "draws": 2.0,
      "ga": 12.0,
-     "gd": 17.0,
-     "gf": 29.0,
+     "gd": 19.0,
+     "gf": 31.0,
      "losses": 1.0,
-     "played": 13.0,
-     "points": 32.0,
+     "played": 14.0,
+     "points": 35.0,
      "rank": 1.0,
      "team": "Paris Saint-Germain",
-     "wins": 10.0
+     "wins": 11.0
     },
     {
      "draws": 0.0,
@@ -30,11 +30,11 @@
     },
     {
      "draws": 3.0,
-     "ga": 11.0,
-     "gd": 10.0,
+     "ga": 13.0,
+     "gd": 8.0,
      "gf": 21.0,
-     "losses": 3.0,
-     "played": 13.0,
+     "losses": 4.0,
+     "played": 14.0,
      "points": 24.0,
      "rank": 3.0,
      "team": "Paris FC",
@@ -125,6 +125,18 @@
      "wins": 5.0
     },
     {
+     "draws": 6.0,
+     "ga": 20.0,
+     "gd": 0.0,
+     "gf": 20.0,
+     "losses": 4.0,
+     "played": 14.0,
+     "points": 18.0,
+     "rank": 11.0,
+     "team": "Toulouse",
+     "wins": 4.0
+    },
+    {
      "draws": 2.0,
      "ga": 19.0,
      "gd": 4.0,
@@ -132,21 +144,9 @@
      "losses": 6.0,
      "played": 13.0,
      "points": 17.0,
-     "rank": 11.0,
+     "rank": 12.0,
      "team": "Lens",
      "wins": 5.0
-    },
-    {
-     "draws": 5.0,
-     "ga": 19.0,
-     "gd": 0.0,
-     "gf": 19.0,
-     "losses": 4.0,
-     "played": 13.0,
-     "points": 17.0,
-     "rank": 12.0,
-     "team": "Toulouse",
-     "wins": 4.0
     },
     {
      "draws": 6.0,
@@ -173,13 +173,13 @@
      "wins": 4.0
     },
     {
-     "draws": 3.0,
-     "ga": 28.0,
+     "draws": 4.0,
+     "ga": 29.0,
      "gd": -13.0,
-     "gf": 15.0,
+     "gf": 16.0,
      "losses": 7.0,
-     "played": 13.0,
-     "points": 12.0,
+     "played": 14.0,
+     "points": 13.0,
      "rank": 15.0,
      "team": "AJ Auxerre",
      "wins": 3.0
@@ -224,5 +224,5 @@
   }
  ],
  "league": "Ligue 1",
- "updated": "2026-12-11T20:20:18.731911+00:00"
+ "updated": "2026-12-12T19:08:50.473674+00:00"
 }

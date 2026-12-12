@@ -7,7 +7,7 @@
    "value": 8.0
   },
   {
-   "detail": "Matches: 13, Assists: 6",
+   "detail": "Matches: 14, Assists: 6",
    "player": "Cristian Cásseres Jr.",
    "team": "Toulouse",
    "value": 6.0
@@ -88,7 +88,7 @@
    "value": 9.0
   },
   {
-   "detail": "Matches: 11, Goals: 7",
+   "detail": "Matches: 12, Goals: 7",
    "player": "Cameron Archer",
    "team": "AJ Auxerre",
    "value": 7.0
@@ -112,7 +112,7 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 11, Goals: 6",
+   "detail": "Matches: 12, Goals: 6",
    "player": "Casper Tengstedt",
    "team": "Toulouse",
    "value": 6.0
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Ligue 1",
- "updated": "2026-12-11T20:20:18.731911+00:00"
+ "updated": "2026-12-12T19:08:50.473674+00:00"
 }

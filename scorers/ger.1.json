@@ -25,7 +25,7 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 11, Assists: 5",
+   "detail": "Matches: 12, Assists: 5",
    "player": "Albert Grønbaek",
    "team": "Hamburg SV",
    "value": 5.0
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Bundesliga",
- "updated": "2026-12-11T20:20:18.731911+00:00"
+ "updated": "2026-12-12T19:08:50.473674+00:00"
 }

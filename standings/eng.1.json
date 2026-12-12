@@ -29,16 +29,28 @@
      "wins": 8.0
     },
     {
-     "draws": 4.0,
+     "draws": 5.0,
      "ga": 15.0,
      "gd": 6.0,
      "gf": 21.0,
      "losses": 3.0,
-     "played": 14.0,
-     "points": 25.0,
+     "played": 15.0,
+     "points": 26.0,
      "rank": 3.0,
      "team": "Liverpool",
      "wins": 7.0
+    },
+    {
+     "draws": 7.0,
+     "ga": 13.0,
+     "gd": 15.0,
+     "gf": 28.0,
+     "losses": 2.0,
+     "played": 15.0,
+     "points": 25.0,
+     "rank": 4.0,
+     "team": "Brentford",
+     "wins": 6.0
     },
     {
      "draws": 3.0,
@@ -48,33 +60,21 @@
      "losses": 4.0,
      "played": 14.0,
      "points": 24.0,
-     "rank": 4.0,
+     "rank": 5.0,
      "team": "Brighton & Hove Albion",
      "wins": 7.0
     },
     {
-     "draws": 5.0,
+     "draws": 6.0,
      "ga": 12.0,
      "gd": 7.0,
      "gf": 19.0,
      "losses": 3.0,
-     "played": 14.0,
-     "points": 23.0,
-     "rank": 5.0,
+     "played": 15.0,
+     "points": 24.0,
+     "rank": 6.0,
      "team": "Leeds United",
      "wins": 6.0
-    },
-    {
-     "draws": 7.0,
-     "ga": 13.0,
-     "gd": 13.0,
-     "gf": 26.0,
-     "losses": 2.0,
-     "played": 14.0,
-     "points": 22.0,
-     "rank": 6.0,
-     "team": "Brentford",
-     "wins": 5.0
     },
     {
      "draws": 1.0,
@@ -101,6 +101,18 @@
      "wins": 6.0
     },
     {
+     "draws": 4.0,
+     "ga": 20.0,
+     "gd": 1.0,
+     "gf": 21.0,
+     "losses": 5.0,
+     "played": 15.0,
+     "points": 22.0,
+     "rank": 9.0,
+     "team": "Newcastle United",
+     "wins": 6.0
+    },
+    {
      "draws": 6.0,
      "ga": 14.0,
      "gd": 5.0,
@@ -108,7 +120,7 @@
      "losses": 3.0,
      "played": 14.0,
      "points": 21.0,
-     "rank": 9.0,
+     "rank": 10.0,
      "team": "Hull City",
      "wins": 5.0
     },
@@ -120,7 +132,7 @@
      "losses": 4.0,
      "played": 14.0,
      "points": 20.0,
-     "rank": 10.0,
+     "rank": 11.0,
      "team": "Tottenham Hotspur",
      "wins": 5.0
     },
@@ -132,21 +144,9 @@
      "losses": 3.0,
      "played": 14.0,
      "points": 19.0,
-     "rank": 11.0,
+     "rank": 12.0,
      "team": "Aston Villa",
      "wins": 4.0
-    },
-    {
-     "draws": 4.0,
-     "ga": 20.0,
-     "gd": -2.0,
-     "gf": 18.0,
-     "losses": 5.0,
-     "played": 14.0,
-     "points": 19.0,
-     "rank": 12.0,
-     "team": "Newcastle United",
-     "wins": 5.0
     },
     {
      "draws": 6.0,
@@ -186,27 +186,15 @@
     },
     {
      "draws": 7.0,
-     "ga": 18.0,
-     "gd": -3.0,
+     "ga": 20.0,
+     "gd": -5.0,
      "gf": 15.0,
-     "losses": 5.0,
-     "played": 14.0,
+     "losses": 6.0,
+     "played": 15.0,
      "points": 13.0,
      "rank": 16.0,
      "team": "Fulham",
      "wins": 2.0
-    },
-    {
-     "draws": 3.0,
-     "ga": 28.0,
-     "gd": -10.0,
-     "gf": 18.0,
-     "losses": 8.0,
-     "played": 14.0,
-     "points": 12.0,
-     "rank": 17.0,
-     "team": "Ipswich Town",
-     "wins": 3.0
     },
     {
      "draws": 3.0,
@@ -216,8 +204,20 @@
      "losses": 8.0,
      "played": 14.0,
      "points": 12.0,
-     "rank": 18.0,
+     "rank": 17.0,
      "team": "Sunderland",
+     "wins": 3.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 31.0,
+     "gd": -13.0,
+     "gf": 18.0,
+     "losses": 9.0,
+     "played": 15.0,
+     "points": 12.0,
+     "rank": 18.0,
+     "team": "Ipswich Town",
      "wins": 3.0
     },
     {
@@ -248,5 +248,5 @@
   }
  ],
  "league": "Premier League",
- "updated": "2026-12-11T20:20:18.731911+00:00"
+ "updated": "2026-12-12T19:08:50.473674+00:00"
 }

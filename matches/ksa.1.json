@@ -3,14 +3,6 @@
  "league": "Saudi Pro League",
  "matches": [
   {
-   "away": "Al Kholood",
-   "away_score": "1",
-   "date": "2026-12-07T13:40Z",
-   "home": "Abha",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
    "away": "Al Riyadh",
    "away_score": "0",
    "date": "2026-12-10T12:30Z",
@@ -64,23 +56,23 @@
    "date": "2026-12-12T12:40Z",
    "home": "Neom SC",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "Al Hazem",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-12T14:25Z",
    "home": "Al Ettifaq",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Al Shabab",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-12T16:00Z",
    "home": "Al Nassr",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Al Qadsiah",
@@ -171,5 +163,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-11T20:20:18.731911+00:00"
+ "updated": "2026-12-12T19:08:50.473674+00:00"
 }
