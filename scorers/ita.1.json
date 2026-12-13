@@ -19,6 +19,18 @@
    "value": 6.0
   },
   {
+   "detail": "Matches: 12, Assists: 6",
+   "player": "Juan Miranda",
+   "team": "Bologna",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 14, Assists: 5",
+   "player": "Nico Paz",
+   "team": "Como",
+   "value": 5.0
+  },
+  {
    "detail": "Matches: 13, Assists: 5",
    "player": "Farès Ghedjemis",
    "team": "Frosinone",
@@ -43,21 +55,9 @@
    "value": 5.0
   },
   {
-   "detail": "Matches: 11, Assists: 5",
-   "player": "Juan Miranda",
-   "team": "Bologna",
-   "value": 5.0
-  },
-  {
    "detail": "Matches: 15, Assists: 4",
    "player": "Romano Schmid",
    "team": "Frosinone",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 4",
-   "player": "Yan Couto",
-   "team": "Como",
    "value": 4.0
   }
  ],
@@ -100,7 +100,7 @@
    "value": 8.0
   },
   {
-   "detail": "Matches: 14, Goals: 7",
+   "detail": "Matches: 15, Goals: 7",
    "player": "Tasos Douvikas",
    "team": "Como",
    "value": 7.0
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Serie A",
- "updated": "2026-12-12T19:08:50.473674+00:00"
+ "updated": "2026-12-13T18:42:30.002435+00:00"
 }

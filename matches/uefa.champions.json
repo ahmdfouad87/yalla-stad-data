@@ -3,78 +3,6 @@
  "league": "Champions League",
  "matches": [
   {
-   "away": "Feyenoord Rotterdam",
-   "away_score": "2",
-   "date": "2026-12-08T17:45Z",
-   "home": "Viking FK",
-   "home_score": "3",
-   "status": "Full Time"
-  },
-  {
-   "away": "Sabah FK",
-   "away_score": "2",
-   "date": "2026-12-08T17:45Z",
-   "home": "Villarreal",
-   "home_score": "4",
-   "status": "Full Time"
-  },
-  {
-   "away": "Galatasaray",
-   "away_score": "3",
-   "date": "2026-12-08T20:00Z",
-   "home": "AEK Athens",
-   "home_score": "3",
-   "status": "Full Time"
-  },
-  {
-   "away": "Sporting CP",
-   "away_score": "0",
-   "date": "2026-12-08T20:00Z",
-   "home": "AS Roma",
-   "home_score": "0",
-   "status": "Full Time"
-  },
-  {
-   "away": "Paris Saint-Germain",
-   "away_score": "1",
-   "date": "2026-12-08T20:00Z",
-   "home": "Aston Villa",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
-   "away": "Manchester City",
-   "away_score": "1",
-   "date": "2026-12-08T20:00Z",
-   "home": "Barcelona",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
-   "away": "Slavia Prague",
-   "away_score": "5",
-   "date": "2026-12-08T20:00Z",
-   "home": "Bayern Munich",
-   "home_score": "3",
-   "status": "Full Time"
-  },
-  {
-   "away": "RB Leipzig",
-   "away_score": "1",
-   "date": "2026-12-08T20:00Z",
-   "home": "Manchester United",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
-   "away": "Club Brugge",
-   "away_score": "1",
-   "date": "2026-12-08T20:00Z",
-   "home": "Napoli",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
    "away": "Como",
    "away_score": "0",
    "date": "2026-12-09T17:45Z",
@@ -147,5 +75,5 @@
    "status": "Full Time"
   }
  ],
- "updated": "2026-12-12T19:08:50.473674+00:00"
+ "updated": "2026-12-13T18:42:30.002435+00:00"
 }

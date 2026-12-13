@@ -48,23 +48,23 @@
    "date": "2026-12-12T17:30Z",
    "home": "Borussia Mönchengladbach",
    "home_score": "2",
-   "status": "Second Half"
+   "status": "Full Time"
   },
   {
    "away": "SC Freiburg",
-   "away_score": "0",
+   "away_score": "4",
    "date": "2026-12-13T14:30Z",
    "home": "Mainz",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Full Time"
   },
   {
    "away": "Bayern Munich",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-13T16:30Z",
    "home": "TSG Hoffenheim",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "3",
+   "status": "Full Time"
   },
   {
    "away": "Bayer Leverkusen",
@@ -72,7 +72,7 @@
    "date": "2026-12-13T18:30Z",
    "home": "Werder Bremen",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "First Half"
   },
   {
    "away": "Werder Bremen",
@@ -147,5 +147,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-12T19:08:50.473674+00:00"
+ "updated": "2026-12-13T18:42:30.002435+00:00"
 }

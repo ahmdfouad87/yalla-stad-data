@@ -1,10 +1,10 @@
 {
  "assists": [
   {
-   "detail": "Matches: 13, Assists: 8",
+   "detail": "Matches: 14, Assists: 9",
    "player": "Florian Thauvin",
    "team": "Lens",
-   "value": 8.0
+   "value": 9.0
   },
   {
    "detail": "Matches: 14, Assists: 6",
@@ -13,10 +13,22 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 12, Assists: 5",
+   "detail": "Matches: 13, Assists: 5",
    "player": "Lassine Sinayoko",
    "team": "Paris FC",
    "value": 5.0
+  },
+  {
+   "detail": "Matches: 14, Assists: 4",
+   "player": "Jonathan Clauss",
+   "team": "Nice",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 14, Assists: 4",
+   "player": "Gessime Yassine",
+   "team": "Strasbourg",
+   "value": 4.0
   },
   {
    "detail": "Matches: 13, Assists: 4",
@@ -26,38 +38,26 @@
   },
   {
    "detail": "Matches: 13, Assists: 4",
-   "player": "Jonathan Clauss",
-   "team": "Nice",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 4",
-   "player": "Gessime Yassine",
-   "team": "Strasbourg",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 4",
    "player": "Corentin Tolisso",
    "team": "Lyon",
    "value": 4.0
   },
   {
-   "detail": "Matches: 13, Assists: 3",
-   "player": "Zachary Athekame",
-   "team": "Lyon",
-   "value": 3.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 3",
+   "detail": "Matches: 14, Assists: 3",
    "player": "Branco van den Boomen",
    "team": "Angers",
    "value": 3.0
   },
   {
-   "detail": "Matches: 13, Assists: 3",
-   "player": "Vanderson",
-   "team": "AS Monaco",
+   "detail": "Matches: 14, Assists: 3",
+   "player": "Gauthier Hein",
+   "team": "Nice",
+   "value": 3.0
+  },
+  {
+   "detail": "Matches: 14, Assists: 3",
+   "player": "Kandet Diawara",
+   "team": "Troyes",
    "value": 3.0
   }
  ],
@@ -71,18 +71,18 @@
   },
   {
    "detail": "Matches: 13, Goals: 9",
-   "player": "Amine Gouiri",
-   "team": "Marseille",
-   "value": 9.0
-  },
-  {
-   "detail": "Matches: 12, Goals: 9",
    "player": "Lassine Sinayoko",
    "team": "Paris FC",
    "value": 9.0
   },
   {
-   "detail": "Matches: 12, Goals: 9",
+   "detail": "Matches: 13, Goals: 9",
+   "player": "Amine Gouiri",
+   "team": "Marseille",
+   "value": 9.0
+  },
+  {
+   "detail": "Matches: 13, Goals: 9",
    "player": "Elye Wahi",
    "team": "Nice",
    "value": 9.0
@@ -94,19 +94,25 @@
    "value": 7.0
   },
   {
-   "detail": "Matches: 13, Goals: 6",
+   "detail": "Matches: 14, Goals: 6",
    "player": "Ludovic Ajorque",
    "team": "Brest",
    "value": 6.0
   },
   {
-   "detail": "Matches: 13, Goals: 6",
+   "detail": "Matches: 14, Goals: 6",
    "player": "Louis Mafouta",
    "team": "Le Mans",
    "value": 6.0
   },
   {
-   "detail": "Matches: 13, Goals: 6",
+   "detail": "Matches: 14, Goals: 6",
+   "player": "Josh Maja",
+   "team": "Le Havre AC",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 14, Goals: 6",
    "player": "Ferran Torres",
    "team": "Paris Saint-Germain",
    "value": 6.0
@@ -116,14 +122,8 @@
    "player": "Casper Tengstedt",
    "team": "Toulouse",
    "value": 6.0
-  },
-  {
-   "detail": "Matches: 11, Goals: 6",
-   "player": "Boulaye Dia",
-   "team": "Stade Rennais",
-   "value": 6.0
   }
  ],
  "league": "Ligue 1",
- "updated": "2026-12-12T19:08:50.473674+00:00"
+ "updated": "2026-12-13T18:42:30.002435+00:00"
 }

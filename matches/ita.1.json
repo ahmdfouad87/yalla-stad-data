@@ -28,35 +28,35 @@
   },
   {
    "away": "Bologna",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-12T19:45Z",
    "home": "Como",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "AS Roma",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-13T11:30Z",
    "home": "Lazio",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Torino",
-   "away_score": "0",
+   "away_score": "3",
    "date": "2026-12-13T14:00Z",
    "home": "Internazionale",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "3",
+   "status": "Full Time"
   },
   {
    "away": "Fiorentina",
    "away_score": "0",
    "date": "2026-12-13T17:00Z",
    "home": "Parma",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Second Half"
   },
   {
    "away": "AC Milan",
@@ -163,5 +163,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-12T19:08:50.473674+00:00"
+ "updated": "2026-12-13T18:42:30.002435+00:00"
 }

@@ -7,16 +7,28 @@
    "value": 6.0
   },
   {
+   "detail": "Matches: 15, Assists: 5",
+   "player": "Florian Wirtz",
+   "team": "Liverpool",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 5",
+   "player": "Pedro Neto",
+   "team": "Chelsea",
+   "value": 5.0
+  },
+  {
    "detail": "Matches: 14, Assists: 5",
    "player": "Evanilson",
    "team": "AFC Bournemouth",
    "value": 5.0
   },
   {
-   "detail": "Matches: 14, Assists: 5",
-   "player": "Florian Wirtz",
-   "team": "Liverpool",
-   "value": 5.0
+   "detail": "Matches: 15, Assists: 4",
+   "player": "Josko Gvardiol",
+   "team": "Manchester City",
+   "value": 4.0
   },
   {
    "detail": "Matches: 14, Assists: 4",
@@ -32,8 +44,8 @@
   },
   {
    "detail": "Matches: 14, Assists: 4",
-   "player": "Josko Gvardiol",
-   "team": "Manchester City",
+   "player": "Jaidon Anthony",
+   "team": "Brentford",
    "value": 4.0
   },
   {
@@ -47,30 +59,18 @@
    "player": "Bruno Fernandes",
    "team": "Manchester United",
    "value": 4.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 4",
-   "player": "Andy Robertson",
-   "team": "Tottenham Hotspur",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 4",
-   "player": "Jaidon Anthony",
-   "team": "Brentford",
-   "value": 4.0
   }
  ],
  "code": "eng.1",
  "goals": [
   {
-   "detail": "Matches: 14, Goals: 12",
+   "detail": "Matches: 15, Goals: 13",
    "player": "Erling Haaland",
    "team": "Manchester City",
-   "value": 12.0
+   "value": 13.0
   },
   {
-   "detail": "Matches: 14, Goals: 7",
+   "detail": "Matches: 15, Goals: 7",
    "player": "Dominic Calvert-Lewin",
    "team": "Leeds United",
    "value": 7.0
@@ -82,13 +82,19 @@
    "value": 7.0
   },
   {
-   "detail": "Matches: 13, Goals: 7",
+   "detail": "Matches: 14, Goals: 7",
    "player": "Alexander Isak",
    "team": "Liverpool",
    "value": 7.0
   },
   {
-   "detail": "Matches: 14, Goals: 6",
+   "detail": "Matches: 15, Goals: 6",
+   "player": "Morgan Rogers",
+   "team": "Chelsea",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 15, Goals: 6",
    "player": "Harvey Barnes",
    "team": "Newcastle United",
    "value": 6.0
@@ -116,14 +122,8 @@
    "player": "Nicolas Jackson",
    "team": "Aston Villa",
    "value": 6.0
-  },
-  {
-   "detail": "Matches: 14, Goals: 5",
-   "player": "Morgan Rogers",
-   "team": "Chelsea",
-   "value": 5.0
   }
  ],
  "league": "Premier League",
- "updated": "2026-12-12T19:08:50.473674+00:00"
+ "updated": "2026-12-13T18:42:30.002435+00:00"
 }

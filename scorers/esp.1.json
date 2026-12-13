@@ -7,6 +7,12 @@
    "value": 11.0
   },
   {
+   "detail": "Matches: 16, Assists: 7",
+   "player": "Alberto Moleiro",
+   "team": "Villarreal",
+   "value": 7.0
+  },
+  {
    "detail": "Matches: 15, Assists: 7",
    "player": "Javi Hernandez",
    "team": "Espanyol",
@@ -25,13 +31,7 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 15, Assists: 6",
-   "player": "Alberto Moleiro",
-   "team": "Villarreal",
-   "value": 6.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 6",
+   "detail": "Matches: 14, Assists: 6",
    "player": "Fermín López",
    "team": "Barcelona",
    "value": 6.0
@@ -43,31 +43,31 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 15, Assists: 5",
-   "player": "Javier Guerra",
-   "team": "Valencia",
+   "detail": "Matches: 16, Assists: 5",
+   "player": "Iñigo Vicente",
+   "team": "Racing Santander",
    "value": 5.0
   },
   {
-   "detail": "Matches: 15, Assists: 5",
-   "player": "Mikel Oyarzabal",
-   "team": "Real Sociedad",
-   "value": 5.0
-  },
-  {
-   "detail": "Matches: 15, Assists: 5",
+   "detail": "Matches: 16, Assists: 5",
    "player": "Anthony Gordon",
    "team": "Barcelona",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 16, Assists: 5",
+   "player": "Mariano Díaz",
+   "team": "Alavés",
    "value": 5.0
   }
  ],
  "code": "esp.1",
  "goals": [
   {
-   "detail": "Matches: 15, Goals: 21",
+   "detail": "Matches: 16, Goals: 22",
    "player": "Raphinha",
    "team": "Barcelona",
-   "value": 21.0
+   "value": 22.0
   },
   {
    "detail": "Matches: 16, Goals: 14",
@@ -76,15 +76,15 @@
    "value": 14.0
   },
   {
-   "detail": "Matches: 15, Goals: 12",
-   "player": "Lamine Yamal",
-   "team": "Barcelona",
-   "value": 12.0
+   "detail": "Matches: 16, Goals: 13",
+   "player": "Yassir Zabiri",
+   "team": "Racing Santander",
+   "value": 13.0
   },
   {
    "detail": "Matches: 15, Goals: 12",
-   "player": "Yassir Zabiri",
-   "team": "Racing Santander",
+   "player": "Lamine Yamal",
+   "team": "Barcelona",
    "value": 12.0
   },
   {
@@ -94,15 +94,15 @@
    "value": 10.0
   },
   {
+   "detail": "Matches: 14, Goals: 10",
+   "player": "Fermín López",
+   "team": "Barcelona",
+   "value": 10.0
+  },
+  {
    "detail": "Matches: 15, Goals: 8",
    "player": "Roberto Fernández",
    "team": "Espanyol",
-   "value": 8.0
-  },
-  {
-   "detail": "Matches: 13, Goals: 8",
-   "player": "Fermín López",
-   "team": "Barcelona",
    "value": 8.0
   },
   {
@@ -118,12 +118,12 @@
    "value": 7.0
   },
   {
-   "detail": "Matches: 14, Goals: 7",
+   "detail": "Matches: 15, Goals: 7",
    "player": "Sergio Camello",
    "team": "Rayo Vallecano",
    "value": 7.0
   }
  ],
  "league": "LaLiga",
- "updated": "2026-12-12T19:08:50.473674+00:00"
+ "updated": "2026-12-13T18:42:30.002435+00:00"
 }
