@@ -222,11 +222,11 @@
     },
     {
      "draws": 5.0,
-     "ga": 30.0,
-     "gd": -12.0,
-     "gf": 18.0,
-     "losses": 7.0,
-     "played": 14.0,
+     "ga": 32.0,
+     "gd": -13.0,
+     "gf": 19.0,
+     "losses": 8.0,
+     "played": 15.0,
      "points": 11.0,
      "rank": 19.0,
      "team": "Manchester United",
@@ -234,19 +234,19 @@
     },
     {
      "draws": 2.0,
-     "ga": 35.0,
-     "gd": -17.0,
-     "gf": 18.0,
+     "ga": 36.0,
+     "gd": -16.0,
+     "gf": 20.0,
      "losses": 10.0,
-     "played": 14.0,
-     "points": 8.0,
+     "played": 15.0,
+     "points": 11.0,
      "rank": 20.0,
      "team": "Crystal Palace",
-     "wins": 2.0
+     "wins": 3.0
     }
    ]
   }
  ],
  "league": "Premier League",
- "updated": "2026-12-13T18:42:30.002435+00:00"
+ "updated": "2026-12-14T20:16:03.475145+00:00"
 }

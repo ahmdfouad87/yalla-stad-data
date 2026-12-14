@@ -1,7 +1,7 @@
 {
  "assists": [
   {
-   "detail": "Matches: 12, Assists: 7",
+   "detail": "Matches: 13, Assists: 7",
    "player": "Mattia Zaccagni",
    "team": "Lazio",
    "value": 7.0
@@ -31,15 +31,21 @@
    "value": 5.0
   },
   {
-   "detail": "Matches: 13, Assists: 5",
-   "player": "Farès Ghedjemis",
-   "team": "Frosinone",
+   "detail": "Matches: 14, Assists: 5",
+   "player": "Tijjani Noslin",
+   "team": "Lazio",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 14, Assists: 5",
+   "player": "Gvidas Gineitis",
+   "team": "Torino",
    "value": 5.0
   },
   {
    "detail": "Matches: 13, Assists: 5",
-   "player": "Tijjani Noslin",
-   "team": "Lazio",
+   "player": "Farès Ghedjemis",
+   "team": "Frosinone",
    "value": 5.0
   },
   {
@@ -49,25 +55,19 @@
    "value": 5.0
   },
   {
-   "detail": "Matches: 12, Assists: 5",
+   "detail": "Matches: 13, Assists: 5",
    "player": "Andy Diouf",
    "team": "Internazionale",
    "value": 5.0
-  },
-  {
-   "detail": "Matches: 15, Assists: 4",
-   "player": "Romano Schmid",
-   "team": "Frosinone",
-   "value": 4.0
   }
  ],
  "code": "ita.1",
  "goals": [
   {
-   "detail": "Matches: 13, Goals: 13",
+   "detail": "Matches: 14, Goals: 14",
    "player": "Donyell Malen",
    "team": "AS Roma",
-   "value": 13.0
+   "value": 14.0
   },
   {
    "detail": "Matches: 13, Goals: 12",
@@ -88,7 +88,7 @@
    "value": 9.0
   },
   {
-   "detail": "Matches: 14, Goals: 8",
+   "detail": "Matches: 15, Goals: 8",
    "player": "Pio Esposito",
    "team": "Internazionale",
    "value": 8.0
@@ -106,24 +106,24 @@
    "value": 7.0
   },
   {
-   "detail": "Matches: 14, Goals: 6",
-   "player": "Mateo Pellegrino",
-   "team": "Fiorentina",
-   "value": 6.0
-  },
-  {
-   "detail": "Matches: 13, Goals: 6",
-   "player": "Milutin Osmajic",
-   "team": "Genoa",
-   "value": 6.0
-  },
-  {
-   "detail": "Matches: 13, Goals: 6",
+   "detail": "Matches: 14, Goals: 7",
    "player": "Tijjani Noslin",
    "team": "Lazio",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 9, Goals: 7",
+   "player": "Lautaro Martínez",
+   "team": "Internazionale",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 15, Goals: 6",
+   "player": "Mateo Pellegrino",
+   "team": "Fiorentina",
    "value": 6.0
   }
  ],
  "league": "Serie A",
- "updated": "2026-12-13T18:42:30.002435+00:00"
+ "updated": "2026-12-14T20:16:03.475145+00:00"
 }

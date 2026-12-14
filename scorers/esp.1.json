@@ -7,6 +7,12 @@
    "value": 11.0
   },
   {
+   "detail": "Matches: 17, Assists: 7",
+   "player": "Arda Güler",
+   "team": "Real Madrid",
+   "value": 7.0
+  },
+  {
    "detail": "Matches: 16, Assists: 7",
    "player": "Alberto Moleiro",
    "team": "Villarreal",
@@ -20,12 +26,12 @@
   },
   {
    "detail": "Matches: 16, Assists: 6",
-   "player": "Arda Güler",
+   "player": "Jude Bellingham",
    "team": "Real Madrid",
    "value": 6.0
   },
   {
-   "detail": "Matches: 15, Assists: 6",
+   "detail": "Matches: 16, Assists: 6",
    "player": "Álex Berenguer",
    "team": "Athletic Club",
    "value": 6.0
@@ -50,14 +56,8 @@
   },
   {
    "detail": "Matches: 16, Assists: 5",
-   "player": "Anthony Gordon",
-   "team": "Barcelona",
-   "value": 5.0
-  },
-  {
-   "detail": "Matches: 16, Assists: 5",
-   "player": "Mariano Díaz",
-   "team": "Alavés",
+   "player": "Javier Guerra",
+   "team": "Valencia",
    "value": 5.0
   }
  ],
@@ -70,10 +70,10 @@
    "value": 22.0
   },
   {
-   "detail": "Matches: 16, Goals: 14",
+   "detail": "Matches: 17, Goals: 15",
    "player": "Kylian Mbappé",
    "team": "Real Madrid",
-   "value": 14.0
+   "value": 15.0
   },
   {
    "detail": "Matches: 16, Goals: 13",
@@ -88,7 +88,7 @@
    "value": 12.0
   },
   {
-   "detail": "Matches: 15, Goals: 10",
+   "detail": "Matches: 16, Goals: 10",
    "player": "Ante Budimir",
    "team": "Osasuna",
    "value": 10.0
@@ -98,6 +98,12 @@
    "player": "Fermín López",
    "team": "Barcelona",
    "value": 10.0
+  },
+  {
+   "detail": "Matches: 16, Goals: 8",
+   "player": "Alejandro Grimaldo",
+   "team": "Atlético Madrid",
+   "value": 8.0
   },
   {
    "detail": "Matches: 15, Goals: 8",
@@ -113,17 +119,11 @@
   },
   {
    "detail": "Matches: 15, Goals: 7",
-   "player": "Alejandro Grimaldo",
-   "team": "Atlético Madrid",
-   "value": 7.0
-  },
-  {
-   "detail": "Matches: 15, Goals: 7",
    "player": "Sergio Camello",
    "team": "Rayo Vallecano",
    "value": 7.0
   }
  ],
  "league": "LaLiga",
- "updated": "2026-12-13T18:42:30.002435+00:00"
+ "updated": "2026-12-14T20:16:03.475145+00:00"
 }

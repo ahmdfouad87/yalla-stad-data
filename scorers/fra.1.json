@@ -13,10 +13,22 @@
    "value": 6.0
   },
   {
+   "detail": "Matches: 14, Assists: 5",
+   "player": "Mahamadou Nagida",
+   "team": "Stade Rennais",
+   "value": 5.0
+  },
+  {
    "detail": "Matches: 13, Assists: 5",
    "player": "Lassine Sinayoko",
    "team": "Paris FC",
    "value": 5.0
+  },
+  {
+   "detail": "Matches: 14, Assists: 4",
+   "player": "Amine Gouiri",
+   "team": "Marseille",
+   "value": 4.0
   },
   {
    "detail": "Matches: 14, Assists: 4",
@@ -31,54 +43,42 @@
    "value": 4.0
   },
   {
-   "detail": "Matches: 13, Assists: 4",
-   "player": "Amine Gouiri",
-   "team": "Marseille",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 4",
+   "detail": "Matches: 14, Assists: 4",
    "player": "Corentin Tolisso",
    "team": "Lyon",
    "value": 4.0
   },
   {
    "detail": "Matches: 14, Assists: 3",
+   "player": "Zachary Athekame",
+   "team": "Lyon",
+   "value": 3.0
+  },
+  {
+   "detail": "Matches: 14, Assists: 3",
    "player": "Branco van den Boomen",
    "team": "Angers",
-   "value": 3.0
-  },
-  {
-   "detail": "Matches: 14, Assists: 3",
-   "player": "Gauthier Hein",
-   "team": "Nice",
-   "value": 3.0
-  },
-  {
-   "detail": "Matches: 14, Assists: 3",
-   "player": "Kandet Diawara",
-   "team": "Troyes",
    "value": 3.0
   }
  ],
  "code": "fra.1",
  "goals": [
   {
-   "detail": "Matches: 10, Goals: 11",
+   "detail": "Matches: 11, Goals: 12",
    "player": "Esteban Lepaul",
    "team": "Stade Rennais",
+   "value": 12.0
+  },
+  {
+   "detail": "Matches: 14, Goals: 11",
+   "player": "Amine Gouiri",
+   "team": "Marseille",
    "value": 11.0
   },
   {
    "detail": "Matches: 13, Goals: 9",
    "player": "Lassine Sinayoko",
    "team": "Paris FC",
-   "value": 9.0
-  },
-  {
-   "detail": "Matches: 13, Goals: 9",
-   "player": "Amine Gouiri",
-   "team": "Marseille",
    "value": 9.0
   },
   {
@@ -91,6 +91,12 @@
    "detail": "Matches: 12, Goals: 7",
    "player": "Cameron Archer",
    "team": "AJ Auxerre",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 12, Goals: 7",
+   "player": "Boulaye Dia",
+   "team": "Stade Rennais",
    "value": 7.0
   },
   {
@@ -116,14 +122,8 @@
    "player": "Ferran Torres",
    "team": "Paris Saint-Germain",
    "value": 6.0
-  },
-  {
-   "detail": "Matches: 12, Goals: 6",
-   "player": "Casper Tengstedt",
-   "team": "Toulouse",
-   "value": 6.0
   }
  ],
  "league": "Ligue 1",
- "updated": "2026-12-13T18:42:30.002435+00:00"
+ "updated": "2026-12-14T20:16:03.475145+00:00"
 }

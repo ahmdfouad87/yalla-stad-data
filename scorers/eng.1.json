@@ -1,10 +1,16 @@
 {
  "assists": [
   {
-   "detail": "Matches: 13, Assists: 6",
+   "detail": "Matches: 14, Assists: 6",
    "player": "Declan Rice",
    "team": "Arsenal",
    "value": 6.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 5",
+   "player": "Evanilson",
+   "team": "AFC Bournemouth",
+   "value": 5.0
   },
   {
    "detail": "Matches: 15, Assists: 5",
@@ -14,15 +20,33 @@
   },
   {
    "detail": "Matches: 15, Assists: 5",
+   "player": "John McGinn",
+   "team": "Aston Villa",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 5",
    "player": "Pedro Neto",
    "team": "Chelsea",
    "value": 5.0
   },
   {
-   "detail": "Matches: 14, Assists: 5",
-   "player": "Evanilson",
-   "team": "AFC Bournemouth",
+   "detail": "Matches: 12, Assists: 5",
+   "player": "Johan Manzambi",
+   "team": "Aston Villa",
    "value": 5.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 4",
+   "player": "Pascal Gross",
+   "team": "Brighton & Hove Albion",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 4",
+   "player": "Diego Gómez",
+   "team": "Brighton & Hove Albion",
+   "value": 4.0
   },
   {
    "detail": "Matches: 15, Assists: 4",
@@ -32,32 +56,8 @@
   },
   {
    "detail": "Matches: 14, Assists: 4",
-   "player": "Pascal Gross",
-   "team": "Brighton & Hove Albion",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 14, Assists: 4",
-   "player": "John McGinn",
-   "team": "Aston Villa",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 14, Assists: 4",
-   "player": "Jaidon Anthony",
-   "team": "Brentford",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 4",
    "player": "Morgan Gibbs-White",
    "team": "Nottingham Forest",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 4",
-   "player": "Bruno Fernandes",
-   "team": "Manchester United",
    "value": 4.0
   }
  ],
@@ -70,13 +70,19 @@
    "value": 13.0
   },
   {
+   "detail": "Matches: 14, Goals: 9",
+   "player": "Nicolas Jackson",
+   "team": "Aston Villa",
+   "value": 9.0
+  },
+  {
    "detail": "Matches: 15, Goals: 7",
    "player": "Dominic Calvert-Lewin",
    "team": "Leeds United",
    "value": 7.0
   },
   {
-   "detail": "Matches: 14, Goals: 7",
+   "detail": "Matches: 15, Goals: 7",
    "player": "Thierno Barry",
    "team": "Everton",
    "value": 7.0
@@ -100,30 +106,24 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 14, Goals: 6",
+   "detail": "Matches: 15, Goals: 6",
    "player": "Evanilson",
    "team": "AFC Bournemouth",
    "value": 6.0
   },
   {
-   "detail": "Matches: 14, Goals: 6",
+   "detail": "Matches: 15, Goals: 6",
    "player": "Marcus Tavernier",
    "team": "AFC Bournemouth",
    "value": 6.0
   },
   {
-   "detail": "Matches: 13, Goals: 6",
-   "player": "Oliver McBurnie",
-   "team": "Hull City",
-   "value": 6.0
-  },
-  {
-   "detail": "Matches: 13, Goals: 6",
-   "player": "Nicolas Jackson",
+   "detail": "Matches: 14, Goals: 6",
+   "player": "Alysson",
    "team": "Aston Villa",
    "value": 6.0
   }
  ],
  "league": "Premier League",
- "updated": "2026-12-13T18:42:30.002435+00:00"
+ "updated": "2026-12-14T20:16:03.475145+00:00"
 }

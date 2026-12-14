@@ -19,7 +19,7 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 10, Assists: 6",
+   "detail": "Matches: 11, Assists: 6",
    "player": "Marco Grüll",
    "team": "Werder Bremen",
    "value": 6.0
@@ -38,24 +38,24 @@
   },
   {
    "detail": "Matches: 13, Assists: 4",
+   "player": "Aleix García",
+   "team": "Bayer Leverkusen",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 13, Assists: 4",
    "player": "Lukas Petkov",
    "team": "SV Elversberg",
    "value": 4.0
   },
   {
    "detail": "Matches: 13, Assists: 4",
-   "player": "Tidiam Gomis",
-   "team": "RB Leipzig",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 12, Assists: 4",
    "player": "Miguel Gutiérrez",
    "team": "Bayer Leverkusen",
    "value": 4.0
   },
   {
-   "detail": "Matches: 12, Assists: 4",
+   "detail": "Matches: 13, Assists: 4",
    "player": "Sheraldo Becker",
    "team": "Mainz",
    "value": 4.0
@@ -70,21 +70,27 @@
    "value": 13.0
   },
   {
-   "detail": "Matches: 12, Goals: 11",
+   "detail": "Matches: 13, Goals: 11",
    "player": "Niclas Füllkrug",
    "team": "Werder Bremen",
    "value": 11.0
   },
   {
    "detail": "Matches: 13, Goals: 8",
-   "player": "Younes Ebnoutalib",
-   "team": "Eintracht Frankfurt",
+   "player": "Phillip Tietz",
+   "team": "Mainz",
    "value": 8.0
   },
   {
-   "detail": "Matches: 12, Goals: 8",
-   "player": "Phillip Tietz",
-   "team": "Mainz",
+   "detail": "Matches: 13, Goals: 8",
+   "player": "Igor Matanovic",
+   "team": "SC Freiburg",
+   "value": 8.0
+  },
+  {
+   "detail": "Matches: 13, Goals: 8",
+   "player": "Younes Ebnoutalib",
+   "team": "Eintracht Frankfurt",
    "value": 8.0
   },
   {
@@ -116,14 +122,8 @@
    "player": "Said El Mala",
    "team": "FC Cologne",
    "value": 6.0
-  },
-  {
-   "detail": "Matches: 12, Goals: 6",
-   "player": "Igor Matanovic",
-   "team": "SC Freiburg",
-   "value": 6.0
   }
  ],
  "league": "Bundesliga",
- "updated": "2026-12-13T18:42:30.002435+00:00"
+ "updated": "2026-12-14T20:16:03.475145+00:00"
 }
