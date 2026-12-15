@@ -14,14 +14,14 @@
   },
   {
    "detail": "Matches: 16, Assists: 7",
-   "player": "Alberto Moleiro",
-   "team": "Villarreal",
+   "player": "Javi Hernandez",
+   "team": "Espanyol",
    "value": 7.0
   },
   {
-   "detail": "Matches: 15, Assists: 7",
-   "player": "Javi Hernandez",
-   "team": "Espanyol",
+   "detail": "Matches: 16, Assists: 7",
+   "player": "Alberto Moleiro",
+   "team": "Villarreal",
    "value": 7.0
   },
   {
@@ -56,7 +56,7 @@
   },
   {
    "detail": "Matches: 16, Assists: 5",
-   "player": "Javier Guerra",
+   "player": "Javi Guerra",
    "team": "Valencia",
    "value": 5.0
   }
@@ -101,14 +101,14 @@
   },
   {
    "detail": "Matches: 16, Goals: 8",
-   "player": "Alejandro Grimaldo",
-   "team": "Atlético Madrid",
+   "player": "Roberto Fernández",
+   "team": "Espanyol",
    "value": 8.0
   },
   {
-   "detail": "Matches: 15, Goals: 8",
-   "player": "Roberto Fernández",
-   "team": "Espanyol",
+   "detail": "Matches: 16, Goals: 8",
+   "player": "Alejandro Grimaldo",
+   "team": "Atlético Madrid",
    "value": 8.0
   },
   {
@@ -125,5 +125,5 @@
   }
  ],
  "league": "LaLiga",
- "updated": "2026-12-14T20:16:03.475145+00:00"
+ "updated": "2026-12-15T23:57:38.028823+00:00"
 }

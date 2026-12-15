@@ -3,30 +3,6 @@
  "league": "Saudi Pro League",
  "matches": [
   {
-   "away": "Al Riyadh",
-   "away_score": "0",
-   "date": "2026-12-10T12:30Z",
-   "home": "Abha",
-   "home_score": "0",
-   "status": "Full Time"
-  },
-  {
-   "away": "Al Khaleej",
-   "away_score": "1",
-   "date": "2026-12-10T14:45Z",
-   "home": "Al Faisaly",
-   "home_score": "3",
-   "status": "Full Time"
-  },
-  {
-   "away": "Al Fayha",
-   "away_score": "1",
-   "date": "2026-12-10T17:30Z",
-   "home": "Al Diriyah",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
    "away": "Al Fateh",
    "away_score": "1",
    "date": "2026-12-11T11:40Z",
@@ -76,19 +52,19 @@
   },
   {
    "away": "Al Qadsiah",
-   "away_score": "0",
+   "away_score": "6",
    "date": "2026-12-15T14:50Z",
    "home": "Al Hazem",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Full Time"
   },
   {
    "away": "Al Ettifaq",
-   "away_score": "0",
-   "date": "2026-12-15T17:30Z",
+   "away_score": "1",
+   "date": "2026-12-15T17:00Z",
    "home": "Al Ahli",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "3",
+   "status": "Full Time"
   },
   {
    "away": "Al Kholood",
@@ -109,7 +85,7 @@
   {
    "away": "Al Nassr",
    "away_score": "0",
-   "date": "2026-12-16T17:30Z",
+   "date": "2026-12-16T16:00Z",
    "home": "Al Fayha",
    "home_score": "0",
    "status": "Scheduled"
@@ -125,7 +101,7 @@
   {
    "away": "Abha",
    "away_score": "0",
-   "date": "2026-12-17T17:30Z",
+   "date": "2026-12-17T16:00Z",
    "home": "Al Hilal",
    "home_score": "0",
    "status": "Scheduled"
@@ -141,7 +117,7 @@
   {
    "away": "Al Faisaly",
    "away_score": "0",
-   "date": "2026-12-18T17:30Z",
+   "date": "2026-12-18T14:45Z",
    "home": "Al Taawoun",
    "home_score": "0",
    "status": "Scheduled"
@@ -157,11 +133,11 @@
   {
    "away": "Al Shabab",
    "away_score": "0",
-   "date": "2026-12-21T17:30Z",
+   "date": "2026-12-21T17:00Z",
    "home": "Al Ittihad",
    "home_score": "0",
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-14T20:16:03.475145+00:00"
+ "updated": "2026-12-15T23:57:38.028823+00:00"
 }

@@ -19,38 +19,38 @@
     {
      "draws": 1.0,
      "ga": 15.0,
+     "gd": 27.0,
+     "gf": 42.0,
+     "losses": 3.0,
+     "played": 16.0,
+     "points": 37.0,
+     "rank": 2.0,
+     "team": "Al Qadsiah",
+     "wins": 12.0
+    },
+    {
+     "draws": 1.0,
+     "ga": 15.0,
      "gd": 18.0,
      "gf": 33.0,
      "losses": 2.0,
      "played": 15.0,
      "points": 37.0,
-     "rank": 2.0,
+     "rank": 3.0,
      "team": "Al Nassr",
      "wins": 12.0
     },
     {
      "draws": 1.0,
-     "ga": 14.0,
-     "gd": 22.0,
-     "gf": 36.0,
-     "losses": 3.0,
-     "played": 15.0,
-     "points": 34.0,
-     "rank": 3.0,
-     "team": "Al Qadsiah",
-     "wins": 11.0
-    },
-    {
-     "draws": 1.0,
-     "ga": 23.0,
-     "gd": 14.0,
-     "gf": 37.0,
+     "ga": 24.0,
+     "gd": 16.0,
+     "gf": 40.0,
      "losses": 4.0,
-     "played": 15.0,
-     "points": 31.0,
+     "played": 16.0,
+     "points": 34.0,
      "rank": 4.0,
      "team": "Al Ahli",
-     "wins": 10.0
+     "wins": 11.0
     },
     {
      "draws": 5.0,
@@ -78,11 +78,11 @@
     },
     {
      "draws": 4.0,
-     "ga": 22.0,
-     "gd": -1.0,
-     "gf": 21.0,
-     "losses": 5.0,
-     "played": 15.0,
+     "ga": 25.0,
+     "gd": -3.0,
+     "gf": 22.0,
+     "losses": 6.0,
+     "played": 16.0,
      "points": 22.0,
      "rank": 7.0,
      "team": "Al Ettifaq",
@@ -162,11 +162,11 @@
     },
     {
      "draws": 4.0,
-     "ga": 25.0,
-     "gd": -4.0,
-     "gf": 21.0,
-     "losses": 8.0,
-     "played": 15.0,
+     "ga": 31.0,
+     "gd": -9.0,
+     "gf": 22.0,
+     "losses": 9.0,
+     "played": 16.0,
      "points": 13.0,
      "rank": 14.0,
      "team": "Al Hazem",
@@ -224,5 +224,5 @@
   }
  ],
  "league": "Saudi Pro League",
- "updated": "2026-12-14T20:16:03.475145+00:00"
+ "updated": "2026-12-15T23:57:38.028823+00:00"
 }

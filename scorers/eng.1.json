@@ -89,6 +89,12 @@
   },
   {
    "detail": "Matches: 14, Goals: 7",
+   "player": "Oliver McBurnie",
+   "team": "Hull City",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 14, Goals: 7",
    "player": "Alexander Isak",
    "team": "Liverpool",
    "value": 7.0
@@ -116,14 +122,8 @@
    "player": "Marcus Tavernier",
    "team": "AFC Bournemouth",
    "value": 6.0
-  },
-  {
-   "detail": "Matches: 14, Goals: 6",
-   "player": "Alysson",
-   "team": "Aston Villa",
-   "value": 6.0
   }
  ],
  "league": "Premier League",
- "updated": "2026-12-14T20:16:03.475145+00:00"
+ "updated": "2026-12-15T23:57:38.028823+00:00"
 }

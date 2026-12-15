@@ -7,7 +7,7 @@
    "value": 7.0
   },
   {
-   "detail": "Matches: 12, Assists: 7",
+   "detail": "Matches: 13, Assists: 7",
    "player": "Nicola Zalewski",
    "team": "Atalanta",
    "value": 7.0
@@ -70,16 +70,16 @@
    "value": 14.0
   },
   {
-   "detail": "Matches: 13, Goals: 12",
+   "detail": "Matches: 14, Goals: 12",
    "player": "Gustavo Varela",
    "team": "Monza",
    "value": 12.0
   },
   {
-   "detail": "Matches: 14, Goals: 9",
+   "detail": "Matches: 15, Goals: 10",
    "player": "Nikola Krstovic",
    "team": "Atalanta",
-   "value": 9.0
+   "value": 10.0
   },
   {
    "detail": "Matches: 13, Goals: 9",
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Serie A",
- "updated": "2026-12-14T20:16:03.475145+00:00"
+ "updated": "2026-12-15T23:57:38.028823+00:00"
 }
