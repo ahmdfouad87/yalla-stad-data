@@ -3,14 +3,6 @@
  "league": "Bundesliga",
  "matches": [
   {
-   "away": "Schalke 04",
-   "away_score": "3",
-   "date": "2026-12-11T19:30Z",
-   "home": "Hamburg SV",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
    "away": "FC Augsburg",
    "away_score": "2",
    "date": "2026-12-12T14:30Z",
@@ -147,5 +139,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-15T23:57:38.028823+00:00"
+ "updated": "2026-12-16T14:59:14.540030+00:00"
 }
