@@ -6,13 +6,25 @@
    "table": [
     {
      "draws": 1.0,
+     "ga": 17.0,
+     "gd": 20.0,
+     "gf": 37.0,
+     "losses": 2.0,
+     "played": 16.0,
+     "points": 40.0,
+     "rank": 1.0,
+     "team": "Al Nassr",
+     "wins": 13.0
+    },
+    {
+     "draws": 1.0,
      "ga": 12.0,
      "gd": 28.0,
      "gf": 40.0,
      "losses": 1.0,
      "played": 14.0,
      "points": 37.0,
-     "rank": 1.0,
+     "rank": 2.0,
      "team": "Al Hilal",
      "wins": 12.0
     },
@@ -24,20 +36,8 @@
      "losses": 3.0,
      "played": 16.0,
      "points": 37.0,
-     "rank": 2.0,
-     "team": "Al Qadsiah",
-     "wins": 12.0
-    },
-    {
-     "draws": 1.0,
-     "ga": 15.0,
-     "gd": 18.0,
-     "gf": 33.0,
-     "losses": 2.0,
-     "played": 15.0,
-     "points": 37.0,
      "rank": 3.0,
-     "team": "Al Nassr",
+     "team": "Al Qadsiah",
      "wins": 12.0
     },
     {
@@ -65,16 +65,40 @@
      "wins": 8.0
     },
     {
-     "draws": 2.0,
-     "ga": 14.0,
-     "gd": 5.0,
-     "gf": 19.0,
-     "losses": 6.0,
+     "draws": 5.0,
+     "ga": 19.0,
+     "gd": 8.0,
+     "gf": 27.0,
+     "losses": 4.0,
      "played": 15.0,
      "points": 23.0,
      "rank": 6.0,
+     "team": "Al Shabab",
+     "wins": 6.0
+    },
+    {
+     "draws": 2.0,
+     "ga": 18.0,
+     "gd": 3.0,
+     "gf": 21.0,
+     "losses": 7.0,
+     "played": 16.0,
+     "points": 23.0,
+     "rank": 7.0,
      "team": "Neom SC",
      "wins": 7.0
+    },
+    {
+     "draws": 5.0,
+     "ga": 32.0,
+     "gd": -5.0,
+     "gf": 27.0,
+     "losses": 5.0,
+     "played": 16.0,
+     "points": 23.0,
+     "rank": 8.0,
+     "team": "Al Kholood",
+     "wins": 6.0
     },
     {
      "draws": 4.0,
@@ -84,33 +108,9 @@
      "losses": 6.0,
      "played": 16.0,
      "points": 22.0,
-     "rank": 7.0,
+     "rank": 9.0,
      "team": "Al Ettifaq",
      "wins": 6.0
-    },
-    {
-     "draws": 5.0,
-     "ga": 17.0,
-     "gd": 6.0,
-     "gf": 23.0,
-     "losses": 4.0,
-     "played": 14.0,
-     "points": 20.0,
-     "rank": 8.0,
-     "team": "Al Shabab",
-     "wins": 5.0
-    },
-    {
-     "draws": 5.0,
-     "ga": 31.0,
-     "gd": -6.0,
-     "gf": 25.0,
-     "losses": 5.0,
-     "played": 15.0,
-     "points": 20.0,
-     "rank": 9.0,
-     "team": "Al Kholood",
-     "wins": 5.0
     },
     {
      "draws": 5.0,
@@ -138,11 +138,11 @@
     },
     {
      "draws": 6.0,
-     "ga": 24.0,
-     "gd": -4.0,
-     "gf": 20.0,
-     "losses": 6.0,
-     "played": 15.0,
+     "ga": 28.0,
+     "gd": -6.0,
+     "gf": 22.0,
+     "losses": 7.0,
+     "played": 16.0,
      "points": 15.0,
      "rank": 12.0,
      "team": "Al Fayha",
@@ -198,11 +198,11 @@
     },
     {
      "draws": 3.0,
-     "ga": 30.0,
-     "gd": -17.0,
-     "gf": 13.0,
-     "losses": 10.0,
-     "played": 15.0,
+     "ga": 32.0,
+     "gd": -18.0,
+     "gf": 14.0,
+     "losses": 11.0,
+     "played": 16.0,
      "points": 9.0,
      "rank": 17.0,
      "team": "Al Fateh",
@@ -224,5 +224,5 @@
   }
  ],
  "league": "Saudi Pro League",
- "updated": "2026-12-16T14:59:14.540030+00:00"
+ "updated": "2026-12-17T10:42:30.884297+00:00"
 }

@@ -3,46 +3,6 @@
  "league": "Bundesliga",
  "matches": [
   {
-   "away": "FC Augsburg",
-   "away_score": "2",
-   "date": "2026-12-12T14:30Z",
-   "home": "Borussia Dortmund",
-   "home_score": "4",
-   "status": "Full Time"
-  },
-  {
-   "away": "RB Leipzig",
-   "away_score": "1",
-   "date": "2026-12-12T14:30Z",
-   "home": "FC Cologne",
-   "home_score": "4",
-   "status": "Full Time"
-  },
-  {
-   "away": "SV Elversberg",
-   "away_score": "4",
-   "date": "2026-12-12T14:30Z",
-   "home": "SC Paderborn 07",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
-   "away": "1. FC Union Berlin",
-   "away_score": "1",
-   "date": "2026-12-12T14:30Z",
-   "home": "VfB Stuttgart",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
-   "away": "Eintracht Frankfurt",
-   "away_score": "2",
-   "date": "2026-12-12T17:30Z",
-   "home": "Borussia Mönchengladbach",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
    "away": "SC Freiburg",
    "away_score": "4",
    "date": "2026-12-13T14:30Z",
@@ -139,5 +99,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-16T14:59:14.540030+00:00"
+ "updated": "2026-12-17T10:42:30.884297+00:00"
 }

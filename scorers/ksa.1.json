@@ -1,7 +1,7 @@
 {
  "assists": [
   {
-   "detail": "Matches: 14, Assists: 8",
+   "detail": "Matches: 15, Assists: 8",
    "player": "João Félix",
    "team": "Al Nassr",
    "value": 8.0
@@ -11,6 +11,12 @@
    "player": "Musab Al-Juwayr",
    "team": "Al Qadsiah",
    "value": 6.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 5",
+   "player": "Mourad Batna",
+   "team": "Al Fateh",
+   "value": 5.0
   },
   {
    "detail": "Matches: 15, Assists: 5",
@@ -25,39 +31,33 @@
    "value": 5.0
   },
   {
+   "detail": "Matches: 15, Assists: 5",
+   "player": "Ângelo Gabriel",
+   "team": "Al Nassr",
+   "value": 5.0
+  },
+  {
    "detail": "Matches: 11, Assists: 5",
    "player": "Ollie Watkins",
    "team": "Al Hilal",
    "value": 5.0
   },
   {
-   "detail": "Matches: 14, Assists: 4",
+   "detail": "Matches: 16, Assists: 4",
+   "player": "Iker Kortajarena",
+   "team": "Al Kholood",
+   "value": 4.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 4",
    "player": "Yacine Adli",
    "team": "Al Shabab",
    "value": 4.0
   },
   {
-   "detail": "Matches: 14, Assists: 4",
-   "player": "Ivan Toney",
-   "team": "Al Ahli",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 14, Assists: 4",
-   "player": "Mourad Batna",
-   "team": "Al Fateh",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 14, Assists: 4",
+   "detail": "Matches: 15, Assists: 4",
    "player": "Sadio Mané",
    "team": "Al Nassr",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 14, Assists: 4",
-   "player": "Sultan Mandash",
-   "team": "Al Hilal",
    "value": 4.0
   }
  ],
@@ -70,15 +70,15 @@
    "value": 20.0
   },
   {
-   "detail": "Matches: 15, Goals: 10",
-   "player": "Julien Domingues",
-   "team": "Al Kholood",
-   "value": 10.0
-  },
-  {
-   "detail": "Matches: 14, Goals: 10",
+   "detail": "Matches: 15, Goals: 12",
    "player": "Cristiano Ronaldo",
    "team": "Al Nassr",
+   "value": 12.0
+  },
+  {
+   "detail": "Matches: 16, Goals: 10",
+   "player": "Julien Domingues",
+   "team": "Al Kholood",
    "value": 10.0
   },
   {
@@ -118,12 +118,12 @@
    "value": 8.0
   },
   {
-   "detail": "Matches: 9, Goals: 8",
-   "player": "Gabriel Martinelli",
-   "team": "Al Hilal",
+   "detail": "Matches: 12, Goals: 8",
+   "player": "Yannick Carrasco",
+   "team": "Al Shabab",
    "value": 8.0
   }
  ],
  "league": "Saudi Pro League",
- "updated": "2026-12-16T14:59:14.540030+00:00"
+ "updated": "2026-12-17T10:42:30.884297+00:00"
 }

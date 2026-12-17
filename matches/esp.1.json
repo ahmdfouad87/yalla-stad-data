@@ -3,38 +3,6 @@
  "league": "LaLiga",
  "matches": [
   {
-   "away": "Alavés",
-   "away_score": "3",
-   "date": "2026-12-12T13:00Z",
-   "home": "Levante",
-   "home_score": "3",
-   "status": "Full Time"
-  },
-  {
-   "away": "Rayo Vallecano",
-   "away_score": "0",
-   "date": "2026-12-12T15:15Z",
-   "home": "Villarreal",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
-   "away": "Barcelona",
-   "away_score": "6",
-   "date": "2026-12-12T17:30Z",
-   "home": "Málaga",
-   "home_score": "0",
-   "status": "Full Time"
-  },
-  {
-   "away": "Racing Santander",
-   "away_score": "1",
-   "date": "2026-12-12T20:00Z",
-   "home": "Real Betis",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
    "away": "Valencia",
    "away_score": "2",
    "date": "2026-12-13T13:00Z",
@@ -155,5 +123,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-16T14:59:14.540030+00:00"
+ "updated": "2026-12-17T10:42:30.884297+00:00"
 }
