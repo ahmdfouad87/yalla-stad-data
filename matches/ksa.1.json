@@ -44,19 +44,19 @@
   },
   {
    "away": "Al Ittihad",
-   "away_score": "0",
+   "away_score": "2",
    "date": "2026-12-17T14:45Z",
    "home": "Al Riyadh",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "Abha",
    "away_score": "0",
    "date": "2026-12-17T16:00Z",
    "home": "Al Hilal",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Full Time"
   },
   {
    "away": "Al Diriyah",
@@ -91,5 +91,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-17T10:42:30.884297+00:00"
+ "updated": "2026-12-18T10:13:24.462235+00:00"
 }
