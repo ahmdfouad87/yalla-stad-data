@@ -1,7 +1,7 @@
 {
  "assists": [
   {
-   "detail": "Matches: 13, Assists: 7",
+   "detail": "Matches: 14, Assists: 7",
    "player": "Mattia Zaccagni",
    "team": "Lazio",
    "value": 7.0
@@ -25,6 +25,18 @@
    "value": 6.0
   },
   {
+   "detail": "Matches: 16, Assists: 5",
+   "player": "Federico Dimarco",
+   "team": "Internazionale",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 5",
+   "player": "Tijjani Noslin",
+   "team": "Lazio",
+   "value": 5.0
+  },
+  {
    "detail": "Matches: 14, Assists: 5",
    "player": "Nico Paz",
    "team": "Como",
@@ -32,8 +44,8 @@
   },
   {
    "detail": "Matches: 14, Assists: 5",
-   "player": "Tijjani Noslin",
-   "team": "Lazio",
+   "player": "Farès Ghedjemis",
+   "team": "Frosinone",
    "value": 5.0
   },
   {
@@ -43,21 +55,9 @@
    "value": 5.0
   },
   {
-   "detail": "Matches: 13, Assists: 5",
-   "player": "Farès Ghedjemis",
+   "detail": "Matches: 14, Assists: 5",
+   "player": "Alessio Zerbin",
    "team": "Frosinone",
-   "value": 5.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 5",
-   "player": "Wesley",
-   "team": "AS Roma",
-   "value": 5.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 5",
-   "player": "Andy Diouf",
-   "team": "Internazionale",
    "value": 5.0
   }
  ],
@@ -82,22 +82,22 @@
    "value": 10.0
   },
   {
-   "detail": "Matches: 13, Goals: 9",
+   "detail": "Matches: 14, Goals: 10",
    "player": "Marcus Thuram",
+   "team": "Internazionale",
+   "value": 10.0
+  },
+  {
+   "detail": "Matches: 16, Goals: 9",
+   "player": "Pio Esposito",
    "team": "Internazionale",
    "value": 9.0
   },
   {
-   "detail": "Matches: 15, Goals: 8",
-   "player": "Pio Esposito",
-   "team": "Internazionale",
-   "value": 8.0
-  },
-  {
-   "detail": "Matches: 12, Goals: 8",
+   "detail": "Matches: 13, Goals: 9",
    "player": "Antonio Raimondo",
    "team": "Frosinone",
-   "value": 8.0
+   "value": 9.0
   },
   {
    "detail": "Matches: 15, Goals: 7",
@@ -106,24 +106,24 @@
    "value": 7.0
   },
   {
-   "detail": "Matches: 14, Goals: 7",
+   "detail": "Matches: 15, Goals: 7",
    "player": "Tijjani Noslin",
    "team": "Lazio",
    "value": 7.0
   },
   {
-   "detail": "Matches: 9, Goals: 7",
+   "detail": "Matches: 10, Goals: 7",
    "player": "Lautaro Martínez",
    "team": "Internazionale",
    "value": 7.0
   },
   {
-   "detail": "Matches: 15, Goals: 6",
-   "player": "Mateo Pellegrino",
-   "team": "Fiorentina",
+   "detail": "Matches: 16, Goals: 6",
+   "player": "Davide Frattesi",
+   "team": "Lazio",
    "value": 6.0
   }
  ],
  "league": "Serie A",
- "updated": "2026-12-18T10:13:24.462235+00:00"
+ "updated": "2026-12-19T09:45:53.111989+00:00"
 }

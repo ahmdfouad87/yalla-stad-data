@@ -6,27 +6,27 @@
    "table": [
     {
      "draws": 3.0,
-     "ga": 13.0,
-     "gd": 21.0,
-     "gf": 34.0,
+     "ga": 15.0,
+     "gd": 25.0,
+     "gf": 40.0,
      "losses": 0.0,
-     "played": 15.0,
-     "points": 39.0,
+     "played": 16.0,
+     "points": 42.0,
      "rank": 1.0,
      "team": "Lazio",
-     "wins": 12.0
+     "wins": 13.0
     },
     {
      "draws": 4.0,
-     "ga": 24.0,
-     "gd": 19.0,
-     "gf": 43.0,
+     "ga": 25.0,
+     "gd": 23.0,
+     "gf": 48.0,
      "losses": 1.0,
-     "played": 15.0,
-     "points": 34.0,
+     "played": 16.0,
+     "points": 37.0,
      "rank": 2.0,
      "team": "Internazionale",
-     "wins": 10.0
+     "wins": 11.0
     },
     {
      "draws": 4.0,
@@ -66,11 +66,11 @@
     },
     {
      "draws": 3.0,
-     "ga": 26.0,
-     "gd": 9.0,
-     "gf": 35.0,
-     "losses": 4.0,
-     "played": 15.0,
+     "ga": 32.0,
+     "gd": 5.0,
+     "gf": 37.0,
+     "losses": 5.0,
+     "played": 16.0,
      "points": 27.0,
      "rank": 6.0,
      "team": "Frosinone",
@@ -174,11 +174,11 @@
     },
     {
      "draws": 1.0,
-     "ga": 28.0,
-     "gd": -14.0,
-     "gf": 14.0,
-     "losses": 10.0,
-     "played": 15.0,
+     "ga": 33.0,
+     "gd": -18.0,
+     "gf": 15.0,
+     "losses": 11.0,
+     "played": 16.0,
      "points": 13.0,
      "rank": 15.0,
      "team": "Lecce",
@@ -248,5 +248,5 @@
   }
  ],
  "league": "Serie A",
- "updated": "2026-12-18T10:13:24.462235+00:00"
+ "updated": "2026-12-19T09:45:53.111989+00:00"
 }

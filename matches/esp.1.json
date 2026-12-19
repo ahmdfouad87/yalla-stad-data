@@ -3,14 +3,6 @@
  "league": "LaLiga",
  "matches": [
   {
-   "away": "Celta Vigo",
-   "away_score": "1",
-   "date": "2026-12-14T20:00Z",
-   "home": "Espanyol",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
    "away": "Racing Santander",
    "away_score": "0",
    "date": "2026-12-19T13:00Z",
@@ -91,5 +83,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2026-12-18T10:13:24.462235+00:00"
+ "updated": "2026-12-19T09:45:53.111989+00:00"
 }
