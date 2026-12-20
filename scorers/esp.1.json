@@ -8,18 +8,18 @@
   },
   {
    "detail": "Matches: 17, Assists: 7",
-   "player": "Arda Güler",
-   "team": "Real Madrid",
-   "value": 7.0
-  },
-  {
-   "detail": "Matches: 16, Assists: 7",
    "player": "Javi Hernandez",
    "team": "Espanyol",
    "value": 7.0
   },
   {
-   "detail": "Matches: 16, Assists: 7",
+   "detail": "Matches: 17, Assists: 7",
+   "player": "Arda Güler",
+   "team": "Real Madrid",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 17, Assists: 7",
    "player": "Alberto Moleiro",
    "team": "Villarreal",
    "value": 7.0
@@ -37,7 +37,7 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 14, Assists: 6",
+   "detail": "Matches: 15, Assists: 6",
    "player": "Fermín López",
    "team": "Barcelona",
    "value": 6.0
@@ -49,13 +49,13 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 16, Assists: 5",
+   "detail": "Matches: 17, Assists: 5",
    "player": "Iñigo Vicente",
    "team": "Racing Santander",
    "value": 5.0
   },
   {
-   "detail": "Matches: 16, Assists: 5",
+   "detail": "Matches: 17, Assists: 5",
    "player": "Javi Guerra",
    "team": "Valencia",
    "value": 5.0
@@ -64,10 +64,10 @@
  "code": "esp.1",
  "goals": [
   {
-   "detail": "Matches: 16, Goals: 22",
+   "detail": "Matches: 17, Goals: 24",
    "player": "Raphinha",
    "team": "Barcelona",
-   "value": 22.0
+   "value": 24.0
   },
   {
    "detail": "Matches: 17, Goals: 15",
@@ -76,7 +76,7 @@
    "value": 15.0
   },
   {
-   "detail": "Matches: 16, Goals: 13",
+   "detail": "Matches: 17, Goals: 13",
    "player": "Yassir Zabiri",
    "team": "Racing Santander",
    "value": 13.0
@@ -88,21 +88,27 @@
    "value": 12.0
   },
   {
-   "detail": "Matches: 16, Goals: 10",
+   "detail": "Matches: 17, Goals: 10",
    "player": "Ante Budimir",
    "team": "Osasuna",
    "value": 10.0
   },
   {
-   "detail": "Matches: 14, Goals: 10",
+   "detail": "Matches: 15, Goals: 10",
    "player": "Fermín López",
    "team": "Barcelona",
    "value": 10.0
   },
   {
-   "detail": "Matches: 16, Goals: 8",
+   "detail": "Matches: 17, Goals: 9",
    "player": "Roberto Fernández",
    "team": "Espanyol",
+   "value": 9.0
+  },
+  {
+   "detail": "Matches: 17, Goals: 8",
+   "player": "Georges Mikautadze",
+   "team": "Villarreal",
    "value": 8.0
   },
   {
@@ -116,14 +122,8 @@
    "player": "Álex Baena",
    "team": "Atlético Madrid",
    "value": 7.0
-  },
-  {
-   "detail": "Matches: 15, Goals: 7",
-   "player": "Sergio Camello",
-   "team": "Rayo Vallecano",
-   "value": 7.0
   }
  ],
  "league": "LaLiga",
- "updated": "2026-12-19T09:45:53.111989+00:00"
+ "updated": "2026-12-20T09:50:39.837636+00:00"
 }

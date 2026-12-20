@@ -4,43 +4,43 @@
  "matches": [
   {
    "away": "Newcastle United",
-   "away_score": "0",
+   "away_score": "4",
    "date": "2026-12-19T12:30Z",
    "home": "Brentford",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Full Time"
   },
   {
    "away": "Coventry City",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-19T15:00Z",
    "home": "AFC Bournemouth",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Full Time"
   },
   {
    "away": "Fulham",
    "away_score": "0",
    "date": "2026-12-19T15:00Z",
    "home": "Leeds United",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "3",
+   "status": "Full Time"
   },
   {
    "away": "Hull City",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-19T15:00Z",
    "home": "Manchester City",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Tottenham Hotspur",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-19T17:30Z",
    "home": "Liverpool",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Ipswich Town",
@@ -185,7 +185,63 @@
    "home": "Everton",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Brentford",
+   "away_score": "0",
+   "date": "2026-12-30T19:30Z",
+   "home": "Coventry City",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "AFC Bournemouth",
+   "away_score": "0",
+   "date": "2026-12-30T19:30Z",
+   "home": "Crystal Palace",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Arsenal",
+   "away_score": "0",
+   "date": "2026-12-30T19:30Z",
+   "home": "Fulham",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Sunderland",
+   "away_score": "0",
+   "date": "2026-12-30T19:30Z",
+   "home": "Manchester United",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Nottingham Forest",
+   "away_score": "0",
+   "date": "2026-12-30T19:30Z",
+   "home": "Newcastle United",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Liverpool",
+   "away_score": "0",
+   "date": "2026-12-30T20:15Z",
+   "home": "Aston Villa",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Chelsea",
+   "away_score": "0",
+   "date": "2026-12-30T20:15Z",
+   "home": "Ipswich Town",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-19T09:45:53.111989+00:00"
+ "updated": "2026-12-20T09:50:39.837636+00:00"
 }

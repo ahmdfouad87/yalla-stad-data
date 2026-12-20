@@ -1,21 +1,27 @@
 {
  "assists": [
   {
+   "detail": "Matches: 16, Assists: 6",
+   "player": "Florian Wirtz",
+   "team": "Liverpool",
+   "value": 6.0
+  },
+  {
    "detail": "Matches: 14, Assists: 6",
    "player": "Declan Rice",
    "team": "Arsenal",
    "value": 6.0
   },
   {
-   "detail": "Matches: 15, Assists: 5",
+   "detail": "Matches: 16, Assists: 5",
    "player": "Evanilson",
    "team": "AFC Bournemouth",
    "value": 5.0
   },
   {
-   "detail": "Matches: 15, Assists: 5",
-   "player": "Florian Wirtz",
-   "team": "Liverpool",
+   "detail": "Matches: 16, Assists: 5",
+   "player": "Josko Gvardiol",
+   "team": "Manchester City",
    "value": 5.0
   },
   {
@@ -28,6 +34,12 @@
    "detail": "Matches: 15, Assists: 5",
    "player": "Pedro Neto",
    "team": "Chelsea",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 13, Assists: 5",
+   "player": "Bradley Barcola",
+   "team": "Liverpool",
    "value": 5.0
   },
   {
@@ -47,27 +59,21 @@
    "player": "Diego Gómez",
    "team": "Brighton & Hove Albion",
    "value": 4.0
-  },
-  {
-   "detail": "Matches: 15, Assists: 4",
-   "player": "Josko Gvardiol",
-   "team": "Manchester City",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 14, Assists: 4",
-   "player": "Morgan Gibbs-White",
-   "team": "Nottingham Forest",
-   "value": 4.0
   }
  ],
  "code": "eng.1",
  "goals": [
   {
-   "detail": "Matches: 15, Goals: 13",
+   "detail": "Matches: 16, Goals: 15",
    "player": "Erling Haaland",
    "team": "Manchester City",
-   "value": 13.0
+   "value": 15.0
+  },
+  {
+   "detail": "Matches: 16, Goals: 9",
+   "player": "Dominic Calvert-Lewin",
+   "team": "Leeds United",
+   "value": 9.0
   },
   {
    "detail": "Matches: 14, Goals: 9",
@@ -76,15 +82,21 @@
    "value": 9.0
   },
   {
-   "detail": "Matches: 15, Goals: 7",
-   "player": "Dominic Calvert-Lewin",
-   "team": "Leeds United",
-   "value": 7.0
+   "detail": "Matches: 16, Goals: 8",
+   "player": "Harvey Barnes",
+   "team": "Newcastle United",
+   "value": 8.0
   },
   {
    "detail": "Matches: 15, Goals: 7",
    "player": "Thierno Barry",
    "team": "Everton",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 15, Goals: 7",
+   "player": "Alexander Isak",
+   "team": "Liverpool",
    "value": 7.0
   },
   {
@@ -94,36 +106,24 @@
    "value": 7.0
   },
   {
-   "detail": "Matches: 14, Goals: 7",
-   "player": "Alexander Isak",
-   "team": "Liverpool",
-   "value": 7.0
+   "detail": "Matches: 16, Goals: 6",
+   "player": "Evanilson",
+   "team": "AFC Bournemouth",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 16, Goals: 6",
+   "player": "Marcus Tavernier",
+   "team": "AFC Bournemouth",
+   "value": 6.0
   },
   {
    "detail": "Matches: 15, Goals: 6",
    "player": "Morgan Rogers",
    "team": "Chelsea",
    "value": 6.0
-  },
-  {
-   "detail": "Matches: 15, Goals: 6",
-   "player": "Harvey Barnes",
-   "team": "Newcastle United",
-   "value": 6.0
-  },
-  {
-   "detail": "Matches: 15, Goals: 6",
-   "player": "Evanilson",
-   "team": "AFC Bournemouth",
-   "value": 6.0
-  },
-  {
-   "detail": "Matches: 15, Goals: 6",
-   "player": "Marcus Tavernier",
-   "team": "AFC Bournemouth",
-   "value": 6.0
   }
  ],
  "league": "Premier League",
- "updated": "2026-12-19T09:45:53.111989+00:00"
+ "updated": "2026-12-20T09:50:39.837636+00:00"
 }

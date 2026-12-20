@@ -1,19 +1,19 @@
 {
  "assists": [
   {
+   "detail": "Matches: 14, Assists: 8",
+   "player": "Antonio Nusa",
+   "team": "RB Leipzig",
+   "value": 8.0
+  },
+  {
    "detail": "Matches: 10, Assists: 8",
    "player": "Harry Kane",
    "team": "Bayern Munich",
    "value": 8.0
   },
   {
-   "detail": "Matches: 13, Assists: 7",
-   "player": "Antonio Nusa",
-   "team": "RB Leipzig",
-   "value": 7.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 6",
+   "detail": "Matches: 14, Assists: 6",
    "player": "Fabian Rieder",
    "team": "FC Augsburg",
    "value": 6.0
@@ -25,49 +25,49 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 12, Assists: 5",
+   "detail": "Matches: 13, Assists: 5",
+   "player": "Ibrahim Maza",
+   "team": "Bayer Leverkusen",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 13, Assists: 5",
    "player": "Albert Grønbaek",
    "team": "Hamburg SV",
    "value": 5.0
   },
   {
-   "detail": "Matches: 11, Assists: 5",
+   "detail": "Matches: 12, Assists: 5",
    "player": "Brajan Gruda",
    "team": "RB Leipzig",
    "value": 5.0
   },
   {
-   "detail": "Matches: 13, Assists: 4",
+   "detail": "Matches: 14, Assists: 4",
    "player": "Aleix García",
    "team": "Bayer Leverkusen",
    "value": 4.0
   },
   {
-   "detail": "Matches: 13, Assists: 4",
-   "player": "Lukas Petkov",
-   "team": "SV Elversberg",
-   "value": 4.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 4",
+   "detail": "Matches: 14, Assists: 4",
    "player": "Miguel Gutiérrez",
    "team": "Bayer Leverkusen",
    "value": 4.0
   },
   {
-   "detail": "Matches: 13, Assists: 4",
-   "player": "Sheraldo Becker",
-   "team": "Mainz",
+   "detail": "Matches: 14, Assists: 4",
+   "player": "Lukas Petkov",
+   "team": "SV Elversberg",
    "value": 4.0
   }
  ],
  "code": "ger.1",
  "goals": [
   {
-   "detail": "Matches: 12, Goals: 13",
+   "detail": "Matches: 13, Goals: 14",
    "player": "Patrik Schick",
    "team": "Bayer Leverkusen",
-   "value": 13.0
+   "value": 14.0
   },
   {
    "detail": "Matches: 14, Goals: 11",
@@ -76,9 +76,15 @@
    "value": 11.0
   },
   {
-   "detail": "Matches: 13, Goals: 8",
+   "detail": "Matches: 14, Goals: 9",
    "player": "Phillip Tietz",
    "team": "Mainz",
+   "value": 9.0
+  },
+  {
+   "detail": "Matches: 14, Goals: 8",
+   "player": "Younes Ebnoutalib",
+   "team": "Eintracht Frankfurt",
    "value": 8.0
   },
   {
@@ -89,8 +95,14 @@
   },
   {
    "detail": "Matches: 13, Goals: 8",
-   "player": "Younes Ebnoutalib",
-   "team": "Eintracht Frankfurt",
+   "player": "Michael Gregoritsch",
+   "team": "FC Augsburg",
+   "value": 8.0
+  },
+  {
+   "detail": "Matches: 12, Goals: 8",
+   "player": "Christopher Nkunku",
+   "team": "RB Leipzig",
    "value": 8.0
   },
   {
@@ -100,30 +112,18 @@
    "value": 7.0
   },
   {
+   "detail": "Matches: 13, Goals: 7",
+   "player": "Said El Mala",
+   "team": "FC Cologne",
+   "value": 7.0
+  },
+  {
    "detail": "Matches: 12, Goals: 7",
    "player": "Michael Olise",
    "team": "Bayern Munich",
    "value": 7.0
-  },
-  {
-   "detail": "Matches: 12, Goals: 7",
-   "player": "Michael Gregoritsch",
-   "team": "FC Augsburg",
-   "value": 7.0
-  },
-  {
-   "detail": "Matches: 13, Goals: 6",
-   "player": "Jonathan Burkardt",
-   "team": "Eintracht Frankfurt",
-   "value": 6.0
-  },
-  {
-   "detail": "Matches: 12, Goals: 6",
-   "player": "Said El Mala",
-   "team": "FC Cologne",
-   "value": 6.0
   }
  ],
  "league": "Bundesliga",
- "updated": "2026-12-19T09:45:53.111989+00:00"
+ "updated": "2026-12-20T09:50:39.837636+00:00"
 }

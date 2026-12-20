@@ -32,14 +32,14 @@
   },
   {
    "detail": "Matches: 15, Assists: 5",
-   "player": "Tijjani Noslin",
-   "team": "Lazio",
+   "player": "Nico Paz",
+   "team": "Como",
    "value": 5.0
   },
   {
-   "detail": "Matches: 14, Assists: 5",
-   "player": "Nico Paz",
-   "team": "Como",
+   "detail": "Matches: 15, Assists: 5",
+   "player": "Tijjani Noslin",
+   "team": "Lazio",
    "value": 5.0
   },
   {
@@ -64,7 +64,7 @@
  "code": "ita.1",
  "goals": [
   {
-   "detail": "Matches: 14, Goals: 14",
+   "detail": "Matches: 15, Goals: 14",
    "player": "Donyell Malen",
    "team": "AS Roma",
    "value": 14.0
@@ -100,7 +100,7 @@
    "value": 9.0
   },
   {
-   "detail": "Matches: 15, Goals: 7",
+   "detail": "Matches: 16, Goals: 7",
    "player": "Tasos Douvikas",
    "team": "Como",
    "value": 7.0
@@ -112,18 +112,18 @@
    "value": 7.0
   },
   {
+   "detail": "Matches: 13, Goals: 7",
+   "player": "Christian Pulisic",
+   "team": "AC Milan",
+   "value": 7.0
+  },
+  {
    "detail": "Matches: 10, Goals: 7",
    "player": "Lautaro Martínez",
    "team": "Internazionale",
    "value": 7.0
-  },
-  {
-   "detail": "Matches: 16, Goals: 6",
-   "player": "Davide Frattesi",
-   "team": "Lazio",
-   "value": 6.0
   }
  ],
  "league": "Serie A",
- "updated": "2026-12-19T09:45:53.111989+00:00"
+ "updated": "2026-12-20T09:50:39.837636+00:00"
 }

@@ -7,14 +7,14 @@
     {
      "draws": 0.0,
      "ga": 18.0,
-     "gd": 50.0,
-     "gf": 68.0,
+     "gd": 53.0,
+     "gf": 71.0,
      "losses": 1.0,
-     "played": 17.0,
-     "points": 48.0,
+     "played": 18.0,
+     "points": 51.0,
      "rank": 1.0,
      "team": "Barcelona",
-     "wins": 16.0
+     "wins": 17.0
     },
     {
      "draws": 1.0,
@@ -55,24 +55,36 @@
     {
      "draws": 5.0,
      "ga": 23.0,
-     "gd": 5.0,
-     "gf": 28.0,
+     "gd": 9.0,
+     "gf": 32.0,
      "losses": 4.0,
-     "played": 16.0,
-     "points": 26.0,
+     "played": 17.0,
+     "points": 29.0,
      "rank": 5.0,
      "team": "Sevilla",
-     "wins": 7.0
+     "wins": 8.0
+    },
+    {
+     "draws": 3.0,
+     "ga": 21.0,
+     "gd": 8.0,
+     "gf": 29.0,
+     "losses": 6.0,
+     "played": 17.0,
+     "points": 27.0,
+     "rank": 6.0,
+     "team": "Villarreal",
+     "wins": 8.0
     },
     {
      "draws": 1.0,
-     "ga": 34.0,
-     "gd": -6.0,
+     "ga": 37.0,
+     "gd": -9.0,
      "gf": 28.0,
-     "losses": 8.0,
-     "played": 17.0,
+     "losses": 9.0,
+     "played": 18.0,
      "points": 25.0,
-     "rank": 6.0,
+     "rank": 7.0,
      "team": "Real Sociedad",
      "wins": 8.0
     },
@@ -84,21 +96,21 @@
      "losses": 4.0,
      "played": 16.0,
      "points": 24.0,
-     "rank": 7.0,
+     "rank": 8.0,
      "team": "Athletic Club",
      "wins": 6.0
     },
     {
-     "draws": 3.0,
-     "ga": 20.0,
-     "gd": 6.0,
-     "gf": 26.0,
+     "draws": 6.0,
+     "ga": 17.0,
+     "gd": 2.0,
+     "gf": 19.0,
      "losses": 6.0,
-     "played": 16.0,
-     "points": 24.0,
-     "rank": 8.0,
-     "team": "Villarreal",
-     "wins": 7.0
+     "played": 17.0,
+     "points": 21.0,
+     "rank": 9.0,
+     "team": "Espanyol",
+     "wins": 5.0
     },
     {
      "draws": 6.0,
@@ -108,19 +120,19 @@
      "losses": 5.0,
      "played": 16.0,
      "points": 21.0,
-     "rank": 9.0,
+     "rank": 10.0,
      "team": "Alavés",
      "wins": 5.0
     },
     {
      "draws": 3.0,
-     "ga": 36.0,
-     "gd": -11.0,
+     "ga": 40.0,
+     "gd": -15.0,
      "gf": 25.0,
-     "losses": 7.0,
-     "played": 16.0,
+     "losses": 8.0,
+     "played": 17.0,
      "points": 21.0,
-     "rank": 10.0,
+     "rank": 11.0,
      "team": "Racing Santander",
      "wins": 6.0
     },
@@ -132,33 +144,21 @@
      "losses": 5.0,
      "played": 16.0,
      "points": 19.0,
-     "rank": 11.0,
+     "rank": 12.0,
      "team": "Deportivo",
      "wins": 4.0
     },
     {
      "draws": 4.0,
-     "ga": 29.0,
-     "gd": -13.0,
-     "gf": 16.0,
-     "losses": 7.0,
-     "played": 16.0,
+     "ga": 32.0,
+     "gd": -15.0,
+     "gf": 17.0,
+     "losses": 8.0,
+     "played": 17.0,
      "points": 19.0,
-     "rank": 12.0,
+     "rank": 13.0,
      "team": "Osasuna",
      "wins": 5.0
-    },
-    {
-     "draws": 6.0,
-     "ga": 17.0,
-     "gd": 0.0,
-     "gf": 17.0,
-     "losses": 6.0,
-     "played": 16.0,
-     "points": 18.0,
-     "rank": 13.0,
-     "team": "Espanyol",
-     "wins": 4.0
     },
     {
      "draws": 3.0,
@@ -174,11 +174,11 @@
     },
     {
      "draws": 5.0,
-     "ga": 23.0,
-     "gd": -8.0,
+     "ga": 25.0,
+     "gd": -10.0,
      "gf": 15.0,
-     "losses": 7.0,
-     "played": 16.0,
+     "losses": 8.0,
+     "played": 17.0,
      "points": 17.0,
      "rank": 15.0,
      "team": "Valencia",
@@ -248,5 +248,5 @@
   }
  ],
  "league": "LaLiga",
- "updated": "2026-12-19T09:45:53.111989+00:00"
+ "updated": "2026-12-20T09:50:39.837636+00:00"
 }
