@@ -1,27 +1,27 @@
 {
  "assists": [
   {
+   "detail": "Matches: 14, Assists: 8",
+   "player": "Nicola Zalewski",
+   "team": "Atalanta",
+   "value": 8.0
+  },
+  {
    "detail": "Matches: 14, Assists: 7",
    "player": "Mattia Zaccagni",
    "team": "Lazio",
    "value": 7.0
   },
   {
-   "detail": "Matches: 13, Assists: 7",
-   "player": "Nicola Zalewski",
-   "team": "Atalanta",
-   "value": 7.0
+   "detail": "Matches: 13, Assists: 6",
+   "player": "Juan Miranda",
+   "team": "Bologna",
+   "value": 6.0
   },
   {
    "detail": "Matches: 12, Assists: 6",
    "player": "Adrien Rabiot",
    "team": "AC Milan",
-   "value": 6.0
-  },
-  {
-   "detail": "Matches: 12, Assists: 6",
-   "player": "Juan Miranda",
-   "team": "Bologna",
    "value": 6.0
   },
   {
@@ -43,15 +43,15 @@
    "value": 5.0
   },
   {
-   "detail": "Matches: 14, Assists: 5",
-   "player": "Farès Ghedjemis",
-   "team": "Frosinone",
+   "detail": "Matches: 15, Assists: 5",
+   "player": "Gvidas Gineitis",
+   "team": "Torino",
    "value": 5.0
   },
   {
    "detail": "Matches: 14, Assists: 5",
-   "player": "Gvidas Gineitis",
-   "team": "Torino",
+   "player": "Farès Ghedjemis",
+   "team": "Frosinone",
    "value": 5.0
   },
   {
@@ -70,16 +70,16 @@
    "value": 14.0
   },
   {
-   "detail": "Matches: 14, Goals: 12",
+   "detail": "Matches: 15, Goals: 13",
    "player": "Gustavo Varela",
    "team": "Monza",
-   "value": 12.0
+   "value": 13.0
   },
   {
-   "detail": "Matches: 15, Goals: 10",
+   "detail": "Matches: 16, Goals: 11",
    "player": "Nikola Krstovic",
    "team": "Atalanta",
-   "value": 10.0
+   "value": 11.0
   },
   {
    "detail": "Matches: 14, Goals: 10",
@@ -106,6 +106,12 @@
    "value": 7.0
   },
   {
+   "detail": "Matches: 16, Goals: 7",
+   "player": "Mateo Pellegrino",
+   "team": "Fiorentina",
+   "value": 7.0
+  },
+  {
    "detail": "Matches: 15, Goals: 7",
    "player": "Tijjani Noslin",
    "team": "Lazio",
@@ -116,14 +122,8 @@
    "player": "Christian Pulisic",
    "team": "AC Milan",
    "value": 7.0
-  },
-  {
-   "detail": "Matches: 10, Goals: 7",
-   "player": "Lautaro Martínez",
-   "team": "Internazionale",
-   "value": 7.0
   }
  ],
  "league": "Serie A",
- "updated": "2026-12-20T09:50:39.837636+00:00"
+ "updated": "2026-12-21T11:24:31.576521+00:00"
 }

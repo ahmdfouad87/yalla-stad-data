@@ -18,13 +18,25 @@
     },
     {
      "draws": 3.0,
+     "ga": 15.0,
+     "gd": 15.0,
+     "gf": 30.0,
+     "losses": 2.0,
+     "played": 14.0,
+     "points": 30.0,
+     "rank": 2.0,
+     "team": "SC Freiburg",
+     "wins": 9.0
+    },
+    {
+     "draws": 3.0,
      "ga": 13.0,
      "gd": 10.0,
      "gf": 23.0,
      "losses": 2.0,
      "played": 14.0,
      "points": 30.0,
-     "rank": 2.0,
+     "rank": 3.0,
      "team": "Borussia Dortmund",
      "wins": 9.0
     },
@@ -36,20 +48,8 @@
      "losses": 1.0,
      "played": 14.0,
      "points": 29.0,
-     "rank": 3.0,
-     "team": "Bayern Munich",
-     "wins": 8.0
-    },
-    {
-     "draws": 3.0,
-     "ga": 14.0,
-     "gd": 14.0,
-     "gf": 28.0,
-     "losses": 2.0,
-     "played": 13.0,
-     "points": 27.0,
      "rank": 4.0,
-     "team": "SC Freiburg",
+     "team": "Bayern Munich",
      "wins": 8.0
     },
     {
@@ -101,6 +101,18 @@
      "wins": 5.0
     },
     {
+     "draws": 1.0,
+     "ga": 25.0,
+     "gd": 0.0,
+     "gf": 25.0,
+     "losses": 7.0,
+     "played": 14.0,
+     "points": 19.0,
+     "rank": 9.0,
+     "team": "TSG Hoffenheim",
+     "wins": 6.0
+    },
+    {
      "draws": 4.0,
      "ga": 25.0,
      "gd": 0.0,
@@ -108,7 +120,7 @@
      "losses": 5.0,
      "played": 14.0,
      "points": 19.0,
-     "rank": 9.0,
+     "rank": 10.0,
      "team": "Werder Bremen",
      "wins": 5.0
     },
@@ -120,21 +132,9 @@
      "losses": 5.0,
      "played": 14.0,
      "points": 17.0,
-     "rank": 10.0,
+     "rank": 11.0,
      "team": "FC Cologne",
      "wins": 4.0
-    },
-    {
-     "draws": 2.0,
-     "ga": 23.0,
-     "gd": -2.0,
-     "gf": 21.0,
-     "losses": 6.0,
-     "played": 13.0,
-     "points": 17.0,
-     "rank": 11.0,
-     "team": "VfB Stuttgart",
-     "wins": 5.0
     },
     {
      "draws": 2.0,
@@ -150,26 +150,26 @@
     },
     {
      "draws": 2.0,
+     "ga": 25.0,
+     "gd": -3.0,
+     "gf": 22.0,
+     "losses": 7.0,
+     "played": 14.0,
+     "points": 17.0,
+     "rank": 13.0,
+     "team": "VfB Stuttgart",
+     "wins": 5.0
+    },
+    {
+     "draws": 2.0,
      "ga": 29.0,
      "gd": -15.0,
      "gf": 14.0,
      "losses": 7.0,
      "played": 14.0,
      "points": 17.0,
-     "rank": 13.0,
-     "team": "Hamburg SV",
-     "wins": 5.0
-    },
-    {
-     "draws": 1.0,
-     "ga": 24.0,
-     "gd": -4.0,
-     "gf": 20.0,
-     "losses": 7.0,
-     "played": 13.0,
-     "points": 16.0,
      "rank": 14.0,
-     "team": "TSG Hoffenheim",
+     "team": "Hamburg SV",
      "wins": 5.0
     },
     {
@@ -186,23 +186,23 @@
     },
     {
      "draws": 4.0,
-     "ga": 21.0,
-     "gd": -12.0,
-     "gf": 9.0,
+     "ga": 22.0,
+     "gd": -11.0,
+     "gf": 11.0,
      "losses": 7.0,
-     "played": 13.0,
-     "points": 10.0,
+     "played": 14.0,
+     "points": 13.0,
      "rank": 16.0,
      "team": "Schalke 04",
-     "wins": 2.0
+     "wins": 3.0
     },
     {
      "draws": 4.0,
-     "ga": 32.0,
-     "gd": -21.0,
-     "gf": 11.0,
-     "losses": 8.0,
-     "played": 13.0,
+     "ga": 37.0,
+     "gd": -25.0,
+     "gf": 12.0,
+     "losses": 9.0,
+     "played": 14.0,
      "points": 7.0,
      "rank": 17.0,
      "team": "1. FC Union Berlin",
@@ -210,11 +210,11 @@
     },
     {
      "draws": 3.0,
-     "ga": 34.0,
-     "gd": -16.0,
-     "gf": 18.0,
-     "losses": 9.0,
-     "played": 13.0,
+     "ga": 36.0,
+     "gd": -17.0,
+     "gf": 19.0,
+     "losses": 10.0,
+     "played": 14.0,
      "points": 6.0,
      "rank": 18.0,
      "team": "Borussia Mönchengladbach",
@@ -224,5 +224,5 @@
   }
  ],
  "league": "Bundesliga",
- "updated": "2026-12-20T09:50:39.837636+00:00"
+ "updated": "2026-12-21T11:24:31.576521+00:00"
 }

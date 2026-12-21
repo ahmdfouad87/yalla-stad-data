@@ -7,15 +7,15 @@
    "value": 11.0
   },
   {
-   "detail": "Matches: 17, Assists: 7",
-   "player": "Javi Hernandez",
-   "team": "Espanyol",
-   "value": 7.0
+   "detail": "Matches: 18, Assists: 8",
+   "player": "Arda Güler",
+   "team": "Real Madrid",
+   "value": 8.0
   },
   {
    "detail": "Matches: 17, Assists: 7",
-   "player": "Arda Güler",
-   "team": "Real Madrid",
+   "player": "Javi Hernandez",
+   "team": "Espanyol",
    "value": 7.0
   },
   {
@@ -25,9 +25,15 @@
    "value": 7.0
   },
   {
-   "detail": "Matches: 16, Assists: 6",
+   "detail": "Matches: 17, Assists: 6",
    "player": "Jude Bellingham",
    "team": "Real Madrid",
+   "value": 6.0
+  },
+  {
+   "detail": "Matches: 16, Assists: 6",
+   "player": "Ángel Pérez",
+   "team": "Alavés",
    "value": 6.0
   },
   {
@@ -53,12 +59,6 @@
    "player": "Iñigo Vicente",
    "team": "Racing Santander",
    "value": 5.0
-  },
-  {
-   "detail": "Matches: 17, Assists: 5",
-   "player": "Javi Guerra",
-   "team": "Valencia",
-   "value": 5.0
   }
  ],
  "code": "esp.1",
@@ -70,10 +70,10 @@
    "value": 24.0
   },
   {
-   "detail": "Matches: 17, Goals: 15",
+   "detail": "Matches: 18, Goals: 17",
    "player": "Kylian Mbappé",
    "team": "Real Madrid",
-   "value": 15.0
+   "value": 17.0
   },
   {
    "detail": "Matches: 17, Goals: 13",
@@ -106,24 +106,24 @@
    "value": 9.0
   },
   {
-   "detail": "Matches: 17, Goals: 8",
-   "player": "Georges Mikautadze",
-   "team": "Villarreal",
-   "value": 8.0
+   "detail": "Matches: 13, Goals: 9",
+   "player": "Adrián Niño",
+   "team": "Málaga",
+   "value": 9.0
   },
   {
-   "detail": "Matches: 16, Goals: 8",
+   "detail": "Matches: 17, Goals: 8",
    "player": "Alejandro Grimaldo",
    "team": "Atlético Madrid",
    "value": 8.0
   },
   {
-   "detail": "Matches: 16, Goals: 7",
-   "player": "Álex Baena",
-   "team": "Atlético Madrid",
-   "value": 7.0
+   "detail": "Matches: 17, Goals: 8",
+   "player": "Georges Mikautadze",
+   "team": "Villarreal",
+   "value": 8.0
   }
  ],
  "league": "LaLiga",
- "updated": "2026-12-20T09:50:39.837636+00:00"
+ "updated": "2026-12-21T11:24:31.576521+00:00"
 }
