@@ -77,6 +77,18 @@
      "wins": 6.0
     },
     {
+     "draws": 7.0,
+     "ga": 23.0,
+     "gd": 6.0,
+     "gf": 29.0,
+     "losses": 3.0,
+     "played": 16.0,
+     "points": 25.0,
+     "rank": 7.0,
+     "team": "Aston Villa",
+     "wins": 6.0
+    },
+    {
      "draws": 4.0,
      "ga": 21.0,
      "gd": 4.0,
@@ -84,7 +96,7 @@
      "losses": 5.0,
      "played": 16.0,
      "points": 25.0,
-     "rank": 7.0,
+     "rank": 8.0,
      "team": "Newcastle United",
      "wins": 7.0
     },
@@ -96,19 +108,19 @@
      "losses": 4.0,
      "played": 16.0,
      "points": 24.0,
-     "rank": 8.0,
+     "rank": 9.0,
      "team": "Hull City",
      "wins": 6.0
     },
     {
      "draws": 2.0,
-     "ga": 27.0,
-     "gd": 3.0,
+     "ga": 29.0,
+     "gd": 1.0,
      "gf": 30.0,
-     "losses": 6.0,
-     "played": 15.0,
+     "losses": 7.0,
+     "played": 16.0,
      "points": 23.0,
-     "rank": 9.0,
+     "rank": 10.0,
      "team": "Chelsea",
      "wins": 7.0
     },
@@ -120,21 +132,9 @@
      "losses": 5.0,
      "played": 16.0,
      "points": 23.0,
-     "rank": 10.0,
+     "rank": 11.0,
      "team": "AFC Bournemouth",
      "wins": 6.0
-    },
-    {
-     "draws": 7.0,
-     "ga": 23.0,
-     "gd": 4.0,
-     "gf": 27.0,
-     "losses": 3.0,
-     "played": 15.0,
-     "points": 22.0,
-     "rank": 11.0,
-     "team": "Aston Villa",
-     "wins": 5.0
     },
     {
      "draws": 5.0,
@@ -248,5 +248,5 @@
   }
  ],
  "league": "Premier League",
- "updated": "2026-12-21T11:24:31.576521+00:00"
+ "updated": "2026-12-22T10:55:54.858722+00:00"
 }

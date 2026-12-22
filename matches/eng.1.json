@@ -76,11 +76,11 @@
   },
   {
    "away": "Aston Villa",
-   "away_score": "0",
+   "away_score": "2",
    "date": "2026-12-21T20:00Z",
    "home": "Chelsea",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "Leeds United",
@@ -241,7 +241,15 @@
    "home": "Ipswich Town",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Everton",
+   "away_score": "0",
+   "date": "2027-01-01T20:00Z",
+   "home": "Leeds United",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-21T11:24:31.576521+00:00"
+ "updated": "2026-12-22T10:55:54.858722+00:00"
 }
