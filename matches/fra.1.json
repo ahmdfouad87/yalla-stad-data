@@ -1,6 +1,47 @@
 {
  "code": "fra.1",
  "league": "Ligue 1",
- "matches": [],
- "updated": "2026-12-22T10:55:54.858722+00:00"
+ "matches": [
+  {
+   "away": "Marseille",
+   "away_score": "0",
+   "date": "2027-01-02T16:00Z",
+   "home": "Brest",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Nice",
+   "away_score": "0",
+   "date": "2027-01-02T20:00Z",
+   "home": "AS Monaco",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "AJ Auxerre",
+   "away_score": "0",
+   "date": "2027-01-02T20:00Z",
+   "home": "Lorient",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Angers",
+   "away_score": "0",
+   "date": "2027-01-02T20:00Z",
+   "home": "Toulouse",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Stade Rennais",
+   "away_score": "0",
+   "date": "2027-01-02T20:00Z",
+   "home": "Troyes",
+   "home_score": "0",
+   "status": "Scheduled"
+  }
+ ],
+ "updated": "2026-12-23T11:04:52.072958+00:00"
 }

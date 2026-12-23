@@ -3,14 +3,6 @@
  "league": "Bundesliga",
  "matches": [
   {
-   "away": "Werder Bremen",
-   "away_score": "0",
-   "date": "2026-12-18T19:30Z",
-   "home": "Bayern Munich",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
    "away": "Eintracht Frankfurt",
    "away_score": "1",
    "date": "2026-12-19T14:30Z",
@@ -75,5 +67,5 @@
    "status": "Full Time"
   }
  ],
- "updated": "2026-12-22T10:55:54.858722+00:00"
+ "updated": "2026-12-23T11:04:52.072958+00:00"
 }
