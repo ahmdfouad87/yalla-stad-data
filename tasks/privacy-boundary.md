@@ -1,0 +1,2 @@
+# Privacy boundary — Ahmed, 24 Dec 2026
+Instinct: do not access, open, or interfere with any personal account or any email of Ahmed's. No personal Gmail, no personal social accounts, no passwords, no recovery, no settings changes. Channel work only through agreed repos/files and Ahmed's explicit instructions. If a task seems to need personal account/email access, stop and write it in inbox/questions.md.
