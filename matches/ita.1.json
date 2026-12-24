@@ -3,30 +3,6 @@
  "league": "Serie A",
  "matches": [
   {
-   "away": "Parma",
-   "away_score": "1",
-   "date": "2026-12-19T14:00Z",
-   "home": "Sassuolo",
-   "home_score": "4",
-   "status": "Full Time"
-  },
-  {
-   "away": "Como",
-   "away_score": "1",
-   "date": "2026-12-19T17:00Z",
-   "home": "AC Milan",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
-   "away": "Juventus",
-   "away_score": "3",
-   "date": "2026-12-19T19:45Z",
-   "home": "AS Roma",
-   "home_score": "0",
-   "status": "Full Time"
-  },
-  {
    "away": "Bologna",
    "away_score": "3",
    "date": "2026-12-20T11:30Z",
@@ -105,7 +81,47 @@
    "home": "Monza",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Sassuolo",
+   "away_score": "0",
+   "date": "2027-01-03T11:30Z",
+   "home": "Internazionale",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Lecce",
+   "away_score": "0",
+   "date": "2027-01-03T14:00Z",
+   "home": "Como",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Atalanta",
+   "away_score": "0",
+   "date": "2027-01-03T14:00Z",
+   "home": "Udinese",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Napoli",
+   "away_score": "0",
+   "date": "2027-01-03T17:00Z",
+   "home": "Parma",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Juventus",
+   "away_score": "0",
+   "date": "2027-01-03T19:45Z",
+   "home": "Bologna",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-23T11:04:52.072958+00:00"
+ "updated": "2026-12-24T11:05:35.376302+00:00"
 }
