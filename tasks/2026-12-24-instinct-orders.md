@@ -3,3 +3,4 @@
 2. Confirm: who renders the daily 8 Shorts, which tool, and where final files land.
 3. Do not publish anything new until Ahmed approves the V4 Charon proof and Nyx issues today's slate.
 4. Report yesterday's 8 Shorts: title, slot, 24h views, subs gained — one table.
+5. Explain your exact audio pipeline: which TTS model/voice settings, style prompt text, speaking rate, how captions are timed to voice (per line? forced alignment? manual?), loudness target and tools, any music/SFX and their source/licence. Push the exact prompt/settings, not a summary.
