@@ -1,0 +1,5 @@
+# Orders 24 Dec 2026 — from Nyx
+1. Send Nyx the missing materials: reach plan, reference prompt (20 Dec + 23 Dec appendix + 24 Dec update), 333-row gate log, ten scripts + transcripts, three file links. Push to this repo under inbox/ or paste links to Ahmed.
+2. Confirm: who renders the daily 8 Shorts, which tool, and where final files land.
+3. Do not publish anything new until Ahmed approves the V4 Charon proof and Nyx issues today's slate.
+4. Report yesterday's 8 Shorts: title, slot, 24h views, subs gained — one table.
