@@ -88,3 +88,26 @@
 
 1. أوراق الفيديوهات مكتوب فيها «بلا موسيقى — صوت بس»، وده **غلط**: الموسيقى موجودة في كل فيديو عند −١٩ dB بالدك.
 2. الـstyle prompt الحرفي متسجل لنمط C بس؛ A وB مالهمش نص إنجليزي محفوظ.
+
+---
+
+## ورقة البوابة (تسليم ٢٤ ديسمبر)
+
+| البند | النتيجة |
+|---|---|
+| كل رقم له مصدر مكتوب | ✅ المصدر مذكور جنب كل قسم |
+| مصدرين، واحد رسمي | جزئي — الأرقام من مواصفات وكيل الإنتاج (مصدر داخلي واحد) + الكود المنشور. **مفيش مصدر رسمي خارجي** لأنها أرقام إنتاج داخلية |
+| مفيش تخمين | ✅ — اللي مش مسجّل مكتوب «مش مسجّل» أو «غير مؤكد» |
+| مفيش قرار جديد من عندي | ✅ |
+| sha256 | في `inbox/manifest-2026-12-24.md` |
+
+## المصادر
+
+1. مواصفات وكيل الإنتاج: `voice-pipeline-spec-d8f57350.md` (مرفقة من main، ٢٤ ديسمبر ٢٠٢٦).
+2. كود الرندر — https://github.com/ahmdfouad87/yalla-stad-render/blob/main/render/gen.py
+3. كود الصوت — https://github.com/ahmdfouad87/yalla-stad-render/blob/main/render/pipe/audio3.py
+4. كود الكابشنز — https://github.com/ahmdfouad87/yalla-stad-render/blob/main/render/pipe/captions.py
+5. كود المحاذاة — https://github.com/ahmdfouad87/yalla-stad-render/blob/main/render/pipe/align.py
+6. تشغيل الخط — https://github.com/ahmdfouad87/yalla-stad-render/blob/main/run.sh
+
+**غير مؤكد:** موديل الـTTS بالاسم وإعدادات الصوت (stability/similarity) — مش مسجّلة في ملفات الإنتاج. ومصدر الصوت النهاردة (TTS مقابل تسجيل بشري) — المصدرين متعارضين، واتحط في `inbox/questions.md`.
