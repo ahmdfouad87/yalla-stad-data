@@ -139,11 +139,11 @@
 
 ## الدفعة الثانية — أرقام رسمية بمصدر واحد (محتاجة مصدر تاني قبل السكريبت)
 
-المواضيع دي رقمها من مصدر رسمي، بس **المصدر التاني لسه مش متحقق**. تتحول لسكريبت أول ما يتجاب المصدر التاني.
+المواضيع دي رقمها من مصدر رسمي، وبعضها بقى له مصدر تاني. اللي مكتوب جنبه «مصدر تاني: مطلوب» مايتحولش لسكريبت قبل ما يتجاب.
 
 ### ٢١) البرازيل ٥ كؤوس عالم
 - **الهوك:** «أكتر منتخب كسب كأس العالم… كام مرة؟» (الإجابة: البرازيل ٥).
-- **المصادر:** فيفا «1st) Brazil – 5 titles 2nd) Germany – 4 titles 2nd) Italy – 4 titles»: https://www.fifa.com/en/tournaments/mens/worldcup/articles/teams-most-wins-titles-trophies · **مصدر تاني: مطلوب**
+- **المصادر:** فيفا «1st) Brazil – 5 titles 2nd) Germany – 4 titles 2nd) Italy – 4 titles»: https://www.fifa.com/en/tournaments/mens/worldcup/articles/teams-most-wins-titles-trophies · ويكيبيديا «Most championships: Brazil (5 titles)»: https://en.wikipedia.org/wiki/FIFA_World_Cup
 - **السلسلة:** كورة بكنافة · **المدة:** ٣٠ث · **القطع:** خريطة والعلم البرازيلي بيتكرر ٥ مرات.
 
 ### ٢٢) ألمانيا وإيطاليا ورا بعض
