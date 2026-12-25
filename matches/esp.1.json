@@ -3,46 +3,6 @@
  "league": "LaLiga",
  "matches": [
   {
-   "away": "Málaga",
-   "away_score": "2",
-   "date": "2026-12-20T13:00Z",
-   "home": "Rayo Vallecano",
-   "home_score": "3",
-   "status": "Full Time"
-  },
-  {
-   "away": "Atlético Madrid",
-   "away_score": "2",
-   "date": "2026-12-20T15:15Z",
-   "home": "Celta Vigo",
-   "home_score": "0",
-   "status": "Full Time"
-  },
-  {
-   "away": "Elche",
-   "away_score": "0",
-   "date": "2026-12-20T17:30Z",
-   "home": "Alavés",
-   "home_score": "2",
-   "status": "Full Time"
-  },
-  {
-   "away": "Levante",
-   "away_score": "0",
-   "date": "2026-12-20T17:30Z",
-   "home": "Getafe",
-   "home_score": "1",
-   "status": "Full Time"
-  },
-  {
-   "away": "Real Madrid",
-   "away_score": "3",
-   "date": "2026-12-20T20:00Z",
-   "home": "Deportivo",
-   "home_score": "0",
-   "status": "Full Time"
-  },
-  {
    "away": "Real Betis",
    "away_score": "1",
    "date": "2026-12-21T20:00Z",
@@ -121,7 +81,15 @@
    "home": "Celta Vigo",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Alavés",
+   "away_score": "0",
+   "date": "2027-01-04T20:00Z",
+   "home": "Real Betis",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-24T11:05:35.376302+00:00"
+ "updated": "2026-12-25T11:15:45.180971+00:00"
 }
