@@ -3,14 +3,6 @@
  "league": "Premier League",
  "matches": [
   {
-   "away": "Aston Villa",
-   "away_score": "2",
-   "date": "2026-12-21T20:00Z",
-   "home": "Chelsea",
-   "home_score": "0",
-   "status": "Full Time"
-  },
-  {
    "away": "Leeds United",
    "away_score": "0",
    "date": "2026-12-26T12:30Z",
@@ -249,7 +241,47 @@
    "home": "Manchester City",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Brentford",
+   "away_score": "0",
+   "date": "2027-01-05T19:30Z",
+   "home": "Arsenal",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "AFC Bournemouth",
+   "away_score": "0",
+   "date": "2027-01-05T19:30Z",
+   "home": "Brighton & Hove Albion",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Aston Villa",
+   "away_score": "0",
+   "date": "2027-01-05T19:30Z",
+   "home": "Everton",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Hull City",
+   "away_score": "0",
+   "date": "2027-01-05T19:30Z",
+   "home": "Nottingham Forest",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Liverpool",
+   "away_score": "0",
+   "date": "2027-01-05T20:15Z",
+   "home": "Sunderland",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-25T11:15:45.180971+00:00"
+ "updated": "2026-12-26T10:45:15.643181+00:00"
 }
