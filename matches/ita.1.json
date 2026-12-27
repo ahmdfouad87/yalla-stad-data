@@ -105,7 +105,47 @@
    "home": "AC Milan",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Torino",
+   "away_score": "0",
+   "date": "2027-01-06T11:30Z",
+   "home": "Juventus",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Bologna",
+   "away_score": "0",
+   "date": "2027-01-06T14:00Z",
+   "home": "Frosinone",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Parma",
+   "away_score": "0",
+   "date": "2027-01-06T14:00Z",
+   "home": "Lecce",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Como",
+   "away_score": "0",
+   "date": "2027-01-06T17:00Z",
+   "home": "Atalanta",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Internazionale",
+   "away_score": "0",
+   "date": "2027-01-06T19:45Z",
+   "home": "Lazio",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-26T10:45:15.643181+00:00"
+ "updated": "2026-12-27T10:51:36.835010+00:00"
 }

@@ -7,24 +7,24 @@
    "away_score": "0",
    "date": "2026-12-26T12:30Z",
    "home": "Aston Villa",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Sunderland",
-   "away_score": "0",
+   "away_score": "2",
    "date": "2026-12-26T15:00Z",
    "home": "Everton",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "Brighton & Hove Albion",
-   "away_score": "0",
+   "away_score": "4",
    "date": "2026-12-26T15:00Z",
    "home": "Fulham",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "Brentford",
@@ -32,31 +32,31 @@
    "date": "2026-12-26T15:00Z",
    "home": "Ipswich Town",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "AFC Bournemouth",
    "away_score": "0",
    "date": "2026-12-26T15:00Z",
    "home": "Tottenham Hotspur",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Full Time"
   },
   {
    "away": "Liverpool",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2026-12-26T17:30Z",
    "home": "Hull City",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Full Time"
   },
   {
    "away": "Manchester City",
-   "away_score": "0",
+   "away_score": "2",
    "date": "2026-12-26T20:00Z",
    "home": "Newcastle United",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "1",
+   "status": "Full Time"
   },
   {
    "away": "Chelsea",
@@ -281,7 +281,39 @@
    "home": "Sunderland",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Chelsea",
+   "away_score": "0",
+   "date": "2027-01-06T19:30Z",
+   "home": "Crystal Palace",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Tottenham Hotspur",
+   "away_score": "0",
+   "date": "2027-01-06T19:30Z",
+   "home": "Fulham",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Coventry City",
+   "away_score": "0",
+   "date": "2027-01-06T19:30Z",
+   "home": "Ipswich Town",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Manchester City",
+   "away_score": "0",
+   "date": "2027-01-06T20:15Z",
+   "home": "Leeds United",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-26T10:45:15.643181+00:00"
+ "updated": "2026-12-27T10:51:36.835010+00:00"
 }
