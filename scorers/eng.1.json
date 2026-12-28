@@ -25,7 +25,7 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 15, Assists: 6",
+   "detail": "Matches: 16, Assists: 6",
    "player": "Declan Rice",
    "team": "Arsenal",
    "value": 6.0
@@ -43,21 +43,21 @@
    "value": 5.0
   },
   {
-   "detail": "Matches: 16, Assists: 5",
+   "detail": "Matches: 17, Assists: 5",
    "player": "Pedro Neto",
    "team": "Chelsea",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 16, Assists: 5",
+   "player": "Bruno Fernandes",
+   "team": "Manchester United",
    "value": 5.0
   },
   {
    "detail": "Matches: 13, Assists: 5",
    "player": "Bradley Barcola",
    "team": "Liverpool",
-   "value": 5.0
-  },
-  {
-   "detail": "Matches: 10, Assists: 5",
-   "player": "Ben White",
-   "team": "Arsenal",
    "value": 5.0
   }
  ],
@@ -94,9 +94,27 @@
    "value": 8.0
   },
   {
+   "detail": "Matches: 8, Goals: 8",
+   "player": "João Pedro",
+   "team": "Chelsea",
+   "value": 8.0
+  },
+  {
    "detail": "Matches: 17, Goals: 7",
    "player": "Thierno Barry",
    "team": "Everton",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 17, Goals: 7",
+   "player": "Kai Havertz",
+   "team": "Arsenal",
+   "value": 7.0
+  },
+  {
+   "detail": "Matches: 16, Goals: 7",
+   "player": "Bruno Fernandes",
+   "team": "Manchester United",
    "value": 7.0
   },
   {
@@ -104,26 +122,8 @@
    "player": "Alexander Isak",
    "team": "Liverpool",
    "value": 7.0
-  },
-  {
-   "detail": "Matches: 15, Goals: 7",
-   "player": "Bruno Fernandes",
-   "team": "Manchester United",
-   "value": 7.0
-  },
-  {
-   "detail": "Matches: 14, Goals: 7",
-   "player": "Oliver McBurnie",
-   "team": "Hull City",
-   "value": 7.0
-  },
-  {
-   "detail": "Matches: 17, Goals: 6",
-   "player": "Pascal Gross",
-   "team": "Brighton & Hove Albion",
-   "value": 6.0
   }
  ],
  "league": "Premier League",
- "updated": "2026-12-27T10:51:36.835010+00:00"
+ "updated": "2026-12-28T12:42:35.703720+00:00"
 }
