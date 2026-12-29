@@ -97,7 +97,31 @@
    "home": "Al Fateh",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Al Hilal",
+   "away_score": "0",
+   "date": "2027-01-08T13:35Z",
+   "home": "Al Faisaly",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Taawoun",
+   "away_score": "0",
+   "date": "2027-01-08T14:45Z",
+   "home": "Al Khaleej",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Al Diriyah",
+   "away_score": "0",
+   "date": "2027-01-08T17:00Z",
+   "home": "Al Ahli",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-28T12:42:35.703720+00:00"
+ "updated": "2026-12-29T11:53:11.762208+00:00"
 }
