@@ -17,28 +17,40 @@
      "wins": 11.0
     },
     {
-     "draws": 4.0,
+     "draws": 5.0,
      "ga": 22.0,
      "gd": 12.0,
      "gf": 34.0,
      "losses": 3.0,
-     "played": 17.0,
-     "points": 34.0,
+     "played": 18.0,
+     "points": 35.0,
      "rank": 2.0,
      "team": "Manchester City",
      "wins": 10.0
     },
     {
-     "draws": 3.0,
-     "ga": 11.0,
+     "draws": 4.0,
+     "ga": 12.0,
      "gd": 25.0,
-     "gf": 36.0,
+     "gf": 37.0,
      "losses": 4.0,
-     "played": 17.0,
-     "points": 33.0,
+     "played": 18.0,
+     "points": 34.0,
      "rank": 3.0,
      "team": "Brighton & Hove Albion",
      "wins": 10.0
+    },
+    {
+     "draws": 6.0,
+     "ga": 14.0,
+     "gd": 13.0,
+     "gf": 27.0,
+     "losses": 4.0,
+     "played": 18.0,
+     "points": 30.0,
+     "rank": 4.0,
+     "team": "Leeds United",
+     "wins": 8.0
     },
     {
      "draws": 6.0,
@@ -48,7 +60,7 @@
      "losses": 3.0,
      "played": 17.0,
      "points": 30.0,
-     "rank": 4.0,
+     "rank": 5.0,
      "team": "Liverpool",
      "wins": 8.0
     },
@@ -60,20 +72,8 @@
      "losses": 3.0,
      "played": 17.0,
      "points": 28.0,
-     "rank": 5.0,
-     "team": "Aston Villa",
-     "wins": 7.0
-    },
-    {
-     "draws": 6.0,
-     "ga": 14.0,
-     "gd": 8.0,
-     "gf": 22.0,
-     "losses": 4.0,
-     "played": 17.0,
-     "points": 27.0,
      "rank": 6.0,
-     "team": "Leeds United",
+     "team": "Aston Villa",
      "wins": 7.0
     },
     {
@@ -101,18 +101,6 @@
      "wins": 8.0
     },
     {
-     "draws": 7.0,
-     "ga": 17.0,
-     "gd": 6.0,
-     "gf": 23.0,
-     "losses": 4.0,
-     "played": 17.0,
-     "points": 25.0,
-     "rank": 9.0,
-     "team": "Hull City",
-     "wins": 6.0
-    },
-    {
      "draws": 4.0,
      "ga": 23.0,
      "gd": 3.0,
@@ -120,18 +108,30 @@
      "losses": 6.0,
      "played": 17.0,
      "points": 25.0,
-     "rank": 10.0,
+     "rank": 9.0,
      "team": "Newcastle United",
      "wins": 7.0
     },
     {
-     "draws": 5.0,
-     "ga": 17.0,
+     "draws": 7.0,
+     "ga": 22.0,
      "gd": 1.0,
-     "gf": 18.0,
+     "gf": 23.0,
+     "losses": 5.0,
+     "played": 18.0,
+     "points": 25.0,
+     "rank": 10.0,
+     "team": "Hull City",
+     "wins": 6.0
+    },
+    {
+     "draws": 6.0,
+     "ga": 18.0,
+     "gd": 1.0,
+     "gf": 19.0,
      "losses": 6.0,
-     "played": 17.0,
-     "points": 23.0,
+     "played": 18.0,
+     "points": 24.0,
      "rank": 11.0,
      "team": "Tottenham Hotspur",
      "wins": 6.0
@@ -149,6 +149,18 @@
      "wins": 6.0
     },
     {
+     "draws": 7.0,
+     "ga": 25.0,
+     "gd": -7.0,
+     "gf": 18.0,
+     "losses": 7.0,
+     "played": 18.0,
+     "points": 19.0,
+     "rank": 13.0,
+     "team": "Everton",
+     "wins": 4.0
+    },
+    {
      "draws": 6.0,
      "ga": 23.0,
      "gd": -6.0,
@@ -156,20 +168,8 @@
      "losses": 7.0,
      "played": 17.0,
      "points": 18.0,
-     "rank": 13.0,
-     "team": "Nottingham Forest",
-     "wins": 4.0
-    },
-    {
-     "draws": 6.0,
-     "ga": 25.0,
-     "gd": -7.0,
-     "gf": 18.0,
-     "losses": 7.0,
-     "played": 17.0,
-     "points": 18.0,
      "rank": 14.0,
-     "team": "Everton",
+     "team": "Nottingham Forest",
      "wins": 4.0
     },
     {
@@ -248,5 +248,5 @@
   }
  ],
  "league": "Premier League",
- "updated": "2026-12-29T11:53:11.762208+00:00"
+ "updated": "2026-12-30T11:27:50.073193+00:00"
 }

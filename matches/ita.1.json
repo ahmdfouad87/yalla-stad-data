@@ -161,7 +161,31 @@
    "home": "Napoli",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Frosinone",
+   "away_score": "0",
+   "date": "2027-01-09T14:00Z",
+   "home": "Monza",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "AC Milan",
+   "away_score": "0",
+   "date": "2027-01-09T17:00Z",
+   "home": "AS Roma",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Genoa",
+   "away_score": "0",
+   "date": "2027-01-09T19:45Z",
+   "home": "Bologna",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-29T11:53:11.762208+00:00"
+ "updated": "2026-12-30T11:27:50.073193+00:00"
 }

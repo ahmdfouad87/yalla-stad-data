@@ -7,7 +7,7 @@
    "value": 8.0
   },
   {
-   "detail": "Matches: 17, Assists: 6",
+   "detail": "Matches: 18, Assists: 6",
    "player": "Maxim De Cuyper",
    "team": "Brighton & Hove Albion",
    "value": 6.0
@@ -29,6 +29,12 @@
    "player": "Declan Rice",
    "team": "Arsenal",
    "value": 6.0
+  },
+  {
+   "detail": "Matches: 18, Assists: 5",
+   "player": "Pascal Gross",
+   "team": "Brighton & Hove Albion",
+   "value": 5.0
   },
   {
    "detail": "Matches: 17, Assists: 5",
@@ -53,33 +59,27 @@
    "player": "Bruno Fernandes",
    "team": "Manchester United",
    "value": 5.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 5",
-   "player": "Bradley Barcola",
-   "team": "Liverpool",
-   "value": 5.0
   }
  ],
  "code": "eng.1",
  "goals": [
   {
-   "detail": "Matches: 17, Goals: 16",
+   "detail": "Matches: 18, Goals: 16",
    "player": "Erling Haaland",
    "team": "Manchester City",
    "value": 16.0
+  },
+  {
+   "detail": "Matches: 18, Goals: 10",
+   "player": "Dominic Calvert-Lewin",
+   "team": "Leeds United",
+   "value": 10.0
   },
   {
    "detail": "Matches: 16, Goals: 10",
    "player": "Nicolas Jackson",
    "team": "Aston Villa",
    "value": 10.0
-  },
-  {
-   "detail": "Matches: 17, Goals: 9",
-   "player": "Dominic Calvert-Lewin",
-   "team": "Leeds United",
-   "value": 9.0
   },
   {
    "detail": "Matches: 17, Goals: 8",
@@ -100,7 +100,7 @@
    "value": 8.0
   },
   {
-   "detail": "Matches: 17, Goals: 7",
+   "detail": "Matches: 18, Goals: 7",
    "player": "Thierno Barry",
    "team": "Everton",
    "value": 7.0
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Premier League",
- "updated": "2026-12-29T11:53:11.762208+00:00"
+ "updated": "2026-12-30T11:27:50.073193+00:00"
 }

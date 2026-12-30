@@ -9,7 +9,55 @@
    "home": "Borussia Dortmund",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Schalke 04",
+   "away_score": "0",
+   "date": "2027-01-09T14:30Z",
+   "home": "Eintracht Frankfurt",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "SC Freiburg",
+   "away_score": "0",
+   "date": "2027-01-09T14:30Z",
+   "home": "FC Cologne",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "RB Leipzig",
+   "away_score": "0",
+   "date": "2027-01-09T14:30Z",
+   "home": "SC Paderborn 07",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "SV Elversberg",
+   "away_score": "0",
+   "date": "2027-01-09T14:30Z",
+   "home": "TSG Hoffenheim",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "FC Augsburg",
+   "away_score": "0",
+   "date": "2027-01-09T14:30Z",
+   "home": "VfB Stuttgart",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Bayern Munich",
+   "away_score": "0",
+   "date": "2027-01-09T17:30Z",
+   "home": "Borussia Mönchengladbach",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-29T11:53:11.762208+00:00"
+ "updated": "2026-12-30T11:27:50.073193+00:00"
 }
