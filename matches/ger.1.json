@@ -57,7 +57,23 @@
    "home": "Borussia Mönchengladbach",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "1. FC Union Berlin",
+   "away_score": "0",
+   "date": "2027-01-10T14:30Z",
+   "home": "Werder Bremen",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Bayer Leverkusen",
+   "away_score": "0",
+   "date": "2027-01-10T16:30Z",
+   "home": "Hamburg SV",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-30T11:27:50.073193+00:00"
+ "updated": "2026-12-31T11:47:29.690802+00:00"
 }

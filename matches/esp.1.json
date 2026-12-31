@@ -113,7 +113,47 @@
    "home": "Real Madrid",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "Real Sociedad",
+   "away_score": "0",
+   "date": "2027-01-10T13:00Z",
+   "home": "Alavés",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Real Betis",
+   "away_score": "0",
+   "date": "2027-01-10T15:15Z",
+   "home": "Espanyol",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Málaga",
+   "away_score": "0",
+   "date": "2027-01-10T15:15Z",
+   "home": "Valencia",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Villarreal",
+   "away_score": "0",
+   "date": "2027-01-10T17:30Z",
+   "home": "Athletic Club",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Barcelona",
+   "away_score": "0",
+   "date": "2027-01-10T20:00Z",
+   "home": "Osasuna",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2026-12-30T11:27:50.073193+00:00"
+ "updated": "2026-12-31T11:47:29.690802+00:00"
 }

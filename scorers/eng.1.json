@@ -1,7 +1,13 @@
 {
  "assists": [
   {
-   "detail": "Matches: 14, Assists: 8",
+   "detail": "Matches: 18, Assists: 8",
+   "player": "Florian Wirtz",
+   "team": "Liverpool",
+   "value": 8.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 8",
    "player": "Johan Manzambi",
    "team": "Aston Villa",
    "value": 8.0
@@ -14,8 +20,8 @@
   },
   {
    "detail": "Matches: 17, Assists: 6",
-   "player": "Florian Wirtz",
-   "team": "Liverpool",
+   "player": "Declan Rice",
+   "team": "Arsenal",
    "value": 6.0
   },
   {
@@ -25,37 +31,31 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 16, Assists: 6",
-   "player": "Declan Rice",
-   "team": "Arsenal",
-   "value": 6.0
-  },
-  {
    "detail": "Matches: 18, Assists: 5",
    "player": "Pascal Gross",
    "team": "Brighton & Hove Albion",
    "value": 5.0
   },
   {
-   "detail": "Matches: 17, Assists: 5",
-   "player": "Evanilson",
-   "team": "AFC Bournemouth",
-   "value": 5.0
-  },
-  {
-   "detail": "Matches: 17, Assists: 5",
+   "detail": "Matches: 18, Assists: 5",
    "player": "John McGinn",
    "team": "Aston Villa",
    "value": 5.0
   },
   {
-   "detail": "Matches: 17, Assists: 5",
+   "detail": "Matches: 18, Assists: 5",
+   "player": "Evanilson",
+   "team": "AFC Bournemouth",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 18, Assists: 5",
    "player": "Pedro Neto",
    "team": "Chelsea",
    "value": 5.0
   },
   {
-   "detail": "Matches: 16, Assists: 5",
+   "detail": "Matches: 17, Assists: 5",
    "player": "Bruno Fernandes",
    "team": "Manchester United",
    "value": 5.0
@@ -71,33 +71,45 @@
   },
   {
    "detail": "Matches: 18, Goals: 10",
+   "player": "Harvey Barnes",
+   "team": "Newcastle United",
+   "value": 10.0
+  },
+  {
+   "detail": "Matches: 18, Goals: 10",
    "player": "Dominic Calvert-Lewin",
    "team": "Leeds United",
    "value": 10.0
   },
   {
-   "detail": "Matches: 16, Goals: 10",
+   "detail": "Matches: 17, Goals: 10",
    "player": "Nicolas Jackson",
    "team": "Aston Villa",
    "value": 10.0
   },
   {
+   "detail": "Matches: 9, Goals: 9",
+   "player": "João Pedro",
+   "team": "Chelsea",
+   "value": 9.0
+  },
+  {
    "detail": "Matches: 17, Goals: 8",
-   "player": "Harvey Barnes",
-   "team": "Newcastle United",
+   "player": "Bruno Fernandes",
+   "team": "Manchester United",
    "value": 8.0
   },
   {
-   "detail": "Matches: 15, Goals: 8",
+   "detail": "Matches: 16, Goals: 8",
    "player": "Alysson",
    "team": "Aston Villa",
    "value": 8.0
   },
   {
-   "detail": "Matches: 8, Goals: 8",
-   "player": "João Pedro",
+   "detail": "Matches: 18, Goals: 7",
+   "player": "Morgan Rogers",
    "team": "Chelsea",
-   "value": 8.0
+   "value": 7.0
   },
   {
    "detail": "Matches: 18, Goals: 7",
@@ -106,24 +118,12 @@
    "value": 7.0
   },
   {
-   "detail": "Matches: 17, Goals: 7",
+   "detail": "Matches: 18, Goals: 7",
    "player": "Kai Havertz",
    "team": "Arsenal",
-   "value": 7.0
-  },
-  {
-   "detail": "Matches: 16, Goals: 7",
-   "player": "Bruno Fernandes",
-   "team": "Manchester United",
-   "value": 7.0
-  },
-  {
-   "detail": "Matches: 16, Goals: 7",
-   "player": "Alexander Isak",
-   "team": "Liverpool",
    "value": 7.0
   }
  ],
  "league": "Premier League",
- "updated": "2026-12-30T11:27:50.073193+00:00"
+ "updated": "2026-12-31T11:47:29.690802+00:00"
 }

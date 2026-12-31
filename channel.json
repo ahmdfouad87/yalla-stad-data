@@ -134,12 +134,17 @@
    "date": "2026-12-30",
    "subscribers": "205",
    "videos": "8"
+  },
+  {
+   "date": "2026-12-31",
+   "subscribers": "206",
+   "videos": "8"
   }
  ],
  "latest": {
-  "date": "2026-12-30",
-  "subscribers": "205",
+  "date": "2026-12-31",
+  "subscribers": "206",
   "videos": "8"
  },
- "updated": "2026-12-30T11:27:50.073193+00:00"
+ "updated": "2026-12-31T11:47:29.690802+00:00"
 }
