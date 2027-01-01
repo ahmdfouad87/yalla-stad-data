@@ -55,9 +55,9 @@
    "value": 5.0
   },
   {
-   "detail": "Matches: 16, Assists: 4",
-   "player": "Yacine Adli",
-   "team": "Al Shabab",
+   "detail": "Matches: 17, Assists: 4",
+   "player": "Iker Kortajarena",
+   "team": "Al Kholood",
    "value": 4.0
   }
  ],
@@ -70,10 +70,10 @@
    "value": 20.0
   },
   {
-   "detail": "Matches: 15, Goals: 13",
+   "detail": "Matches: 16, Goals: 14",
    "player": "Youssef En-Nesyri",
    "team": "Al Ittihad",
-   "value": 13.0
+   "value": 14.0
   },
   {
    "detail": "Matches: 15, Goals: 12",
@@ -88,7 +88,7 @@
    "value": 11.0
   },
   {
-   "detail": "Matches: 16, Goals: 10",
+   "detail": "Matches: 17, Goals: 10",
    "player": "Julien Domingues",
    "team": "Al Kholood",
    "value": 10.0
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Saudi Pro League",
- "updated": "2026-12-31T11:47:29.690802+00:00"
+ "updated": "2027-01-01T12:00:18.660592+00:00"
 }
