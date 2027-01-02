@@ -70,15 +70,15 @@
    "value": 16.0
   },
   {
-   "detail": "Matches: 18, Goals: 10",
-   "player": "Harvey Barnes",
-   "team": "Newcastle United",
-   "value": 10.0
+   "detail": "Matches: 19, Goals: 11",
+   "player": "Dominic Calvert-Lewin",
+   "team": "Leeds United",
+   "value": 11.0
   },
   {
    "detail": "Matches: 18, Goals: 10",
-   "player": "Dominic Calvert-Lewin",
-   "team": "Leeds United",
+   "player": "Harvey Barnes",
+   "team": "Newcastle United",
    "value": 10.0
   },
   {
@@ -106,15 +106,15 @@
    "value": 8.0
   },
   {
-   "detail": "Matches: 18, Goals: 7",
-   "player": "Morgan Rogers",
-   "team": "Chelsea",
+   "detail": "Matches: 19, Goals: 7",
+   "player": "Thierno Barry",
+   "team": "Everton",
    "value": 7.0
   },
   {
    "detail": "Matches: 18, Goals: 7",
-   "player": "Thierno Barry",
-   "team": "Everton",
+   "player": "Morgan Rogers",
+   "team": "Chelsea",
    "value": 7.0
   },
   {
@@ -125,5 +125,5 @@
   }
  ],
  "league": "Premier League",
- "updated": "2027-01-01T12:00:18.660592+00:00"
+ "updated": "2027-01-02T10:59:40.924422+00:00"
 }

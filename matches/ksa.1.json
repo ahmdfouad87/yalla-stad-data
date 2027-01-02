@@ -31,24 +31,24 @@
    "away_score": "0",
    "date": "2027-01-01T12:50Z",
    "home": "Abha",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Al Ahli",
-   "away_score": "0",
+   "away_score": "2",
    "date": "2027-01-01T14:00Z",
    "home": "Neom SC",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "2",
+   "status": "Full Time"
   },
   {
    "away": "Al Hilal",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2027-01-01T16:30Z",
    "home": "Al Nassr",
    "home_score": "0",
-   "status": "Scheduled"
+   "status": "Full Time"
   },
   {
    "away": "Al Riyadh",
@@ -147,5 +147,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2027-01-01T12:00:18.660592+00:00"
+ "updated": "2027-01-02T10:59:40.924422+00:00"
 }

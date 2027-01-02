@@ -84,11 +84,11 @@
   },
   {
    "away": "Everton",
-   "away_score": "0",
+   "away_score": "1",
    "date": "2027-01-01T20:00Z",
    "home": "Leeds United",
-   "home_score": "0",
-   "status": "Scheduled"
+   "home_score": "3",
+   "status": "Full Time"
   },
   {
    "away": "Manchester United",
@@ -243,5 +243,5 @@
    "status": "Scheduled"
   }
  ],
- "updated": "2027-01-01T12:00:18.660592+00:00"
+ "updated": "2027-01-02T10:59:40.924422+00:00"
 }

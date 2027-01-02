@@ -1,10 +1,16 @@
 {
  "assists": [
   {
-   "detail": "Matches: 15, Assists: 8",
+   "detail": "Matches: 16, Assists: 8",
    "player": "João Félix",
    "team": "Al Nassr",
    "value": 8.0
+  },
+  {
+   "detail": "Matches: 15, Assists: 6",
+   "player": "Crysencio Summerville",
+   "team": "Al Hilal",
+   "value": 6.0
   },
   {
    "detail": "Matches: 15, Assists: 6",
@@ -13,9 +19,21 @@
    "value": 6.0
   },
   {
-   "detail": "Matches: 15, Assists: 5",
+   "detail": "Matches: 16, Assists: 5",
    "player": "Mourad Batna",
    "team": "Al Fateh",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 16, Assists: 5",
+   "player": "Eduard Spertsyan",
+   "team": "Al Ahli",
+   "value": 5.0
+  },
+  {
+   "detail": "Matches: 16, Assists: 5",
+   "player": "Sultan Mandash",
+   "team": "Al Hilal",
    "value": 5.0
   },
   {
@@ -26,30 +44,12 @@
   },
   {
    "detail": "Matches: 15, Assists: 5",
-   "player": "Eduard Spertsyan",
-   "team": "Al Ahli",
-   "value": 5.0
-  },
-  {
-   "detail": "Matches: 15, Assists: 5",
    "player": "Ângelo Gabriel",
    "team": "Al Nassr",
    "value": 5.0
   },
   {
-   "detail": "Matches: 15, Assists: 5",
-   "player": "Sultan Mandash",
-   "team": "Al Hilal",
-   "value": 5.0
-  },
-  {
    "detail": "Matches: 14, Assists: 5",
-   "player": "Crysencio Summerville",
-   "team": "Al Hilal",
-   "value": 5.0
-  },
-  {
-   "detail": "Matches: 13, Assists: 5",
    "player": "Ollie Watkins",
    "team": "Al Hilal",
    "value": 5.0
@@ -76,13 +76,13 @@
    "value": 14.0
   },
   {
-   "detail": "Matches: 15, Goals: 12",
+   "detail": "Matches: 16, Goals: 12",
    "player": "Cristiano Ronaldo",
    "team": "Al Nassr",
    "value": 12.0
   },
   {
-   "detail": "Matches: 13, Goals: 11",
+   "detail": "Matches: 14, Goals: 11",
    "player": "Ollie Watkins",
    "team": "Al Hilal",
    "value": 11.0
@@ -118,12 +118,12 @@
    "value": 9.0
   },
   {
-   "detail": "Matches: 11, Goals: 9",
+   "detail": "Matches: 12, Goals: 9",
    "player": "Gabriel Martinelli",
    "team": "Al Hilal",
    "value": 9.0
   }
  ],
  "league": "Saudi Pro League",
- "updated": "2027-01-01T12:00:18.660592+00:00"
+ "updated": "2027-01-02T10:59:40.924422+00:00"
 }

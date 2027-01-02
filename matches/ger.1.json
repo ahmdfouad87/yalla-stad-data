@@ -73,7 +73,39 @@
    "home": "Hamburg SV",
    "home_score": "0",
    "status": "Scheduled"
+  },
+  {
+   "away": "VfB Stuttgart",
+   "away_score": "0",
+   "date": "2027-01-12T17:30Z",
+   "home": "RB Leipzig",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Borussia Mönchengladbach",
+   "away_score": "0",
+   "date": "2027-01-12T19:30Z",
+   "home": "FC Augsburg",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "Borussia Dortmund",
+   "away_score": "0",
+   "date": "2027-01-12T19:30Z",
+   "home": "FC Cologne",
+   "home_score": "0",
+   "status": "Scheduled"
+  },
+  {
+   "away": "TSG Hoffenheim",
+   "away_score": "0",
+   "date": "2027-01-12T19:30Z",
+   "home": "Mainz",
+   "home_score": "0",
+   "status": "Scheduled"
   }
  ],
- "updated": "2027-01-01T12:00:18.660592+00:00"
+ "updated": "2027-01-02T10:59:40.924422+00:00"
 }
